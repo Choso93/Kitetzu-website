@@ -3,7 +3,7 @@
 {% endcomment %}
 <style>
   .cat-grid { display:flex; flex-direction:column; gap:3px; }
-  .cat-card { cursor:pointer; overflow:hidden; position:relative; display:flex; flex-direction:column; justify-content:flex-end; min-height:56vw; background:var(--k-ink-2,#f4f4f5); }
+  .cat-card { cursor:pointer; overflow:hidden; position:relative; display:flex; flex-direction:column; justify-content:flex-end; min-height:56vw; background:var(--k-ink-2,#f4f4f5); text-decoration:none; color:inherit; }
   .cat-card--tall { min-height:72vw; } .cat-card--mid { min-height:52vw; } .cat-card--accent { min-height:40vw; }
   .cat-card__img-layer { position:absolute; inset:0; transition:transform .65s cubic-bezier(.25,.46,.45,.94),filter .65s ease; will-change:transform; filter:saturate(.85); }
   .cat-card__img-layer img { width:100%; height:100%; object-fit:cover; display:block; }
@@ -42,7 +42,11 @@
       {%- assign card_mod = 'cat-card--mid' -%}
       {%- if forloop.index == 1 -%}{%- assign card_mod = 'cat-card--tall' -%}{%- endif -%}
       {%- if forloop.index == 3 -%}{%- assign card_mod = 'cat-card--accent' -%}{%- endif -%}
+      {%- if card_url != blank -%}
+      <a href="{{ card_url }}" class="cat-card {{ card_mod }}" {{ block.shopify_attributes }}>
+      {%- else -%}
       <div class="cat-card {{ card_mod }}" {{ block.shopify_attributes }}>
+      {%- endif -%}
         <div class="cat-card__img-layer">
           {%- if card_image != blank -%}{{ card_image | image_url: width: 900 | image_tag: loading: 'lazy', alt: label, widths: '600, 900', sizes: '(min-width:1100px) 33vw,(min-width:768px) 50vw,100vw' }}{%- else -%}<div style="width:100%;height:100%;background:var(--k-ink-3,#ececee)"></div>{%- endif -%}
           <div class="cat-card__overlay"></div>
@@ -56,9 +60,9 @@
             {%- if section.settings.show_product_count and col != blank -%}<span class="cat-card__count">{{ col.all_products_count }} Produkte</span>{%- endif -%}
             {%- if block.settings.info != blank -%}<span class="cat-card__count">{{ block.settings.info }}</span>{%- endif -%}
           </div>
-          {%- if card_url != blank -%}<a href="{{ card_url }}" class="cat-card__arrow" aria-label="{{ label }}"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></a>{%- endif -%}
+          <div class="cat-card__arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></div>
         </div>
-      </div>
+      {%- if card_url != blank -%}</a>{%- else -%}</div>{%- endif -%}
     {%- endif -%}{%- endfor -%}
   </div>
 </section>
