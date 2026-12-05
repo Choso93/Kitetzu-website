@@ -1,0 +1,346 @@
+{
+  
+  "id": "brutalist-jewellery",
+  "domain": "fashion",
+  "name": "Brutalist Jewellery",
+  "aliases": [
+    "Textured gold jewellery",
+    "1960s British studio jewellery",
+    "Nugget and uncut-stone jewels"
+  ],
+  "era_id": "youthquake",
+  "branch": "jewellery",
+  "time_period": {
+    "start": 1960,
+    "end": 1979,
+    "label": "1960–1979"
+  },
+  "region": "London",
+  "summary": "Rough, heavy jewels of textured gold and silver that look cast from rock or bark. They are set with uncut crystals and raw stones, and were made in London from the 1960s.",
+  "philosophy": {
+    "core_thesis": "A jewel is a raw object: a rough surface and an uncut stone show the real material and refuse the polish of the old shop.",
+    "design_principles": [
+      "Give the metal a rough, deep texture, as if it came from rock, bark or coral. Make it with a torch, a hammer or a cast.",
+      "Use a thick piece of metal, at least 1.5 mm thick, and keep the mass heavy and clear.",
+      "Set uncut or rough stones: tourmaline, citrine, quartz crystal and baroque pearl, with the natural faces left on.",
+      "Make the form irregular and asymmetrical, as a natural lump, with no repeat.",
+      "Use yellow gold with a dull surface in the recesses and a bright surface on the high points.",
+      "Choose a material for its honesty: let the cast, the weld and the hammer show.",
+      "Make each piece unique, and sign it with a stamp on the back.",
+      "Design the piece as a large object on the body: a cuff, a ring or a brooch of 5 to 8 cm."
+    ],
+    "anti_patterns": [
+      "Smooth, polished perfect surfaces",
+      "Rows of matched cut stones",
+      "Ribbons, bows and flowers",
+      "Delicate wire and lace",
+      "Foil-backed paste",
+      "Cold, geometric platinum strips"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 3,
+    "structure": 3,
+    "luxury": 4,
+    "technicality": 3,
+    "chromatic_intensity": 2
+  },
+  "silhouette": {
+    "shape": "A heavy, rough sculpture: a thick cuff, a large ring with a raw crystal, a nugget brooch or a pendant on a chain.",
+    "line": "Irregular and asymmetrical, with deep texture and no straight edge.",
+    "fit": "Worn as a large single piece on a plain dress, a polo neck or a suit.",
+    "proportion": "A brooch is 4 to 8 cm across; a cuff is 3 to 6 cm wide; a ring face is 2 to 4 cm wide.",
+    "rules": [
+      "Set one rough crystal in a mass of textured gold.",
+      "Leave a deep texture on the surface, with a bright polish on a few high points.",
+      "Make the piece asymmetrical and heavy.",
+      "Wear one large piece, not a set."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "yellow-gold",
+      "coloured-gemstone",
+      "sterling-silver",
+      "diamond",
+      "natural-pearl"
+    ],
+    "secondary": [
+      "rock-crystal",
+      "titanium",
+      "brass",
+      "copper",
+      "aluminium",
+      "acrylic-glass",
+      "rose-gold"
+    ],
+    "avoid": [
+      "platinum",
+      "paste",
+      "jet",
+      "cut-steel",
+      "vitreous-enamel",
+      "cultured-pearl"
+    ],
+    "rule": "Use a thick, rough metal and a raw stone, and show the texture of the cast or the hammer."
+  },
+  "construction": {
+    "methods": [
+      "cast gold with a rough surface",
+      "torch-textured gold and silver",
+      "hand-hammered thick sheet",
+      "uncut and rough stones in bold claws",
+      "weld and cast seams left visible",
+      "oxidised recesses with polished high points"
+    ],
+    "closures": "A strong pin and a safety catch on a brooch; a hinged cuff with a spring; a simple heavy chain on a pendant.",
+    "details": "A rough crystal, a nugget form, a deep texture, a stamped maker's mark and an uneven edge."
+  },
+  "surface": {
+    "finishes": [
+      "textured",
+      "hammered",
+      "oxidised",
+      "brushed",
+      "cabochon",
+      "polished",
+      "matte"
+    ],
+    "pattern": "Deep, random texture like bark or rock; no repeat.",
+    "gloss": "Mixed: dull recesses at 10 to 30 GU, with bright polished high points at 70 to 90 GU.",
+    "wear": "Thick gold takes knocks and gains dents; the rough surface hides wear and the style accepts it."
+  },
+  "palette": {
+    "strategy": "Warm gold and silver with the dull, earthy tones of raw stones.",
+    "colours": [
+      {
+        "name": "Textured gold",
+        "hex": "#C49A2C",
+        "role": "metal"
+      },
+      {
+        "name": "Dark oxide",
+        "hex": "#3A2E1E",
+        "role": "recess"
+      },
+      {
+        "name": "Citrine yellow",
+        "hex": "#D9A93A",
+        "role": "raw stone"
+      },
+      {
+        "name": "Tourmaline green",
+        "hex": "#3F7F5C",
+        "role": "raw stone"
+      },
+      {
+        "name": "Quartz clear",
+        "hex": "#E6EAEC",
+        "role": "raw crystal"
+      },
+      {
+        "name": "Baroque pearl grey",
+        "hex": "#B6B2A8",
+        "role": "pearl"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "lost-wax casting with a rough model",
+      "torch texturing",
+      "hand hammering",
+      "setting of uncut stones",
+      "partial polishing of high points"
+    ],
+    "scale": "A few London studios and one house; limited runs, and unique commissions for the rich.",
+    "signs": "Rough texture, heavy mass, uncut stones and a stamped maker's mark."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "brooch",
+        "form": "Nugget brooch of textured gold with a rough tourmaline",
+        "material": "yellow-gold",
+        "finish": "textured"
+      },
+      {
+        "object": "ring",
+        "form": "Large ring with an uncut citrine in rough gold",
+        "material": "coloured-gemstone",
+        "finish": "cabochon"
+      },
+      {
+        "object": "bracelet",
+        "form": "Heavy textured gold cuff",
+        "material": "yellow-gold",
+        "finish": "textured"
+      },
+      {
+        "object": "pendant",
+        "form": "Silver pendant with a rock crystal in a rough frame",
+        "material": "sterling-silver",
+        "finish": "oxidised"
+      },
+      {
+        "object": "necklace",
+        "form": "Textured silver collar with a baroque pearl",
+        "material": "natural-pearl",
+        "finish": "polished"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "Brutalist jewellery",
+      "textured gold nugget brooch",
+      "rough uncut tourmaline in gold",
+      "heavy cuff with a deep texture",
+      "bark-like gold surface",
+      "baroque pearl and rough crystal",
+      "asymmetrical raw form",
+      "1960s London studio",
+      "one large piece on a plain dress",
+      "studio light"
+    ],
+    "negative": [
+      "smooth polished surface",
+      "matched rows of cut stones",
+      "ribbon and bow",
+      "delicate wire",
+      "platinum",
+      "plastic"
+    ],
+    "canonical_works": [
+      {
+        "work": "Textured gold brooch with uncut stones",
+        "maker": "Andrew Grima",
+        "year": 1966
+      },
+      {
+        "work": "Textured silver and gold jewels",
+        "maker": "Gerda Flöckinger",
+        "year": 1965
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Betty Ford's gold brooch",
+      "kind": "image",
+      "credit": "Andrew Grima",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Betty_Ford%27s_gold_brooch.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Betty_Ford%27s_gold_brooch.jpg/960px-Betty_Ford%27s_gold_brooch.jpg",
+      "maker": "Andrew Grima"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "modernist-studio-jewellery"
+    ],
+    "rebelled_against": [
+      "retro-cocktail-jewellery"
+    ],
+    "hybridized_with": [
+      "mod-and-mini"
+    ],
+    "echoes": [
+      "brutalist-architecture"
+    ]
+  },
+  "emotion": {
+    "target_response": "A heavy, raw and confident feeling: the viewer sees mass, material and the mark of the maker.",
+    "keywords": [
+      "raw",
+      "heavy",
+      "textured",
+      "bold",
+      "honest"
+    ],
+    "brand_archetypes": [
+      "outlaw",
+      "creator"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "brutalist jewellery",
+      "textured gold",
+      "uncut stone jewellery",
+      "nugget brooch",
+      "1960s studio jewellery",
+      "raw crystal ring",
+      "andrew grima",
+      "heavy cuff"
+    ],
+    "use_cases": [
+      "a bold statement jewellery line",
+      "costume design for a 1960s or 1970s film",
+      "a museum label for a London studio piece",
+      "an image prompt for raw, textured jewels"
+    ],
+    "avoid_when": [
+      "the brief wants fine, delicate or polished jewels",
+      "the brief wants a set of matched pieces"
+    ],
+    "modifiers": [
+      {
+        "request": "lighter, more refined",
+        "toward": "modernist-studio-jewellery",
+        "how": "Smooth the texture, thin the metal, and use a cut crystal with an optical line."
+      },
+      {
+        "request": "more glamorous",
+        "toward": "retro-cocktail-jewellery",
+        "how": "Polish the gold, add folds and ribbons, and use large cut coloured stones."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Andrew Grima",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Grima"
+    },
+    {
+      "title": "Wikipedia: Gerda Flöckinger",
+      "url": "https://en.wikipedia.org/wiki/Gerda_Fl%C3%B6ckinger"
+    },
+    {
+      "title": "Wikipedia: Brutalism",
+      "url": "https://en.wikipedia.org/wiki/Brutalist_architecture"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.35,
+      "min": 0.1,
+      "max": 0.7,
+      "note": "Texture gives the ornament, not added motifs."
+    },
+    "proportion_scale": {
+      "default": 0.8,
+      "min": 0.5,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 40,
+      "min": 10,
+      "max": 85
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "yellow-gold",
+      "options": [
+        "yellow-gold",
+        "silver",
+        "rose-gold",
+        "none"
+      ]
+    }
+  }
+}

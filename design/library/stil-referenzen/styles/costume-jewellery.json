@@ -1,0 +1,352 @@
+{
+  
+  "id": "costume-jewellery",
+  "domain": "fashion",
+  "name": "Costume Jewellery",
+  "aliases": [
+    "Fashion jewellery",
+    "Bijouterie fantaisie",
+    "Faux jewels"
+  ],
+  "era_id": "interwar-modern",
+  "branch": "jewellery",
+  "time_period": {
+    "start": 1924,
+    "end": 1969,
+    "label": "1924–1960s"
+  },
+  "region": "Paris and New York",
+  "summary": "Jewels made to go with a dress, not to hold value. They are glass pearls, paste, gilt metal, Bakelite and chrome, worn in ropes and clusters by day and night, and chosen for the look.",
+  "philosophy": {
+    "core_thesis": "A jewel is an accessory to the outfit: it need not be real, because the effect counts for more than the value.",
+    "design_principles": [
+      "Make the piece from cheap, bright materials: glass pearl, paste, gilt brass, celluloid, Bakelite and chrome.",
+      "Wear the piece in quantity: a rope of 120 to 200 cm of glass pearls, or six bracelets on one arm.",
+      "Copy a real jewel in size and form, then change one thing, such as a cross, a coin or a colour. The change makes it read as a joke on wealth.",
+      "Mix real and false pieces on the same person, and make no secret of which is which.",
+      "Change the jewel each season to match the new colour and cut of the dress.",
+      "Plate the base metal with gold, silver or chrome by the electric bath, and keep the plate thin and bright.",
+      "Cast, stamp or mould the parts in large runs from one die, and sell them at a low price.",
+      "Make a large piece: a brooch of 6 to 10 cm or a cuff of 4 to 6 cm width."
+    ],
+    "anti_patterns": [
+      "A single small precious stone in a plain frame",
+      "Hidden clasps and quiet, discreet size",
+      "Hand-made, one-off pieces for a collector",
+      "Real platinum and diamonds",
+      "Antique, sentimental hair and jet",
+      "Dull, unplated base metal"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 3,
+    "structure": 2,
+    "luxury": 1,
+    "technicality": 2,
+    "chromatic_intensity": 5
+  },
+  "silhouette": {
+    "shape": "A large, bold, easy piece: a long rope of pearls, a wide cuff, a clip brooch or a pair of button earrings.",
+    "line": "Round and rope-like, or a block of colour; shapes taken from coins, crosses, flowers and shells.",
+    "fit": "Worn in layers, in ropes over a knit or a suit, pinned on a lapel, clipped on a collar or an ear.",
+    "proportion": "A rope of pearls is 120 to 200 cm long. A cuff is 4 to 6 cm wide. A brooch is 6 to 10 cm across.",
+    "rules": [
+      "Hang two or three ropes of pearls in different lengths over a plain dress.",
+      "Match the colour of the jewel to the dress or to the season.",
+      "Clip a large brooch on the lapel or the hat.",
+      "Wear a wide cuff in gilt metal with a bright cabochon over the sleeve."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "paste",
+      "glass-pearl",
+      "brass",
+      "bakelite",
+      "celluloid",
+      "chrome-plate"
+    ],
+    "secondary": [
+      "vitreous-enamel",
+      "acrylic-glass",
+      "sterling-silver",
+      "pinchbeck",
+      "tortoiseshell",
+      "coloured-gemstone"
+    ],
+    "avoid": [
+      "platinum",
+      "diamond",
+      "natural-pearl",
+      "white-gold"
+    ],
+    "rule": "Make the jewel from cheap, bright and strong materials, and choose each one for its colour and its shine."
+  },
+  "construction": {
+    "methods": [
+      "stamped and cast base metal",
+      "electroplated gilt or chrome plating",
+      "glass pearl strung and knotted",
+      "paste stones in glued or claw settings",
+      "moulded and carved Bakelite and celluloid",
+      "poured glass set in a metal frame"
+    ],
+    "closures": "A simple spring clasp, a clip back, a screw back or a pin; a hook and chain on a necklace.",
+    "details": "A cross, a coin, a flower or a shell as the form; large cabochons; a hook closure that shows on the front."
+  },
+  "surface": {
+    "finishes": [
+      "gilded",
+      "electroplated",
+      "faceted",
+      "enamelled",
+      "cabochon",
+      "polished"
+    ],
+    "pattern": "Ropes, clusters and borders of beads, with a repeat that the die gives.",
+    "gloss": "High and bright: chrome and glass at 80 to 100 GU; Bakelite at 60 to 80 GU.",
+    "wear": "The thin plate wears at the edge and shows the brass; the style accepts this, and the piece is cheap to replace."
+  },
+  "palette": {
+    "strategy": "Bright, flat colours chosen for the dress: black, white, red and green, with a gilt or a chrome ground.",
+    "colours": [
+      {
+        "name": "Pearl white",
+        "hex": "#F2EEE4",
+        "role": "glass pearl"
+      },
+      {
+        "name": "Gilt gold",
+        "hex": "#D4AF37",
+        "role": "plate"
+      },
+      {
+        "name": "Chrome",
+        "hex": "#C9CED4",
+        "role": "plate"
+      },
+      {
+        "name": "Jet black",
+        "hex": "#18181A",
+        "role": "Bakelite"
+      },
+      {
+        "name": "Coral red",
+        "hex": "#C8412E",
+        "role": "Bakelite"
+      },
+      {
+        "name": "Emerald green",
+        "hex": "#1F7A4F",
+        "role": "paste"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "die stamping and casting",
+      "electroplating",
+      "glass pearl making",
+      "moulding of Bakelite and celluloid",
+      "hand stringing and stone setting"
+    ],
+    "scale": "Workshops and factories, from the French glass houses to the American mass makers, with runs of thousands from one die.",
+    "signs": "Visible seam lines, a thin plate, uniform stones and a stamped maker's name on the back."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "necklace",
+        "form": "Long rope of glass pearls with a knot",
+        "material": "glass-pearl",
+        "finish": "polished"
+      },
+      {
+        "object": "brooch",
+        "form": "Large paste brooch in the form of a flower",
+        "material": "paste",
+        "finish": "faceted"
+      },
+      {
+        "object": "bracelet",
+        "form": "Wide gilt cuff with a cross",
+        "material": "brass",
+        "finish": "gilded"
+      },
+      {
+        "object": "earrings",
+        "form": "Button earrings in carved Bakelite",
+        "material": "bakelite",
+        "finish": "cabochon"
+      },
+      {
+        "object": "pendant",
+        "form": "Chrome-plated pendant on a chain of links",
+        "material": "chrome-plate",
+        "finish": "polished"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "costume jewellery",
+      "long rope of glass pearls",
+      "large paste brooch",
+      "gilt cuff with a cross",
+      "Bakelite bangles",
+      "chrome-plated pendant",
+      "layers of necklaces over a plain dress",
+      "bright colour and gloss",
+      "1930s fashion photograph",
+      "studio light"
+    ],
+    "negative": [
+      "platinum",
+      "real diamond",
+      "discreet small stud",
+      "hand-made one-off",
+      "antique jet",
+      "hair jewellery"
+    ],
+    "canonical_works": [
+      {
+        "work": "Long ropes of imitation pearls",
+        "maker": "Gabrielle Chanel",
+        "year": 1924
+      },
+      {
+        "work": "Maltese cross cuff bracelet for Chanel",
+        "maker": "Fulco di Verdura",
+        "year": 1930
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Costume jewellery 1947 SLNSW FL9445437",
+      "kind": "image",
+      "credit": "unknown",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Costume_jewellery_1947_SLNSW_FL9445437.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Costume_jewellery_1947_SLNSW_FL9445437.jpg/960px-Costume_jewellery_1947_SLNSW_FL9445437.jpg"
+    },
+    {
+      "title": "Chanel pearl necklace LOT 4264 AW Auctions",
+      "kind": "image",
+      "credit": "Heritagecultural",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Chanel_pearl_necklace_LOT_4264_AW_Auctions.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Chanel_pearl_necklace_LOT_4264_AW_Auctions.jpg/960px-Chanel_pearl_necklace_LOT_4264_AW_Auctions.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "georgian-jewellery"
+    ],
+    "rebelled_against": [
+      "garland-style-jewellery"
+    ],
+    "hybridized_with": [
+      "garconne-flapper-dress"
+    ],
+    "echoes": [
+      "art-deco-product"
+    ]
+  },
+  "emotion": {
+    "target_response": "A light, witty and modern feeling: the viewer sees a joke on wealth and the pleasure of a new look.",
+    "keywords": [
+      "playful",
+      "bold",
+      "modern",
+      "witty",
+      "bright"
+    ],
+    "brand_archetypes": [
+      "jester",
+      "everyman"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "costume jewellery",
+      "fashion jewellery",
+      "faux pearls",
+      "paste brooch",
+      "bakelite bangle",
+      "chanel pearls",
+      "gilt cuff",
+      "bijouterie fantaisie"
+    ],
+    "use_cases": [
+      "a fashion shoot with jewels that match the clothes",
+      "costume design for a 1920s or 1930s film",
+      "a line of low-cost accessories",
+      "an image prompt for bold fashion jewellery"
+    ],
+    "avoid_when": [
+      "the brief wants real stones and a fine finish",
+      "the brief wants a discreet, one-off jewel"
+    ],
+    "modifiers": [
+      {
+        "request": "more luxurious",
+        "toward": "art-deco-jewellery",
+        "how": "Replace the paste and the chrome with diamonds and platinum, and keep the bold geometry."
+      },
+      {
+        "request": "more glamorous, heavier",
+        "toward": "retro-cocktail-jewellery",
+        "how": "Use large cabochon stones in gilt or gold, with ribbons and bows, and keep the bold size."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Costume jewelry",
+      "url": "https://en.wikipedia.org/wiki/Costume_jewelry"
+    },
+    {
+      "title": "Wikipedia: Coco Chanel",
+      "url": "https://en.wikipedia.org/wiki/Coco_Chanel"
+    },
+    {
+      "title": "Wikipedia: Bakelite",
+      "url": "https://en.wikipedia.org/wiki/Bakelite"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.65,
+      "min": 0.3,
+      "max": 1,
+      "note": "Costume jewellery runs from one plain rope to a full cluster of pieces."
+    },
+    "proportion_scale": {
+      "default": 0.7,
+      "min": 0.4,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 80,
+      "min": 40,
+      "max": 100
+    },
+    "era_blend": {
+      "default": 0.3,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "yellow-gold",
+      "options": [
+        "yellow-gold",
+        "silver",
+        "chrome",
+        "brass",
+        "black",
+        "none"
+      ]
+    }
+  }
+}

@@ -1,0 +1,343 @@
+{
+  
+  "id": "underwear-as-outerwear",
+  "domain": "fashion",
+  "name": "Underwear as Outerwear",
+  "aliases": [
+    "Corsetry as dress",
+    "Lingerie dressing",
+    "Bustier and corset top"
+  ],
+  "era_id": "power-and-subculture",
+  "branch": "underwear",
+  "time_period": {
+    "start": 1984,
+    "end": 1999,
+    "label": "1984–1999"
+  },
+  "region": "Paris and London",
+  "summary": "Designers of the 1980s and 1990s took the corset, the cone bra and the slip out of the wardrobe and put them on the street. The bodices were boned satin and wool, worn as tops, jackets and dresses.",
+  "philosophy": {
+    "core_thesis": "What was hidden is now the dress: a corset, a bra or a slip shown in the open gives the body a built, public form.",
+    "design_principles": [
+      "Cut the corset from historical patterns, with 10 to 20 boned panels and a busk or a laced back.",
+      "Boil down the idea to one garment: a boned bodice that stands as a top, a jacket or a dress.",
+      "Use outer cloth for the underwear shape: satin, wool tweed, leather or cotton drill.",
+      "Cone the cup in satin and set it at the bust, with a metal-cone bra for an extreme version.",
+      "Pair the corset with a plain skirt, a tailored jacket or trousers, so that the contrast shows.",
+      "Show the garment fully: a visible busk, a visible lace and a visible strap.",
+      "Add a slip dress in silk satin, 2 to 3 mm of seam and a bias cut."
+    ],
+    "anti_patterns": [
+      "A corset hidden under a plain dress",
+      "A soft, shapeless lingerie set",
+      "A plain cotton bra with no structure",
+      "A costume pastiche with no tailoring",
+      "A hem and a neck that cover the garment"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 4,
+    "structure": 4,
+    "luxury": 4,
+    "technicality": 3,
+    "chromatic_intensity": 3
+  },
+  "silhouette": {
+    "shape": "A built hourglass worn as an outer garment: a hard bodice, a bare shoulder and a skirt or trousers below.",
+    "line": "A strong curve from the bust to the hip, with the garment edge in plain view.",
+    "fit": "Close and firm at the torso, with the bone and the lace in the open; the lower half is loose or tailored.",
+    "proportion": "Waist 55 to 65 cm; corset length 30 to 40 cm; cone cup 12 to 15 cm out from the body.",
+    "rules": [
+      "Cut the corset to be seen: finish the bone channels and the lace as decoration.",
+      "Pair the boned top with a long skirt, wide trousers or a man's jacket.",
+      "Set the neckline straight or at the bust line, with no cover.",
+      "Use a cone cup only as a large, bold shape.",
+      "Add a long coat or a jacket over the corset for the street."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "satin",
+      "spandex-jersey",
+      "spring-steel",
+      "worsted-suiting"
+    ],
+    "secondary": [
+      "harris-tweed",
+      "tulle",
+      "machine-lace",
+      "kidskin",
+      "jersey",
+      "crepe-de-chine",
+      "brass"
+    ],
+    "avoid": [
+      "cambric",
+      "muslin",
+      "poplin",
+      "flannel"
+    ],
+    "rule": "Build the shape in satin or wool with steel boning, and trim it with lace, tulle and leather."
+  },
+  "construction": {
+    "methods": [
+      "boned panels from a historical pattern",
+      "spring-steel boning in channels",
+      "busk or laced back",
+      "conical cups stitched in circles",
+      "bias-cut slip dress in silk satin",
+      "tailored skirt or jacket to go with it"
+    ],
+    "closures": "A steel busk at the front or a cord lace at the back; some pieces use a hidden zip.",
+    "details": "Visible boning channels, bare lace at the top, metal eyelets, straps, and a ribbon at the waist."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "glazed",
+      "embroidered",
+      "beaded"
+    ],
+    "pattern": "Plain satin or wool; for the street, a stripe, a check or a tweed; for show, beads and embroidery.",
+    "gloss": "Wool tweed at 2–6 GU; satin at 35–65 GU.",
+    "wear": "The satin shows creases at the waist, and the bone shapes itself to the body after a few wears."
+  },
+  "palette": {
+    "strategy": "Skin tone, black and white for the base, with a bold colour or a tweed for the outer layer.",
+    "colours": [
+      {
+        "name": "Nude satin",
+        "hex": "#E4BFA8",
+        "role": "corset and cone bra"
+      },
+      {
+        "name": "Black",
+        "hex": "#1B1B1D",
+        "role": "satin and tailoring"
+      },
+      {
+        "name": "Ivory",
+        "hex": "#F1E8D5",
+        "role": "slip and bridal corset"
+      },
+      {
+        "name": "Scarlet",
+        "hex": "#B21F2D",
+        "role": "evening corset"
+      },
+      {
+        "name": "Heather tweed",
+        "hex": "#8A7D6E",
+        "role": "wool corset and jacket"
+      },
+      {
+        "name": "Steel grey",
+        "hex": "#8E9195",
+        "role": "busk and cone"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "pattern taken from a historical corset",
+      "boning cut and set in channels",
+      "satin cut on the bias for the slip",
+      "tailoring of the jacket and skirt",
+      "hand finish of the lace and the bone"
+    ],
+    "scale": "Made in a couture workshop and in a small factory in small lots. Shown on the runway, then copied for the street and in the high street shop.",
+    "signs": "Visible boning and lace, a corset cut worn as a top, an outer cloth on an inner shape, and a tailored piece to match."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "corset",
+        "form": "Boned satin corset worn as a top over trousers",
+        "material": "satin",
+        "finish": "glazed"
+      },
+      {
+        "object": "corset",
+        "form": "Boned bodice in wool tweed worn as a jacket",
+        "material": "harris-tweed",
+        "finish": "matte"
+      },
+      {
+        "object": "brassiere",
+        "form": "Satin cone bra worn as a top",
+        "material": "satin",
+        "finish": "matte"
+      },
+      {
+        "object": "slip",
+        "form": "Bias-cut silk slip dress worn for the street or for the evening",
+        "material": "crepe-de-chine",
+        "finish": "matte"
+      },
+      {
+        "object": "bodysuit",
+        "form": "Stretch bodysuit worn as a top under a jacket",
+        "material": "spandex-jersey",
+        "finish": "matte"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "boned corset worn as a top",
+      "cone bra top",
+      "1980s runway",
+      "satin corset with tailored jacket",
+      "slip dress",
+      "visible boning",
+      "museum garment on a stand",
+      "couture corset dress",
+      "wool tweed corset",
+      "lace and steel busk",
+      "fashion photograph, runway light"
+    ],
+    "negative": [
+      "soft lingerie set",
+      "plain bra",
+      "costume pastiche",
+      "nightwear",
+      "bedroom scene",
+      "neon colour"
+    ],
+    "canonical_works": [
+      {
+        "work": "Corset dress with a cone bra",
+        "maker": "Jean Paul Gaultier",
+        "year": 1984
+      },
+      {
+        "work": "Cone-bra corset of the Blond Ambition tour",
+        "maker": "Jean Paul Gaultier",
+        "year": 1990
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Cone-bra corset of the Blond Ambition tour, 1990",
+      "kind": "image",
+      "credit": "Brandon Carson",
+      "licence": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Madonna%27s_Blond_Ambition_Corset.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Madonna%27s_Blond_Ambition_Corset.jpg/960px-Madonna%27s_Blond_Ambition_Corset.jpg",
+      "maker": "Jean Paul Gaultier",
+      "year": 1990
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "victorian-corsetry",
+      "nylon-foundation-garments"
+    ],
+    "rebelled_against": [
+      "soft-natural-lingerie"
+    ],
+    "hybridized_with": [
+      "punk-fashion",
+      "power-dressing"
+    ],
+    "echoes": []
+  },
+  "emotion": {
+    "target_response": "A feeling of daring and control: a private garment in public, built with the craft of the tailor.",
+    "keywords": [
+      "bold",
+      "theatrical",
+      "structured",
+      "subversive",
+      "glamorous"
+    ],
+    "brand_archetypes": [
+      "outlaw",
+      "creator"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "corset top",
+      "underwear as outerwear",
+      "cone bra",
+      "bustier",
+      "corset dress",
+      "lingerie as dress",
+      "1980s corset",
+      "slip dress"
+    ],
+    "use_cases": [
+      "a runway or editorial fashion brief",
+      "a museum label or exhibition study",
+      "a period study of 1980s dress",
+      "a fashion image prompt for a corset look"
+    ],
+    "avoid_when": [
+      "the brief wants private underwear",
+      "the brief wants a soft or natural body line",
+      "the brief is a historical reconstruction of corsets under a gown"
+    ],
+    "modifiers": [
+      {
+        "request": "more punk",
+        "toward": "punk-fashion",
+        "how": "Add straps, chains, ripped tartan and a harsh cut; keep the boned corset as the centre."
+      },
+      {
+        "request": "more tailored",
+        "toward": "power-dressing",
+        "how": "Add a sharp-shouldered jacket, a pencil skirt and a plain colour; keep the boned top."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Jean Paul Gaultier",
+      "url": "https://en.wikipedia.org/wiki/Jean_Paul_Gaultier"
+    },
+    {
+      "title": "Wikipedia: Vivienne Westwood",
+      "url": "https://en.wikipedia.org/wiki/Vivienne_Westwood"
+    },
+    {
+      "title": "Wikipedia: Corset",
+      "url": "https://en.wikipedia.org/wiki/Corset"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.4,
+      "min": 0.1,
+      "max": 0.9,
+      "note": "A tailored corset is plain; a couture one carries beads, lace and embroidery."
+    },
+    "proportion_scale": {
+      "default": 0.7,
+      "min": 0.4,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 30,
+      "min": 2,
+      "max": 65
+    },
+    "era_blend": {
+      "default": 0.3,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "steel",
+      "options": [
+        "steel",
+        "silver",
+        "gunmetal",
+        "black",
+        "none"
+      ]
+    }
+  }
+}

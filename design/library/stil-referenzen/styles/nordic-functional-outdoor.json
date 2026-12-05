@@ -1,0 +1,345 @@
+{
+  
+  "id": "nordic-functional-outdoor",
+  "domain": "fashion",
+  "name": "Nordic functional outdoor",
+  "aliases": [
+    "Scandinavian outdoor dress",
+    "Friluftsliv dress",
+    "Fjell and forest wear"
+  ],
+  "era_id": "youthquake",
+  "branch": "outdoor",
+  "time_period": {
+    "start": 1960,
+    "end": null,
+    "label": "1960–now"
+  },
+  "region": "Norway, Sweden and Finland",
+  "summary": "The plain, tough dress of the Nordic hike and the long trek. A wax-proofed twill jacket, wool and fleece layers, and a design that serves the trail first.",
+  "philosophy": {
+    "core_thesis": "Dress for a day out in all weather. Simple shapes, tough cloth that can be waxed and mended, and layers that serve the walker for a lifetime.",
+    "design_principles": [
+      "Weave a dense poly-cotton twill of 300 to 400 g per square metre for the jacket and the trouser.",
+      "Rub in wax each season to keep the cloth proof against rain and wind.",
+      "Cut the jacket roomy, for 3 layers of wool and fleece beneath.",
+      "Add a large chest pocket and a hood that fits over a cap.",
+      "Reinforce the knee, the seat and the elbow with a second layer.",
+      "Choose a muted earth colour that sits in forest and fell.",
+      "Repair a worn piece in place with a patch, not with a new buy."
+    ],
+    "anti_patterns": [
+      "A glossy, thin shell for the city",
+      "Bright colour that clashes with the fell",
+      "A tight cut that blocks layers",
+      "Decoration that serves no use",
+      "A throwaway piece with no repair path"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 2,
+    "structure": 3,
+    "luxury": 2,
+    "technicality": 3,
+    "chromatic_intensity": 3
+  },
+  "silhouette": {
+    "shape": "A roomy anorak or jacket with a large chest pocket and a hood, over wide trousers with reinforced knees and a boot cut.",
+    "line": "A straight shoulder, a plain, boxy body to the hip and a hem with a drawcord.",
+    "fit": "Loose enough to carry fleece and wool beneath; the drawcord and the cuff close out the wind.",
+    "proportion": "Jacket to the hip; trouser rise of 28 cm; roughly 1 to 1.1 chest to hip.",
+    "rules": [
+      "Put one large pocket on the chest of the anorak.",
+      "Reinforce the knee and the seat of the trouser with a double layer.",
+      "Add a hood that closes with a drawcord and fits over a cap.",
+      "Use a drawcord at the hem and an elastic cuff.",
+      "Keep the colour muted: green, grey, sand and wool white."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "poly-cotton-twill",
+      "waxed-cotton",
+      "canvas"
+    ],
+    "secondary": [
+      "loden",
+      "flannel",
+      "oilskin",
+      "ventile",
+      "polar-fleece",
+      "fair-isle-knit",
+      "vegetable-tanned-leather",
+      "felt"
+    ],
+    "avoid": [
+      "satin",
+      "velvet",
+      "brocade",
+      "patent-leather",
+      "taffeta",
+      "spandex-jersey"
+    ],
+    "rule": "Choose a dense, windproof cotton and polyester twill that takes wax, with wool and fleece beneath: the cloth must be waxed and mended for years."
+  },
+  "construction": {
+    "methods": [
+      "dense poly-cotton twill",
+      "wax rubbed into the cloth",
+      "double layer at knee and seat",
+      "large chest pocket on the anorak",
+      "drawcord hood and hem",
+      "wool and fleece mid layers"
+    ],
+    "closures": "A half zip or a full zip with a storm flap, a drawcord at the hood and the hem, and a hook-and-loop cuff.",
+    "details": "A large chest pocket, a double-layer knee and seat, a long back for the pack, and a patch of the same cloth on each elbow."
+  },
+  "surface": {
+    "finishes": [
+      "wax-proofed",
+      "matte",
+      "napped",
+      "fulled"
+    ],
+    "pattern": "Plain colour; a nordic pattern on a wool jumper.",
+    "gloss": "The waxed twill at 5–15 GU; fleece at 1–3 GU.",
+    "wear": "The wax wears at the crease and the owner rubs in a new coat; the cloth darkens and the patches show years of use."
+  },
+  "palette": {
+    "strategy": "Earth tones that sit in forest and fell: green, sand, grey and wool white, with one signal colour on the pack.",
+    "colours": [
+      {
+        "name": "Fell green",
+        "hex": "#4E5B3E",
+        "role": "anorak"
+      },
+      {
+        "name": "Sand",
+        "hex": "#B5A583",
+        "role": "trouser"
+      },
+      {
+        "name": "Stone grey",
+        "hex": "#8F918B",
+        "role": "fleece"
+      },
+      {
+        "name": "Wool white",
+        "hex": "#E7E2D2",
+        "role": "jumper"
+      },
+      {
+        "name": "Signal red",
+        "hex": "#B73A2E",
+        "role": "pack accent"
+      },
+      {
+        "name": "Birch bark",
+        "hex": "#7C6A52",
+        "role": "pocket"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "weaving of poly-cotton twill",
+      "wax impregnation by hand and by machine",
+      "cutting and sewing in a small factory",
+      "patching and repair by the owner",
+      "design for repair in the pattern"
+    ],
+    "scale": "Made in small firms in Norway and Sweden for the home market, then sold to walkers across the world.",
+    "signs": "A waxed twill with a dark patina, a large chest pocket, a double-layer knee, and a muted earth colour."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "anorak",
+        "form": "Pullover anorak with a large chest pocket and a drawcord hood",
+        "material": "poly-cotton-twill",
+        "finish": "wax-proofed"
+      },
+      {
+        "object": "cargo-trousers",
+        "form": "Wide trouser with a double knee and seat",
+        "material": "poly-cotton-twill",
+        "finish": "wax-proofed"
+      },
+      {
+        "object": "parka",
+        "form": "Waxed canvas parka with a deep hood",
+        "material": "waxed-cotton",
+        "finish": "wax-proofed"
+      },
+      {
+        "object": "fleece-jacket",
+        "form": "Plain fleece jacket for the mid layer",
+        "material": "polar-fleece",
+        "finish": "napped"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "Nordic outdoor wear",
+      "waxed cotton twill anorak",
+      "large chest pocket",
+      "double-layer knee trousers",
+      "drawcord hood",
+      "wool and fleece layers",
+      "muted green and sand",
+      "patched elbows",
+      "birch forest, pale light",
+      "fell hike photograph"
+    ],
+    "negative": [
+      "glossy shell",
+      "neon colour",
+      "logo",
+      "tweed",
+      "skinny fit",
+      "sequins",
+      "fur trim"
+    ],
+    "canonical_works": [
+      {
+        "work": "Greenland jacket in G-1000",
+        "maker": "Fjällräven",
+        "year": 1968
+      },
+      {
+        "work": "Waxed twill field jacket",
+        "maker": "Fjällräven",
+        "year": 1968
+      },
+      {
+        "work": "Frame rucksack",
+        "maker": "Fjällräven",
+        "year": 1960
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Anorak",
+      "kind": "image",
+      "credit": "Wikimedia Commons contributors",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Anorak.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Anorak.jpg/960px-Anorak.jpg"
+    },
+    {
+      "title": "Jacket of the G-1000 range with woven label",
+      "kind": "image",
+      "credit": "Wikimedia Commons contributors",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Logotyp_Fjallraven_z_kurtki_z_kolekcji_FALT_G%E2%80%931000.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Logotyp_Fjallraven_z_kurtki_z_kolekcji_FALT_G%E2%80%931000.jpg/960px-Logotyp_Fjallraven_z_kurtki_z_kolekcji_FALT_G%E2%80%931000.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "early-mountaineering"
+    ],
+    "rebelled_against": [],
+    "hybridized_with": [
+      "americana-workwear"
+    ],
+    "echoes": [
+      "scandinavian-modern-product"
+    ]
+  },
+  "emotion": {
+    "target_response": "A calm, honest sense of being at home in the cold and the forest: simple, durable and without show.",
+    "keywords": [
+      "honest",
+      "durable",
+      "calm",
+      "muted",
+      "practical"
+    ],
+    "brand_archetypes": [
+      "explorer",
+      "everyman"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "nordic outdoor",
+      "scandinavian hiking jacket",
+      "friluftsliv",
+      "waxed twill anorak",
+      "fjell wear",
+      "g-1000",
+      "swedish outdoor"
+    ],
+    "use_cases": [
+      "a product brief for a repairable outdoor jacket",
+      "an image prompt for a Nordic trail scene",
+      "a costume brief for a 1970s trek",
+      "a study note on durable dress"
+    ],
+    "avoid_when": [
+      "the brief is glossy, technical alpine wear",
+      "the brief wants bright colour",
+      "the brief is formal dress"
+    ],
+    "modifiers": [
+      {
+        "request": "more technical",
+        "toward": "technical-shell-alpinism",
+        "how": "Swap the waxed twill for a laminated membrane, tape the seams and thin the cut."
+      },
+      {
+        "request": "warmer",
+        "toward": "quilted-down-outerwear",
+        "how": "Add a down-filled, baffled jacket as the mid layer, and keep the waxed shell."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Fjällräven",
+      "url": "https://en.wikipedia.org/wiki/Fj%C3%A4llr%C3%A4ven"
+    },
+    {
+      "title": "Wikipedia: Friluftsliv",
+      "url": "https://en.wikipedia.org/wiki/Friluftsliv"
+    },
+    {
+      "title": "Wikipedia: Anorak",
+      "url": "https://en.wikipedia.org/wiki/Anorak"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.2,
+      "min": 0,
+      "max": 0.5,
+      "note": "The jacket is plain; a Nordic pattern appears only on a wool jumper."
+    },
+    "proportion_scale": {
+      "default": 0.6,
+      "min": 0.3,
+      "max": 0.9
+    },
+    "surface_gloss": {
+      "default": 6,
+      "min": 1,
+      "max": 35
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none",
+        "steel",
+        "black"
+      ]
+    }
+  }
+}

@@ -1,0 +1,70 @@
+# Zutaten (Reißverschlüsse, Kordeln, Ösen, Etiketten, Verpackung).
+# Lieferantentaugliche Felder auf Englisch; status wie bei materials.yaml.
+
+trims:
+  zip-coil-5-sep:
+    name: "#5 coil zipper, separating, matte"
+    category: closure
+    spec: "Coil #5, open-end; length per size (see measurement chart); auto-lock slider; tape and teeth dyed to body colour"
+    status: proposal
+  zip-coil-5-closed:
+    name: "#5 coil zipper, closed-end (pocket)"
+    category: closure
+    spec: "Coil #5, closed-end; length per pocket opening; auto-lock slider"
+    status: proposal
+  zip-coil-5-water:
+    name: "#5 water-repellent coil zipper (PU coated), separating"
+    category: closure
+    spec: "Coil #5, PU-coated tape, open-end; matte black slider"
+    status: proposal
+  drawcord-flat:
+    name: Flat drawcord 10 mm
+    category: drawcord
+    spec: "Flat cotton/poly cord 10 mm, heat-sealed or metal aglets; length per style"
+    status: proposal
+  drawcord-round-reflective:
+    name: Round elastic cord 3 mm with reflective tracer
+    category: drawcord
+    spec: "Round shock cord 3 mm with reflective tracer; with cord stoppers"
+    status: proposal
+  cord-stopper:
+    name: Cord stopper, single hole, matte black
+    category: hardware
+    spec: "Single-hole spring stopper for 3 mm cord, matte black"
+    status: proposal
+  eyelet-metal:
+    name: Metal eyelet 8 mm, matte black
+    category: hardware
+    spec: "Metal eyelet ID 8 mm with backing washer; interfacing patch behind"
+    status: proposal
+  reflective-transfer:
+    name: Retroreflective heat-transfer film
+    category: decoration
+    spec: "Silver retroreflective transfer (EN ISO 20471 class material if claims are made); wash test 25 cycles at 40 °C"
+    status: proposal
+    notiz: Markensignatur "reflektierende Prints"
+  label-main:
+    name: Woven main label
+    category: label
+    spec: "Damask woven label, KITETZU wordmark + 鬼徹, folded end, sewn into back neck seam centre"
+    status: proposal
+  label-size:
+    name: Woven size label
+    category: label
+    spec: "Woven size tab (XS–XXL) next to main label"
+    status: proposal
+  label-care:
+    name: Printed care/composition label
+    category: label
+    spec: "Printed satin label in left side seam, 15 cm above hem; fibre composition (EU 1007/2011), care symbols (ISO 3758), country of origin, manufacturer address, style no., batch"
+    status: proposal
+  hangtag:
+    name: Hang tag
+    category: packaging
+    spec: "Black board 400 gsm, KITETZU + drop number + individual piece number (e.g. 037/200), attached with black string through care label"
+    status: proposal
+  polybag:
+    name: Polybag
+    category: packaging
+    spec: "Recycled LDPE polybag with self-seal, suffocation warning (DE/EN), size sticker with style no., colour, size, barcode (EAN-13)"
+    status: proposal

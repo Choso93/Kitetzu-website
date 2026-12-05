@@ -1,0 +1,343 @@
+{
+  
+  "id": "ura-harajuku-streetwear",
+  "domain": "fashion",
+  "name": "Ura-Harajuku streetwear",
+  "aliases": [
+    "Ura-Hara",
+    "Tokyo backstreet streetwear"
+  ],
+  "era_id": "power-and-subculture",
+  "branch": "costume",
+  "time_period": {
+    "start": 1993,
+    "end": null,
+    "label": "1993–present"
+  },
+  "region": "Ura-Harajuku, Tokyo",
+  "summary": "Streetwear from the small shops on the backstreets of Harajuku in Tokyo, from 1993. It has the camouflage-print hoodie, the printed T-shirt and the branded sneaker, sold in small stores and tied to friends in music and design.",
+  "philosophy": {
+    "core_thesis": "A small shop on a backstreet is the centre of the style: a few friends make graphic clothes for their own scene, and the mark on the chest says who belongs.",
+    "design_principles": [
+      "Print a mascot, a pattern or a name on the T-shirt and the hoodie in flat colours.",
+      "Cover a hoodie or a jacket in a camouflage print in two to four colours.",
+      "Cut the T-shirt and the hoodie slightly boxy, 4 to 8 cm wider than the body.",
+      "Choose a sneaker with a clean low court shape and a small logo on the side.",
+      "Add a small trim detail: a woven label, a snap or a full zip.",
+      "Sell the piece in a small shop and let friends and artists add their own marks to it.",
+      "Pair the garment with a cap and a plain, washed jean."
+    ],
+    "anti_patterns": [
+      "Sharp tailoring and a pressed crease",
+      "Formal silk and satin",
+      "Delicate lace and frills",
+      "A mass-market logo on a plain, cheap T-shirt",
+      "Quiet, unmarked luxury",
+      "A skate-brand look with a hard, heavy fit"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 4,
+    "structure": 2,
+    "luxury": 2,
+    "technicality": 2,
+    "chromatic_intensity": 4
+  },
+  "silhouette": {
+    "shape": "A slightly boxy top over a straight or slim jean, finished by a cap and a clean low sneaker.",
+    "line": "A soft shoulder, a hoodie hem at the hip, and a jean hem that rests on the sneaker.",
+    "fit": "Relaxed on top and close on the leg; the garment is easy to move in but not as wide as the parent style.",
+    "proportion": "T-shirt 4 to 8 cm wider than the chest. Hoodie hem at the hip. Jean leg 18 to 22 cm at the hem. Cap crown 9 cm.",
+    "rules": [
+      "Drop the shoulder seam 2 to 5 cm below the natural line.",
+      "Keep the hoodie hem and cuff in a rib knit.",
+      "Cut the jean straight or slim, and let the hem rest on the shoe.",
+      "Place the main print on the chest or the back, at 15 to 30 cm in width.",
+      "Add a cap and a low sneaker."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "jersey",
+      "terry",
+      "denim",
+      "chino-twill"
+    ],
+    "secondary": [
+      "canvas",
+      "ripstop-nylon",
+      "felt"
+    ],
+    "avoid": [
+      "worsted-suiting",
+      "taffeta",
+      "satin",
+      "tulle",
+      "velvet",
+      "brocade"
+    ],
+    "rule": "Choose washable cotton from sport and work: jersey, terry and denim. Print the camouflage or the graphic on the cotton, not on a delicate cloth."
+  },
+  "construction": {
+    "methods": [
+      "boxy cut with a soft shoulder",
+      "ribbed cuff and hem",
+      "screen-printed chest graphic",
+      "all-over camouflage print",
+      "full zip with a hood",
+      "woven label and embroidered patch"
+    ],
+    "closures": "A full zip with a hood, a snap, or a plain pullover; trousers with a button fly or a drawcord.",
+    "details": "A woven neck label, a small embroidered patch, a camouflage lining and a sneaker with a side logo."
+  },
+  "surface": {
+    "finishes": [
+      "screen-printed",
+      "embroidered",
+      "garment-dyed",
+      "stonewashed",
+      "napped",
+      "matte"
+    ],
+    "pattern": "A camouflage print in two to four colours, a mascot or a name on the chest, and a plain block of colour.",
+    "gloss": "Cotton at 2–8 GU; a print at 10–40 GU; leather at 20–50 GU.",
+    "wear": "A new piece is prized; a washed and softened piece is also liked."
+  },
+  "palette": {
+    "strategy": "A base of black, white and grey, with a green camouflage family and one or two strong accent colours.",
+    "colours": [
+      {
+        "name": "Black",
+        "hex": "#141414",
+        "role": "hoodie and tee"
+      },
+      {
+        "name": "White",
+        "hex": "#F4F4F1",
+        "role": "tee and sneaker"
+      },
+      {
+        "name": "Camo olive",
+        "hex": "#5A6340",
+        "role": "camouflage ground"
+      },
+      {
+        "name": "Camo tan",
+        "hex": "#A89A6B",
+        "role": "camouflage"
+      },
+      {
+        "name": "Signal red",
+        "hex": "#D62828",
+        "role": "print accent"
+      },
+      {
+        "name": "Washed indigo",
+        "hex": "#3E5B88",
+        "role": "jean"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "cut and sew in small runs",
+      "screen printing of graphics",
+      "all-over camouflage printing",
+      "garment dyeing and washing",
+      "collaboration with artists and other labels"
+    ],
+    "scale": "A small shop and a small team at the start; later a chain of stores and many collaborations.",
+    "signs": "A woven neck label, a printed hang tag, and a heavy knit with a clean rib."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "hoodie",
+        "form": "Full-zip hooded sweatshirt in an all-over camouflage print",
+        "material": "terry",
+        "finish": "screen-printed"
+      },
+      {
+        "object": "t-shirt",
+        "form": "Boxy cotton T-shirt with a chest graphic",
+        "material": "jersey",
+        "finish": "screen-printed"
+      },
+      {
+        "object": "jeans",
+        "form": "Straight jeans with a washed face",
+        "material": "denim",
+        "finish": "stonewashed"
+      },
+      {
+        "object": "trousers",
+        "form": "Straight twill trousers with a drawcord and a camouflage lining",
+        "material": "chino-twill",
+        "finish": "garment-dyed"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "Tokyo backstreet streetwear",
+      "camouflage-print full-zip hoodie",
+      "boxy graphic T-shirt",
+      "low white leather sneaker with a side logo",
+      "flat-brim cap",
+      "straight washed jeans",
+      "street photograph, daylight",
+      "olive and tan camouflage",
+      "black and white base"
+    ],
+    "negative": [
+      "tailored suit",
+      "silk",
+      "evening gown",
+      "couture",
+      "formal shoes",
+      "lace"
+    ],
+    "canonical_works": [
+      {
+        "work": "Camouflage-print hoodie",
+        "maker": "Nigo",
+        "year": 1993
+      },
+      {
+        "work": "Bapesta sneaker",
+        "maker": "Nigo",
+        "year": 2002
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Bape Store Harajuku 2015",
+      "kind": "image",
+      "maker": "A Bathing Ape",
+      "credit": "Wpcpey",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bape_Store_Harajuku_2015.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Bape_Store_Harajuku_2015.jpg/960px-Bape_Store_Harajuku_2015.jpg"
+    },
+    {
+      "title": "Cat Street, Ura Harajuku 2",
+      "kind": "image",
+      "credit": "Aw1805",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cat_Street,_Ura_Harajuku_2.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Cat_Street%2C_Ura_Harajuku_2.jpg/960px-Cat_Street%2C_Ura_Harajuku_2.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [],
+    "rebelled_against": [],
+    "hybridized_with": [
+      "sneaker-culture"
+    ],
+    "echoes": [],
+    "subgenre_of": "streetwear"
+  },
+  "emotion": {
+    "target_response": "A feeling of belonging to a small, in-the-know scene: the viewer sees a playful, graphic look that friends share.",
+    "keywords": [
+      "playful",
+      "graphic",
+      "insider",
+      "urban",
+      "youthful",
+      "collectable"
+    ],
+    "brand_archetypes": [
+      "jester",
+      "explorer"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "Ura-Harajuku",
+      "Harajuku backstreet streetwear",
+      "camouflage hoodie",
+      "Tokyo streetwear",
+      "Japanese street label",
+      "Cat Street Tokyo",
+      "collectable sneaker and tee"
+    ],
+    "use_cases": [
+      "a Tokyo streetwear line or shop brief",
+      "a street fashion image prompt set in Harajuku",
+      "a costume brief for a youth film in Japan",
+      "a study note on the Japanese streetwear scene"
+    ],
+    "avoid_when": [
+      "the brief wants formal or tailored dress",
+      "the brief wants the wide, baggy west-coast look",
+      "the brief wants a quiet, no-logo luxury look"
+    ],
+    "modifiers": [
+      {
+        "request": "more luxury, quieter",
+        "toward": "quiet-luxury-fashion",
+        "how": "Remove the camouflage and the print, use a fine knit, and keep the straight leg."
+      },
+      {
+        "request": "less Tokyo, more west-coast",
+        "toward": "streetwear",
+        "how": "Widen the T-shirt and the jean, and swap the camouflage for a plain chest logo."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Ura-Harajuku",
+      "url": "https://en.wikipedia.org/wiki/Ura-Harajuku"
+    },
+    {
+      "title": "Wikipedia: A Bathing Ape",
+      "url": "https://en.wikipedia.org/wiki/A_Bathing_Ape"
+    },
+    {
+      "title": "Wikipedia: Nigo",
+      "url": "https://en.wikipedia.org/wiki/Nigo"
+    },
+    {
+      "title": "Wikipedia: Hiroshi Fujiwara",
+      "url": "https://en.wikipedia.org/wiki/Hiroshi_Fujiwara"
+    },
+    {
+      "title": "Wikipedia: Jun Takahashi",
+      "url": "https://en.wikipedia.org/wiki/Jun_Takahashi"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.5,
+      "min": 0.2,
+      "max": 0.9
+    },
+    "proportion_scale": {
+      "default": 0.6,
+      "min": 0.4,
+      "max": 0.85
+    },
+    "surface_gloss": {
+      "default": 10,
+      "min": 2,
+      "max": 50
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none",
+        "silver",
+        "steel",
+        "black"
+      ]
+    }
+  }
+}

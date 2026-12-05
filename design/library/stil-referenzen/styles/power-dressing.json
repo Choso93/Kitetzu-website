@@ -1,0 +1,360 @@
+{
+  
+  "id": "power-dressing",
+  "domain": "fashion",
+  "name": "Power dressing",
+  "aliases": [
+    "Power suit",
+    "Dress for success",
+    "Shoulder-pad suit",
+    "1980s office wear"
+  ],
+  "era_id": "power-and-subculture",
+  "branch": "costume",
+  "time_period": {
+    "start": 1980,
+    "end": 1990,
+    "label": "1980–1990"
+  },
+  "region": "New York, USA, and Milan, Italy",
+  "summary": "The working woman's suit of the 1980s. It has a tailored jacket with wide padded shoulders, a skirt or trousers in wool and a silk blouse with a bow. The colour is strong and plain.",
+  "philosophy": {
+    "core_thesis": "Dress is a uniform of authority. A woman at work wears the wide shoulder and the sharp line of the man's suit, and so claims the same standing.",
+    "design_principles": [
+      "Pad the shoulder so that it measures 2 to 4 cm wider than the natural shoulder line.",
+      "Cut the jacket to the hip, with a nipped waist or a straight box line.",
+      "Set the skirt hem at the knee, and cut the trouser straight with a pleat.",
+      "Choose a fine worsted wool, gabardine or crepe in a plain colour.",
+      "Pair the jacket with a silk blouse, a bow or a shirt, and keep the neck covered.",
+      "Match the jacket and the skirt or trouser in one cloth.",
+      "Finish with a gold button, a belt, a plain pump and a structured bag."
+    ],
+    "anti_patterns": [
+      "Soft, loose hippie layers",
+      "Frills and ruffles",
+      "A short mini skirt",
+      "Casual denim and jersey",
+      "Bright floral prints",
+      "Sloppy, wrinkled cloth"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 1,
+    "structure": 5,
+    "luxury": 4,
+    "technicality": 2,
+    "chromatic_intensity": 1
+  },
+  "silhouette": {
+    "shape": "An inverted triangle: a wide, padded shoulder, a narrow waist or straight body and a skirt or trouser that is slim to the knee.",
+    "line": "A strong horizontal shoulder, a hip-length jacket, and a hem at the knee.",
+    "fit": "Close at the waist and the hip; the shoulder stands out from the body on its pad.",
+    "proportion": "Shoulder pad 1 to 2 cm thick; jacket to the top of the thigh; skirt hem at mid-knee; lapel 8 to 10 cm.",
+    "rules": [
+      "Square the shoulder with a pad in the jacket and in the blouse.",
+      "Nip the jacket at the waist, or cut it straight in a long box shape.",
+      "Keep the skirt slim and at the knee.",
+      "Wear a bow or a plain shirt at the neck.",
+      "Match the colour of the jacket and the skirt."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "worsted-suiting",
+      "silk-twill",
+      "crepe-de-chine",
+      "gabardine"
+    ],
+    "secondary": [
+      "flannel",
+      "satin",
+      "poplin"
+    ],
+    "avoid": [
+      "denim",
+      "spandex-jersey",
+      "polar-fleece",
+      "corduroy",
+      "tartan"
+    ],
+    "rule": "Choose a fine, firm wool for the suit and a smooth silk for the blouse. The cloth must hold a sharp pad and a pressed crease."
+  },
+  "construction": {
+    "methods": [
+      "shoulder pad set in the sleeve head",
+      "canvas and wadding in the chest",
+      "tailored lining with a full inner pocket",
+      "pressed pleat and crease in the trouser",
+      "covered or gold buttons",
+      "silk blouse with a tie neck"
+    ],
+    "closures": "A single or double-breasted front with 2 to 6 buttons; a concealed zip on the skirt.",
+    "details": "Gold buttons, a notched or peak lapel, a pocket flap, a pussy-bow blouse and a slim belt."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "mercerised",
+      "napped"
+    ],
+    "pattern": "Plain colour, a fine pinstripe or a small check; no loud print.",
+    "gloss": "Wool at 2–5 GU; silk blouse at 20–40 GU; gold buttons at 80 GU.",
+    "wear": "The style wants a pressed, new look; a crease or a worn cuff weakens the authority."
+  },
+  "palette": {
+    "strategy": "Strong, plain suit colours with a pale blouse: navy, grey, black and a bold red or pink.",
+    "colours": [
+      {
+        "name": "Navy",
+        "hex": "#1C2541",
+        "role": "suit"
+      },
+      {
+        "name": "Charcoal",
+        "hex": "#3B3F45",
+        "role": "suit"
+      },
+      {
+        "name": "Power red",
+        "hex": "#B0192A",
+        "role": "jacket"
+      },
+      {
+        "name": "Ivory silk",
+        "hex": "#F1EBDD",
+        "role": "blouse"
+      },
+      {
+        "name": "Fuchsia",
+        "hex": "#C2185B",
+        "role": "jacket"
+      },
+      {
+        "name": "Brass gold",
+        "hex": "#B79A3E",
+        "role": "button"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "tailoring with a shoulder pad",
+      "ready-to-wear in large runs",
+      "designer collections in Milan and New York",
+      "pressing and steaming",
+      "silk blouse making"
+    ],
+    "scale": "Designer ready-to-wear and the high street: made in large runs, from the luxury label to the store brand.",
+    "signs": "A crisp pad line, a pressed edge, a lined sleeve and uniform buttons."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "suit-jacket",
+        "form": "Hip-length jacket with wide padded shoulders and gold buttons",
+        "material": "worsted-suiting",
+        "finish": "matte"
+      },
+      {
+        "object": "skirt",
+        "form": "Slim knee-length skirt that matches the jacket",
+        "material": "worsted-suiting",
+        "finish": "matte"
+      },
+      {
+        "object": "trousers",
+        "form": "Straight pleated trousers with a crease",
+        "material": "gabardine",
+        "finish": "matte"
+      },
+      {
+        "object": "blouse",
+        "form": "Silk blouse with a pussy bow and a small shoulder pad",
+        "material": "silk-twill",
+        "finish": "matte"
+      },
+      {
+        "object": "overcoat",
+        "form": "Long wide-shouldered coat",
+        "material": "flannel",
+        "finish": "napped"
+      },
+      {
+        "object": "shirt",
+        "form": "Crisp tailored shirt with a stiff collar",
+        "material": "poplin",
+        "finish": "mercerised"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1980s power suit",
+      "wide padded shoulders",
+      "tailored navy wool jacket",
+      "silk pussy bow blouse",
+      "knee-length pencil skirt",
+      "gold buttons",
+      "double-breasted blazer",
+      "executive woman",
+      "sharp pressed crease",
+      "boardroom",
+      "studio fashion photograph, even light"
+    ],
+    "negative": [
+      "denim",
+      "ruffles",
+      "floral print",
+      "jersey",
+      "sportswear",
+      "mini skirt"
+    ],
+    "canonical_works": [
+      {
+        "work": "Unstructured jacket for American Gigolo",
+        "maker": "Giorgio Armani",
+        "year": 1980
+      },
+      {
+        "work": "Seven Easy Pieces",
+        "maker": "Donna Karan",
+        "year": 1985
+      },
+      {
+        "work": "Dress for Success",
+        "maker": "John T. Molloy",
+        "year": 1975
+      },
+      {
+        "work": "Power suit collection",
+        "maker": "Giorgio Armani",
+        "year": 1982
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Margaret Thatcher (1983)",
+      "kind": "image",
+      "year": 1983,
+      "credit": "Rob Bogaerts",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Margaret_Thatcher_(1983).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Margaret_Thatcher_%281983%29.jpg/960px-Margaret_Thatcher_%281983%29.jpg"
+    },
+    {
+      "title": "Geraldine Ferraro at the 1984 Democratic National Convention",
+      "kind": "image",
+      "year": 1984,
+      "credit": "Los Angeles Times",
+      "licence": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Geraldine_Ferraro_at_the_1984_Democratic_National_Convention.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Geraldine_Ferraro_at_the_1984_Democratic_National_Convention.jpg/960px-Geraldine_Ferraro_at_the_1984_Democratic_National_Convention.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "english-bespoke-tailoring"
+    ],
+    "rebelled_against": [
+      "hippie-bohemian-dress"
+    ],
+    "hybridized_with": [],
+    "echoes": []
+  },
+  "emotion": {
+    "target_response": "A sense of authority and drive: the viewer sees a sharp, strong shape that says the wearer is in charge.",
+    "keywords": [
+      "authoritative",
+      "ambitious",
+      "sharp",
+      "polished",
+      "confident",
+      "formal"
+    ],
+    "brand_archetypes": [
+      "ruler",
+      "hero"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "power dressing",
+      "power suit",
+      "1980s office",
+      "shoulder pads",
+      "dress for success",
+      "career woman suit",
+      "padded shoulder blazer",
+      "executive style"
+    ],
+    "use_cases": [
+      "a costume brief for a 1980s office drama",
+      "a corporate fashion image prompt",
+      "a workwear line for women",
+      "a study note on gender and dress at work"
+    ],
+    "avoid_when": [
+      "the brief wants a soft or romantic look",
+      "the brief is casual, street or sport dress",
+      "the brief wants a minimal modern line without a shoulder pad"
+    ],
+    "modifiers": [
+      {
+        "request": "softer, minimal",
+        "toward": "minimalist-fashion",
+        "how": "Remove the pad and the gold, keep a plain cut in fine wool, and use a narrower shoulder."
+      },
+      {
+        "request": "more traditional",
+        "toward": "english-bespoke-tailoring",
+        "how": "Keep the cloth and the cut, drop the wide pad, and use a natural shoulder."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Power dressing",
+      "url": "https://en.wikipedia.org/wiki/Power_dressing"
+    },
+    {
+      "title": "Wikipedia: Giorgio Armani",
+      "url": "https://en.wikipedia.org/wiki/Giorgio_Armani"
+    },
+    {
+      "title": "Wikipedia: Shoulder pad",
+      "url": "https://en.wikipedia.org/wiki/Shoulder_pad_(fashion)"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.15,
+      "min": 0,
+      "max": 0.5
+    },
+    "proportion_scale": {
+      "default": 0.7,
+      "min": 0.4,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 8,
+      "min": 2,
+      "max": 40
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "yellow-gold",
+      "options": [
+        "yellow-gold",
+        "brass",
+        "silver",
+        "none"
+      ]
+    }
+  }
+}

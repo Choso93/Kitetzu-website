@@ -1,0 +1,346 @@
+{
+  
+  "id": "whalebone-stays",
+  "domain": "fashion",
+  "name": "Whalebone Stays",
+  "aliases": [
+    "Boned stays",
+    "Pair of stays",
+    "Eighteenth-century stays"
+  ],
+  "era_id": "court-and-guild",
+  "branch": "underwear",
+  "time_period": {
+    "start": 1700,
+    "end": 1790,
+    "label": "1700–1790"
+  },
+  "region": "England and France",
+  "summary": "The rigid bodice of the long eighteenth century. It was linen and silk stiffened with strips of whalebone and laced at the back. It pressed the torso into an upright cone under the gown.",
+  "philosophy": {
+    "core_thesis": "A lady stands straight because her stays hold her straight, and the gown above shows the cone that they build.",
+    "design_principles": [
+      "Cut the stays as a cone: wide at the shoulder, narrow at the waist, with a point at the front.",
+      "Stiffen the body with whalebone strips 3 to 6 mm wide, set 1 to 2 cm apart in sewn channels.",
+      "Join two or three layers of linen with a paste so that the cloth is stiff before any bone goes in.",
+      "Set the straps wide and low on the shoulder, so that the shoulders pull back and the chest lifts.",
+      "Lace the stays at the back with a spiral cord, and lace a second line at the front if the wearer has no help.",
+      "Cover the stays with silk, wool or leather, and bind each edge with a narrow strip of leather.",
+      "Wear the stays over a linen chemise, and never let them touch the skin."
+    ],
+    "anti_patterns": [
+      "A soft bodice with no bone",
+      "A curved, hourglass waist of the later nineteenth century",
+      "Elastic panels or stretch cloth",
+      "Machine stitch lines, which are straight and even",
+      "A rounded, low bust with a bare back"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 2,
+    "structure": 5,
+    "luxury": 3,
+    "technicality": 2,
+    "chromatic_intensity": 2
+  },
+  "silhouette": {
+    "shape": "An inverted cone with a flat, upright front, a narrow waist and a point at the lower front.",
+    "line": "A straight, tall line from the shoulder to the point; the back is flat and the shoulders sit far apart.",
+    "fit": "Hard and close on the ribs, with the weight of the garment on the hip bone, not on the shoulder.",
+    "proportion": "Length 38 to 45 cm at the front; waist 55 to 65 cm for a young woman; tabs below the waist 8 to 12 cm.",
+    "rules": [
+      "Keep the front flat from the neck to the point, with no curve at the stomach.",
+      "Cut the neck low and square, so that the chemise shows at the edge.",
+      "Cut the back narrow and pull it together with lacing.",
+      "Cut tabs below the waist so that the stays lie flat over the hip.",
+      "Leave a gap at the front for a decorated stomacher."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "linen-cloth",
+      "whalebone",
+      "satin"
+    ],
+    "secondary": [
+      "damask",
+      "brocade",
+      "cambric",
+      "kidskin",
+      "worsted-suiting",
+      "frame-knit-hosiery"
+    ],
+    "avoid": [
+      "spandex-jersey",
+      "powernet",
+      "nylon-sheer",
+      "jersey"
+    ],
+    "rule": "Make the body from two or three layers of strong linen, stiffen it with whalebone, and cover it with silk, wool or leather."
+  },
+  "construction": {
+    "methods": [
+      "layers of linen pasted together",
+      "whalebone strips in sewn channels",
+      "hand-sewn bound eyelets",
+      "spiral cord lace at the back",
+      "leather binding at each edge",
+      "tabs cut below the waist"
+    ],
+    "closures": "A cord laces through two rows of hand-sewn eyelets at the back; some stays also lace at the front.",
+    "details": "Shoulder straps that tie or pin at the front, and an open front for a stomacher. A busk pocket and a bound edge of kidskin or ribbon."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "glazed",
+      "embroidered",
+      "block-printed"
+    ],
+    "pattern": "Plain linen for the working woman; for the court, silk with small floral embroidery or a woven pattern.",
+    "gloss": "Linen and wool at 2–6 GU; silk satin and damask at 20–45 GU.",
+    "wear": "A used pair of stays takes the shape of one body; the bone bends, the linen darkens at the waist, and the eyelets show wear."
+  },
+  "palette": {
+    "strategy": "Natural linen and undyed bone inside the gown; a single pale or deep colour of silk for stays that show.",
+    "colours": [
+      {
+        "name": "Natural linen",
+        "hex": "#D9CBB0",
+        "role": "body and lining"
+      },
+      {
+        "name": "Bone white",
+        "hex": "#EFE6D2",
+        "role": "chemise and binding"
+      },
+      {
+        "name": "Rose silk",
+        "hex": "#C98A8E",
+        "role": "cover of court stays"
+      },
+      {
+        "name": "Indigo wool",
+        "hex": "#2B3A5E",
+        "role": "cover of day stays"
+      },
+      {
+        "name": "Buff leather",
+        "hex": "#B89368",
+        "role": "edge binding"
+      },
+      {
+        "name": "Claret",
+        "hex": "#6E2434",
+        "role": "cover of stays for show"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "cut by a master stay-maker, who was a man",
+      "paste and quilt of the linen layers",
+      "cut and shave of the whalebone strips",
+      "hand-sewn bone channels",
+      "eyelets sewn by hand with silk thread"
+    ],
+    "scale": "Made to measure by a trade of stay-makers; each pair took several days to make and fitted one body.",
+    "signs": "Hand-sewn channels with small, even stitches, a bone in each channel, hand-bound eyelets, and a flat front with a point."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "stays",
+        "form": "Full-boned stays with tabs, laced at the back, covered in silk",
+        "material": "satin",
+        "finish": "embroidered"
+      },
+      {
+        "object": "stays",
+        "form": "Working-class stays in plain linen with a leather binding",
+        "material": "linen-cloth",
+        "finish": "matte"
+      },
+      {
+        "object": "stays",
+        "form": "Court stays with an open front for a stomacher, in a woven silk",
+        "material": "damask",
+        "finish": "glazed"
+      },
+      {
+        "object": "slip",
+        "form": "Linen chemise worn under the stays",
+        "material": "cambric",
+        "finish": "matte"
+      },
+      {
+        "object": "stockings",
+        "form": "Knitted silk stockings tied below the knee",
+        "material": "frame-knit-hosiery",
+        "finish": "matte"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "eighteenth-century stays",
+      "whalebone boning",
+      "linen and silk",
+      "laced at the back",
+      "conical torso",
+      "museum garment on a stand",
+      "hand-sewn eyelets",
+      "bound edges",
+      "stomacher front",
+      "natural linen",
+      "soft museum light",
+      "1740s"
+    ],
+    "negative": [
+      "modern bra",
+      "elastic",
+      "hourglass corset",
+      "lace trim lingerie",
+      "machine stitch",
+      "neon colour"
+    ],
+    "canonical_works": [
+      {
+        "work": "Stays with silk cover, British",
+        "maker": "unknown British stay-maker",
+        "year": 1780
+      },
+      {
+        "work": "Stays, probably American",
+        "maker": "unknown stay-maker",
+        "year": 1750
+      },
+      {
+        "work": "Plate Tailleur de corps, Encyclopédie",
+        "maker": "Denis Diderot and Jean le Rond d'Alembert",
+        "year": 1762
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "British stays, late 18th century, front",
+      "kind": "image",
+      "credit": "Metropolitan Museum of Art",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Stays_MET_13.49.1_F.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Stays_MET_13.49.1_F.jpg/960px-Stays_MET_13.49.1_F.jpg",
+      "maker": "British stay-maker",
+      "year": 1780
+    },
+    {
+      "title": "Stays, probably American, 18th century, front",
+      "kind": "image",
+      "credit": "Metropolitan Museum of Art",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Stays_MET_CI44.86_F.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Stays_MET_CI44.86_F.jpg/960px-Stays_MET_CI44.86_F.jpg",
+      "maker": "probably American stay-maker",
+      "year": 1750
+    }
+  ],
+  "lineage": {
+    "evolved_from": [],
+    "rebelled_against": [],
+    "hybridized_with": [],
+    "echoes": [],
+    "root": "The pair of stays is a root of the underwear branch. The boned bodice of the sixteenth century is the older form, and no earlier style of the branch is in the data."
+  },
+  "emotion": {
+    "target_response": "A feeling of order and discipline: an upright body, a firm line and the quiet skill of the stay-maker.",
+    "keywords": [
+      "upright",
+      "rigid",
+      "disciplined",
+      "hand-made",
+      "formal"
+    ],
+    "brand_archetypes": [
+      "ruler",
+      "sage"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "stays",
+      "whalebone stays",
+      "eighteenth-century corset",
+      "pair of stays",
+      "boned bodice",
+      "georgian underwear",
+      "rococo foundation",
+      "stomacher"
+    ],
+    "use_cases": [
+      "a costume brief for a period film",
+      "a museum label or object study",
+      "a historical reconstruction of court dress",
+      "a period-correct fashion image prompt"
+    ],
+    "avoid_when": [
+      "the brief wants a modern or Victorian hourglass corset",
+      "the brief wants elastic or comfort",
+      "the brief is a nineteenth-century lingerie look"
+    ],
+    "modifiers": [
+      {
+        "request": "curved waist",
+        "toward": "victorian-corsetry",
+        "how": "Cut the waist smaller, curve the hip, and add a steel busk and metal eyelets; keep the bone."
+      },
+      {
+        "request": "fully court dress",
+        "toward": "rococo-court-dress",
+        "how": "Add the wide hoop and the silk gown, and keep the stays flat and conical under them."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Stays (clothing)",
+      "url": "https://en.wikipedia.org/wiki/Stays_(clothing)"
+    },
+    {
+      "title": "Wikipedia: Corset",
+      "url": "https://en.wikipedia.org/wiki/Corset"
+    },
+    {
+      "title": "Wikipedia: Baleen",
+      "url": "https://en.wikipedia.org/wiki/Baleen"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.2,
+      "min": 0,
+      "max": 0.6,
+      "note": "Working stays are plain; court stays carry silk embroidery."
+    },
+    "proportion_scale": {
+      "default": 0.7,
+      "min": 0.4,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 10,
+      "min": 2,
+      "max": 45
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none"
+      ]
+    }
+  }
+}

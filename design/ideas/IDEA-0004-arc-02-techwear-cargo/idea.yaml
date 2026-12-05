@@ -1,0 +1,18 @@
+# Ideen-Karte – Kreativphase. Status: raw | explore | shortlist | approved (→ Style) | parked | rejected
+id: IDEA-0004
+title: ARC 02 – Techwear-Cargohose
+status: raw
+created: 2026-12-05
+author: claude-vorschlag        # Startidee aus der Marken-DNA, vom Team zu bewerten
+collection_target: TBD
+blocks: []
+tags: ['bottoms', 'cargo', 'set', 'reflective']
+style_refs: ['techwear', 'gorpcore']            # IDs aus library/stil-referenzen
+colors: ['onyx', 'ghost', 'reflective-silver']
+description: >-
+  Weite Cargohose aus Ripstop mit Reflex-Paspeln, Bein-Zip-Taschen und Kordelzug am Saum – passend zum Windbreaker als Set.
+why_kitetzu: >-
+  Erweitert die Linie um Hosen; Grundschnitt pants_basic (cargo) im Generator vorhanden.
+references: []                 # Bilder/Skizzen in diesem Ordner ablegen und hier auflisten
+notes: []
+ip_check: offen                # offen | ok – keine fremden Figuren, Logos, Namen, Szenen

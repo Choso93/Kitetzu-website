@@ -1,0 +1,5 @@
+# KITETZU design skill: database, tech pack, supplier package
+pyyaml>=6.0
+openpyxl>=3.1
+# sewing pattern generator (vendored in ../sewing-pattern-generator)
+-r ../sewing-pattern-generator/requirements.txt

@@ -1,0 +1,18 @@
+# Ideen-Karte – Kreativphase. Status: raw | explore | shortlist | approved (→ Style) | parked | rejected
+id: IDEA-0002
+title: Klingen-Naht (diagonale Teilungsnaht)
+status: raw
+created: 2026-12-05
+author: claude-vorschlag        # Startidee aus der Marken-DNA, vom Team zu bewerten
+collection_target: TBD
+blocks: ['crewneck-oversize', 'windbreaker-oversize']
+tags: ['style-line', 'colour-blocking', 'piping']
+style_refs: ['japanese-avant-garde-fashion', 'techwear']            # IDs aus library/stil-referenzen
+colors: ['onyx', 'kitetzu-red']
+description: >-
+  Diagonale Teilungsnaht von der linken Schulter zur rechten Hüfte wie ein Schwerthieb; die untere Hälfte in Kontrastfarbe oder mit Reflexpaspel.
+why_kitetzu: >-
+  Übersetzt die Klingen-Metapher der Marke in Konstruktion statt Print.
+references: []                 # Bilder/Skizzen in diesem Ordner ablegen und hier auflisten
+notes: []
+ip_check: offen                # offen | ok – keine fremden Figuren, Logos, Namen, Szenen

@@ -1,0 +1,361 @@
+{
+  
+  "id": "crinoline-and-bustle-dress",
+  "domain": "fashion",
+  "name": "Crinoline and bustle dress",
+  "aliases": [
+    "Cage crinoline dress",
+    "Victorian bustle dress",
+    "Second Empire dress"
+  ],
+  "era_id": "victorian-dress",
+  "branch": "costume",
+  "time_period": {
+    "start": 1856,
+    "end": 1889,
+    "label": "1856–1889"
+  },
+  "region": "Paris, France, and London, England",
+  "summary": "The dress of the Second Empire: a vast bell skirt on a steel cage from 1856, then a bustle from 1870, in strong silk.",
+  "philosophy": {
+    "core_thesis": "The skirt is the dress: a steel cage and then a bustle carry yards of silk, and the couture house sets the shape each season.",
+    "design_principles": [
+      "Carry the skirt on a cage of 12 to 20 steel hoops; the hem is up to 3 m across.",
+      "Cut the bodice close to the body, with a pointed front and a waist at 56 to 63 cm.",
+      "Use 10 to 20 m of silk for a day skirt, and up to 40 m for a ball gown.",
+      "In the 1870s, move the fullness to the back on a bustle pad of wire and horsehair.",
+      "Drape the overskirt in swags at the back, and add a train for evening.",
+      "Trim the skirt with flounces, pleats, bows and braid in rows.",
+      "Use the new strong dyes, so that the colour is deep and bright."
+    ],
+    "anti_patterns": [
+      "A skirt that hangs straight from the waist",
+      "A soft waist with no stays",
+      "Pale muslin with no lining",
+      "A bare, plain skirt with no trim",
+      "A short hem that shows the leg",
+      "Stretch cloth or thin jersey"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 5,
+    "structure": 4,
+    "luxury": 5,
+    "technicality": 2,
+    "chromatic_intensity": 4
+  },
+  "silhouette": {
+    "shape": "In the 1860s, a fitted bodice sits over a very wide dome of skirt. In the 1870s and 1880s, the front is flat and the drape forms a shelf at the back.",
+    "line": "A low sloped shoulder, a pointed waist, and a skirt that grows into a bell, then moves back into a train.",
+    "fit": "Tight and boned at the torso; the skirt stands free of the legs on its cage or its bustle pad.",
+    "proportion": "The waist is 56 to 63 cm. The cage hem is up to 3 m across. The bustle shelf is 20 to 30 cm out from the back. The train is 30 to 60 cm long on the floor.",
+    "rules": [
+      "Lace the corset first, then the cage or the pad, then the petticoats, then the dress.",
+      "Cut the skirt in gores so that it opens in a bell over the cage.",
+      "Draw the cloth up at the back into puffs and swags over the bustle.",
+      "Trim the hem in rows of flounces, braid or pleats.",
+      "Add gloves, a bonnet or a small hat, and a parasol."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "taffeta",
+      "satin",
+      "tulle",
+      "velvet"
+    ],
+    "secondary": [
+      "silk-twill",
+      "machine-lace",
+      "bobbin-lace",
+      "poplin",
+      "chiffon",
+      "cambric"
+    ],
+    "avoid": [
+      "denim",
+      "jersey",
+      "spandex-jersey",
+      "polar-fleece",
+      "tweed"
+    ],
+    "rule": "Choose a silk with body: glazed taffeta and satin for the skirt, tulle for the ball gown, velvet for the bodice."
+  },
+  "construction": {
+    "methods": [
+      "cage of steel hoops on tapes",
+      "bustle pad of horsehair and wire",
+      "boned and lined fitted bodice",
+      "skirt cut in gores",
+      "flounces and ruching sewn by hand and machine",
+      "toile fitted on the client"
+    ],
+    "closures": "Hooks and eyes down the front of the bodice; the skirt closes at the back with hooks and tapes.",
+    "details": "A pointed waist, a bertha collar on the ball gown, ribbon bows, rows of braid, a draped overskirt, and a train for evening."
+  },
+  "surface": {
+    "finishes": [
+      "synthetic-dyed",
+      "glazed",
+      "matte",
+      "embroidered"
+    ],
+    "pattern": "Plain strong colour, striped or shot silk, and rows of trim; a ball gown carries tulle and flowers.",
+    "gloss": "Taffeta and satin at 35–65 GU; velvet at 8–15 GU.",
+    "wear": "Silk splits along the fold and the weight of the skirt strains the seams; the dress is re-trimmed and re-cut with each change of line."
+  },
+  "palette": {
+    "strategy": "Strong coloured silks from the new dyes for day; white and pale tones with flowers for the ball.",
+    "colours": [
+      {
+        "name": "Mauve",
+        "hex": "#8F5E9C",
+        "role": "day dress"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#B0306A",
+        "role": "day dress"
+      },
+      {
+        "name": "Emerald",
+        "hex": "#1E6B4F",
+        "role": "evening"
+      },
+      {
+        "name": "Royal blue",
+        "hex": "#2B4C8C",
+        "role": "day dress"
+      },
+      {
+        "name": "Ball-gown white",
+        "hex": "#F2EEE3",
+        "role": "tulle"
+      },
+      {
+        "name": "Black jet",
+        "hex": "#1C1C1F",
+        "role": "trim"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "haute couture to the measure of the client",
+      "toile fitting",
+      "steel hoop making by machine",
+      "hand finish of trim and flounces"
+    ],
+    "scale": "A court dressmaker makes the couture dress for the court. A local dressmaker makes a copy at a lower price. A factory makes the cage.",
+    "signs": "A steel cage or bustle pad, a boned and lined bodice, deep hem trim, and a tape and hook fastening."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "dress",
+        "form": "Day dress with a cage crinoline skirt in glazed silk",
+        "material": "taffeta",
+        "finish": "glazed"
+      },
+      {
+        "object": "evening-gown",
+        "form": "Ball gown with tiers of tulle over a silk skirt",
+        "material": "tulle",
+        "finish": "matte"
+      },
+      {
+        "object": "dress",
+        "form": "Bustle dress with a draped overskirt and a train",
+        "material": "satin",
+        "finish": "synthetic-dyed"
+      },
+      {
+        "object": "skirt",
+        "form": "Skirt of silk twill with rows of flounces",
+        "material": "silk-twill",
+        "finish": "synthetic-dyed"
+      },
+      {
+        "object": "blouse",
+        "form": "Fitted bodice of velvet with a pointed waist",
+        "material": "velvet",
+        "finish": "embroidered"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1860s crinoline gown",
+      "steel cage hoop skirt",
+      "1880s bustle dress",
+      "draped overskirt with a train",
+      "deep mauve silk taffeta",
+      "tulle ball gown",
+      "fitted pointed bodice",
+      "flounces and braid trim",
+      "Second Empire salon",
+      "winter light, painted portrait",
+      "silk gloves and a bonnet"
+    ],
+    "negative": [
+      "straight skirt",
+      "short hem",
+      "denim",
+      "stretch fabric",
+      "modern zip",
+      "logo"
+    ],
+    "canonical_works": [
+      {
+        "work": "The Empress Eugénie Surrounded by Her Ladies",
+        "maker": "Franz Xaver Winterhalter",
+        "year": 1855
+      },
+      {
+        "work": "Portrait of Madame Moitessier",
+        "maker": "Jean-Auguste-Dominique Ingres",
+        "year": 1856
+      },
+      {
+        "work": "Madame X",
+        "maker": "John Singer Sargent",
+        "year": 1884
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Crinoline japon, objectnr KA 20000.jpg",
+      "kind": "image",
+      "credit": "Amsterdam Museum",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Crinoline_japon,_objectnr_KA_20000.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Crinoline_japon%2C_objectnr_KA_20000.jpg/960px-Crinoline_japon%2C_objectnr_KA_20000.jpg",
+      "year": 1855
+    },
+    {
+      "title": "Crinoline fashion 1860.jpg",
+      "kind": "image",
+      "credit": "Unknown artist",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Crinoline_fashion_1860.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Crinoline_fashion_1860.jpg/960px-Crinoline_fashion_1860.jpg",
+      "year": 1860
+    },
+    {
+      "title": "Young woman in a long dress, jacket and crinoline, 1860s",
+      "kind": "image",
+      "credit": "State Library of Queensland",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:StateLibQld_2_123366_Young_woman_wearing_a_long_dress,_jacket_and_crinoline,_1860-1870.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/StateLibQld_2_123366_Young_woman_wearing_a_long_dress%2C_jacket_and_crinoline%2C_1860-1870.jpg/960px-StateLibQld_2_123366_Young_woman_wearing_a_long_dress%2C_jacket_and_crinoline%2C_1860-1870.jpg",
+      "year": 1865
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "empire-line-dress"
+    ],
+    "rebelled_against": [],
+    "hybridized_with": [],
+    "echoes": [
+      "victorian-interior",
+      "victorian-manufacture"
+    ]
+  },
+  "emotion": {
+    "target_response": "A sense of display and wealth: the viewer sees a large, bright skirt and reads rank and effort.",
+    "keywords": [
+      "lavish",
+      "grand",
+      "formal",
+      "ornate",
+      "constrained",
+      "theatrical"
+    ],
+    "brand_archetypes": [
+      "ruler",
+      "creator"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "crinoline",
+      "bustle dress",
+      "hoop skirt",
+      "Victorian ball gown",
+      "Second Empire dress",
+      "1860s gown",
+      "Worth gown"
+    ],
+    "use_cases": [
+      "a period costume brief for a Victorian drama",
+      "a museum label for a 19th century gown",
+      "a fashion image prompt for a ball in Paris in 1865",
+      "a gown with a full tulle skirt for a bridal line"
+    ],
+    "avoid_when": [
+      "the brief is for easy movement",
+      "the brief is a 1920s or later dress",
+      "the brief wants a plain, light, soft dress"
+    ],
+    "modifiers": [
+      {
+        "request": "lighter, shorter, modern",
+        "toward": "garconne-flapper-dress",
+        "how": "Drop the cage, the corset and the train; cut a straight chemise at knee length."
+      },
+      {
+        "request": "plain, white, high-waisted",
+        "toward": "empire-line-dress",
+        "how": "Remove the cage, lift the waist under the bust, and use white muslin."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Crinoline",
+      "url": "https://en.wikipedia.org/wiki/Crinoline"
+    },
+    {
+      "title": "Wikipedia: Bustle",
+      "url": "https://en.wikipedia.org/wiki/Bustle"
+    },
+    {
+      "title": "Wikipedia: 1850–1865 in Western fashion",
+      "url": "https://en.wikipedia.org/wiki/1850%E2%80%931865_in_Western_fashion"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.7,
+      "min": 0.3,
+      "max": 1,
+      "note": "A day dress carries braid and flounces; a ball gown carries tulle, flowers and beads."
+    },
+    "proportion_scale": {
+      "default": 0.9,
+      "min": 0.6,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 45,
+      "min": 10,
+      "max": 70
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none",
+        "silver",
+        "yellow-gold",
+        "black"
+      ]
+    }
+  }
+}

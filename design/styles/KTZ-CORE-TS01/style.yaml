@@ -1,0 +1,59 @@
+# Style-Spezifikation – siehe KTZ-A01-WB01/style.yaml für alle Felder mit Erklärung.
+id: KTZ-CORE-TS01
+name_en: KITETZU Oversized Tee
+name_de: KITETZU Oversize-Shirt
+collection: CORE
+status: released
+version: 1
+updated: 2026-12-05
+source_ideas: []
+quelle: Website (Kategorie "T-SHIRTS", Marquee "OVERSIZE ・ 280 GSM", Produkthinweis Oversize-Fit)
+
+description_de: Oversize-T-Shirt aus 280-GSM-Jersey, fällt bewusst groß aus.
+description_en: Oversized short-sleeve T-shirt in 280 gsm heavy jersey, dropped shoulder, rib neckband.
+
+block: tee-oversize
+pattern:
+  sizes: [S, M, L, XL]
+  base_size: M
+  formats: [a0, dxf]
+  options: {}
+  construction_mm: {}
+
+colorways:
+  - code: ONX
+    name: Onyx
+    parts: {body: onyx, rib: onyx}
+
+bom:
+  - {material: jersey-280, placement: "Body, sleeves", color_part: body}
+  - {material: rib-2x2, placement: Neckband, color_part: rib}
+  - {trim: label-main, placement: CB neck, qty: 1}
+  - {trim: label-size, placement: Next to main label, qty: 1}
+  - {trim: label-care, placement: Left side seam, 15 cm above hem, qty: 1}
+  - {trim: hangtag, placement: Through care label, qty: 1}
+  - {trim: polybag, placement: Packing, qty: 1}
+
+artwork: []
+construction_extra: []
+
+labels_packaging:
+  care_instructions: TBD
+  country_of_origin: TBD
+  folding: "Fold 25 × 30 cm, print side up"
+
+order:
+  quantity_total: TBD
+  size_split: TBD
+  target_fob_eur: TBD
+  retail_eur: TBD
+  ex_factory: TBD
+  supplier: TBD
+
+extra_poms: []
+open_questions:
+  - Welche Farben/Prints gibt es bei den Shirts?
+  - Zusammensetzung des 280-GSM-Jerseys bestätigen
+
+revisions:
+  - {version: 1, date: 2026-12-05, note: "Angelegt aus Website-Angaben"}

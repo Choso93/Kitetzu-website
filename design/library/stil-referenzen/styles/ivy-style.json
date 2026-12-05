@@ -1,0 +1,354 @@
+{
+  
+  "id": "ivy-style",
+  "domain": "fashion",
+  "name": "Ivy style",
+  "aliases": [
+    "Ivy League look",
+    "American trad",
+    "Natural-shoulder style",
+    "Eastern establishment dress"
+  ],
+  "era_id": "war-and-new-look",
+  "branch": "costume",
+  "time_period": {
+    "start": 1950,
+    "end": 1969,
+    "label": "1950–1969"
+  },
+  "region": "Northeastern United States (Ivy League campuses)",
+  "summary": "The dress of the American college man: an unpadded, natural-shouldered sack jacket, an oxford button-down shirt, chinos and flannels, worn with ease.",
+  "philosophy": {
+    "core_thesis": "A man's dress is plain, a little worn and made to last; it shows that he belongs and does not show that he tries.",
+    "design_principles": [
+      "Cut the jacket on a straight sack line with a natural shoulder and no pad.",
+      "Use a 3-roll-2 front with a soft lapel, and a single vent at the back.",
+      "Wear an oxford cloth shirt with a button-down collar that rolls in a soft curve.",
+      "Pair the jacket with flannel grey trousers or cotton chinos with a plain front and a cuff of 4 cm.",
+      "Choose tweed, flannel or seersucker by the season, and cotton oxford in pale stripes.",
+      "Add a knit tie, a Shetland jumper or a repp-striped tie in two or three colours.",
+      "Keep shoes in brown leather with a thick sole, and let them age."
+    ],
+    "anti_patterns": [
+      "Padded, square shoulders",
+      "A tight, cropped jacket",
+      "Shiny or stretch suiting",
+      "A collar with no roll",
+      "A bold logo or a loud print",
+      "Spotless, new, stiff clothes"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 2,
+    "structure": 3,
+    "luxury": 3,
+    "technicality": 1,
+    "chromatic_intensity": 3
+  },
+  "silhouette": {
+    "shape": "A straight, easy line from the shoulder to the hem, with no waist suppression.",
+    "line": "A soft, natural shoulder, a 3-roll-2 lapel, a straight trouser and a button-down collar.",
+    "fit": "Easy on the chest and the waist; the jacket hangs straight from the shoulder.",
+    "proportion": "Jacket length to the base of the thumb; lapel about 7 cm; trouser with a straight leg, a plain front and a 4 cm cuff.",
+    "rules": [
+      "Leave the shoulder unpadded so that it follows the line of the body.",
+      "Roll the top button of the front so that the lapel curves in one line.",
+      "Mix a tweed jacket with grey flannel trousers, and a blue shirt with a plain tie.",
+      "Wear brown leather shoes, and let them show wear.",
+      "Keep colour in the tie, the sock and the shirt stripe."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "oxford-cloth",
+      "chino-twill",
+      "tweed",
+      "flannel"
+    ],
+    "secondary": [
+      "seersucker",
+      "gingham",
+      "fair-isle-knit",
+      "khaki-drill",
+      "poplin",
+      "worsted-suiting",
+      "harris-tweed",
+      "corduroy",
+      "houndstooth"
+    ],
+    "avoid": [
+      "satin",
+      "velvet",
+      "spandex-jersey",
+      "polar-fleece",
+      "taffeta"
+    ],
+    "rule": "Choose a natural cloth with a dry hand: oxford cotton for the shirt, chino twill for the trouser, and tweed or flannel for the jacket."
+  },
+  "construction": {
+    "methods": [
+      "unlined or half-lined sack jacket",
+      "natural shoulder with no pad",
+      "button-down collar on the shirt",
+      "back loop and a box pleat on the shirt",
+      "plain-front trousers with a cuff",
+      "cinch strap at the back of the trousers"
+    ],
+    "closures": "Three buttons with the top one rolled; a button-down collar; a plain fly with a button.",
+    "details": "A hook vent, a flap pocket, a patch pocket, a keeper loop on the shirt, and leather elbow patches on the jumper."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "napped",
+      "fulled",
+      "sanforised",
+      "mercerised"
+    ],
+    "pattern": "Plain, or a stripe, check, madras plaid or a repp tie; tweed in muted herringbones.",
+    "gloss": "All cloth at 1–5 GU; the surface is dry and a little soft.",
+    "wear": "The style wants a worn look: a collar that frays, a jumper that is darned, a shoe that is scuffed."
+  },
+  "palette": {
+    "strategy": "Muted greys, navy, olive and tan, with one bright accent in the tie or the sock.",
+    "colours": [
+      {
+        "name": "Oxford blue",
+        "hex": "#B7CBE0",
+        "role": "shirt"
+      },
+      {
+        "name": "Flannel grey",
+        "hex": "#8A8D91",
+        "role": "trousers"
+      },
+      {
+        "name": "Khaki",
+        "hex": "#B5A27A",
+        "role": "chinos"
+      },
+      {
+        "name": "Heather brown",
+        "hex": "#7B6A55",
+        "role": "tweed jacket"
+      },
+      {
+        "name": "Navy",
+        "hex": "#1F2A44",
+        "role": "blazer"
+      },
+      {
+        "name": "Repp red",
+        "hex": "#8E2A33",
+        "role": "tie"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "ready-to-wear cut by the clothier",
+      "woven oxford cloth and chino twill by the mill",
+      "knit by the Shetland hand frame",
+      "wash and wear until the cloth softens"
+    ],
+    "scale": "Made in large runs by clothiers in New York and New England and sold at the campus shop; it was a plain, repeated uniform.",
+    "signs": "A rolled lapel, a button-down collar, a natural shoulder and a back loop on the shirt."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "suit-jacket",
+        "form": "Three-button sack jacket with a natural shoulder",
+        "material": "tweed",
+        "finish": "matte"
+      },
+      {
+        "object": "trousers",
+        "form": "Plain-front chinos with a cuff",
+        "material": "chino-twill",
+        "finish": "matte"
+      },
+      {
+        "object": "shirt",
+        "form": "Button-down shirt with a collar that rolls",
+        "material": "oxford-cloth",
+        "finish": "sanforised"
+      },
+      {
+        "object": "knit-jumper",
+        "form": "Shetland crew-neck jumper",
+        "material": "fair-isle-knit",
+        "finish": "matte"
+      },
+      {
+        "object": "overcoat",
+        "form": "Covert-cloth overcoat to the knee",
+        "material": "flannel",
+        "finish": "napped"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1950s Ivy League campus style",
+      "natural shoulder sack jacket",
+      "oxford button-down shirt",
+      "grey flannel trousers",
+      "khaki chinos with a cuff",
+      "Shetland jumper",
+      "repp stripe tie",
+      "brown leather loafers",
+      "college quad, autumn light",
+      "documentary photograph, 35 mm film"
+    ],
+    "negative": [
+      "padded shoulders",
+      "slim cropped jacket",
+      "stretch fabric",
+      "logo",
+      "bright neon",
+      "sportswear"
+    ],
+    "canonical_works": [
+      {
+        "work": "Take Ivy",
+        "maker": "Teruyoshi Hayashida",
+        "year": 1965
+      },
+      {
+        "work": "Button-down oxford shirt",
+        "maker": "Brooks Brothers",
+        "year": 1896
+      },
+      {
+        "work": "The Man in the Gray Flannel Suit",
+        "maker": "Nunnally Johnson",
+        "year": 1956
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "President Kennedy at a Harvard-Columbia football game, 1963",
+      "kind": "image",
+      "credit": "US National Archives",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:President_John_F._Kennedy_Attends_a_Harvard-Columbia_Football_Game,_Cambridge,_Massachusetts_-_DPLA_-_c1c2896398b262e0c228bf98acdbcabf.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/President_John_F._Kennedy_Attends_a_Harvard-Columbia_Football_Game%2C_Cambridge%2C_Massachusetts_-_DPLA_-_c1c2896398b262e0c228bf98acdbcabf.jpg/960px-President_John_F._Kennedy_Attends_a_Harvard-Columbia_Football_Game%2C_Cambridge%2C_Massachusetts_-_DPLA_-_c1c2896398b262e0c228bf98acdbcabf.jpg",
+      "year": 1963
+    },
+    {
+      "title": "President Kennedy, portrait photograph, 1961",
+      "kind": "image",
+      "credit": "Cecil W. Stoughton",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:President_and_First_Lady,_Portrait_Photograph._President_Kennedy,_Mrs._Kennedy._White_House,_Yellow_Oval_Room._-_NARA_-_194262.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/President_and_First_Lady%2C_Portrait_Photograph._President_Kennedy%2C_Mrs._Kennedy._White_House%2C_Yellow_Oval_Room._-_NARA_-_194262.jpg/960px-President_and_First_Lady%2C_Portrait_Photograph._President_Kennedy%2C_Mrs._Kennedy._White_House%2C_Yellow_Oval_Room._-_NARA_-_194262.jpg",
+      "maker": "Cecil W. Stoughton",
+      "year": 1961
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "english-bespoke-tailoring"
+    ],
+    "rebelled_against": [],
+    "hybridized_with": [],
+    "echoes": []
+  },
+  "emotion": {
+    "target_response": "A sense of ease and place: the viewer sees a plain, worn, well-made outfit and reads quiet confidence.",
+    "keywords": [
+      "casual",
+      "preppy",
+      "collegiate",
+      "understated",
+      "relaxed",
+      "traditional"
+    ],
+    "brand_archetypes": [
+      "everyman",
+      "sage"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "ivy style",
+      "ivy league look",
+      "trad",
+      "preppy",
+      "button-down oxford",
+      "natural shoulder",
+      "1950s college",
+      "sack jacket"
+    ],
+    "use_cases": [
+      "a period costume brief for a 1950s campus or office",
+      "a menswear collection with a trad base",
+      "a fashion image prompt for a college quad",
+      "a study note on American menswear"
+    ],
+    "avoid_when": [
+      "the brief wants a sharp, slim, Italian cut",
+      "the brief is formal black tie",
+      "the brief wants technical or sports cloth"
+    ],
+    "modifiers": [
+      {
+        "request": "sharper, slimmer, London",
+        "toward": "mod-and-mini",
+        "how": "Slim the jacket, shorten it, narrow the trouser, and add a strong stripe."
+      },
+      {
+        "request": "more formal, built",
+        "toward": "english-bespoke-tailoring",
+        "how": "Pad and canvas the shoulder, cut a waist, and use a fine worsted."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Ivy Style",
+      "url": "https://en.wikipedia.org/wiki/Ivy_Style"
+    },
+    {
+      "title": "Wikipedia: Take Ivy",
+      "url": "https://en.wikipedia.org/wiki/Take_Ivy"
+    },
+    {
+      "title": "Wikipedia: Sack suit",
+      "url": "https://en.wikipedia.org/wiki/Sack_suit"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.1,
+      "min": 0,
+      "max": 0.3,
+      "note": "The outfit is plain; a stripe, a plaid or a tie carries the colour."
+    },
+    "proportion_scale": {
+      "default": 0.5,
+      "min": 0.3,
+      "max": 0.8
+    },
+    "surface_gloss": {
+      "default": 3,
+      "min": 1,
+      "max": 15
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none",
+        "silver",
+        "yellow-gold"
+      ]
+    }
+  }
+}

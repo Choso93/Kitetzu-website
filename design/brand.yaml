@@ -1,0 +1,53 @@
+# KITETZU – Marken-DNA (Quelle: Texte und Einstellungen des Shopify-Themes in diesem Repo)
+# Ändere hier, wenn sich die Marke weiterentwickelt. Der Design-Skill liest diese Datei bei
+# jeder Ideen- und Entwurfsrunde.
+
+name: KITETZU
+kanji: 鬼徹            # Kitetsu – die verfluchte Klinge, nach der die Marke benannt ist
+claim: ANIME FITS.
+story_de: >-
+  KITETZU ist nach einer verfluchten Klinge benannt: 鬼徹 — Kitetsu. Wer sie führt, trägt ihre
+  Geschichte. Wir schmieden deutsche Streetwear aus Anime-DNA: schwere 280-GSM-Stoffe,
+  reflektierende Prints, limitierte Drops. Für alle, die ihre Identität tragen — nicht verstecken.
+# Wiederkehrende Schlagworte aus Marquee, Hero und Drop-Zone
+keywords: [ANIME FITS, OVERSIZE, 280 GSM, KEIN RESTOCK, AUS TINTE GESCHMIEDET, Reflektierende Prints, Limitierte Drops]
+voice_de: >-
+  Kurz, kantig, in Großbuchstaben für Headlines. Schmiede-/Klingen-Metaphern
+  ("Die nächste Klinge wird geschmiedet"). Knappheit als Versprechen ("Einmal weg, für immer weg").
+
+design_principles:      # Leitplanken für jede neue Idee (im Entwurf begründen, wenn man abweicht)
+  - Oversize-Silhouette als Standard (fällt bewusst groß aus; Größenhinweis im Shop).
+  - Schwere Qualitäten – 280 GSM ist das Markenversprechen für Jersey.
+  - Reflektierende Elemente (Prints oder Panels) als Signatur.
+  - Kanji als grafisches Element (Brust, Rücken, Ärmel) – nur eigene Gestaltung.
+  - Reduzierte Palette – Onyx/Ghost, Akzent Kitetzu-Rot.
+  - Limitierte, nummerierte Drops ohne Restock (ARC/DROP-Zählung).
+  - Anime-DNA heißt Haltung, Silhouette, Typo und Details – keine fremden Figuren,
+    Logos, Namen oder Szenen (Urheber- und Markenrecht).
+
+drops:                 # Namensschema der Kollektionen
+  naming: "ARC nn (Haupt-Kapitel) / DROP n (Einzel-Drops)"
+  kanji_numbers: {0: 零, 1: 壱, new: 新}
+  default_limit: 200   # ARC 01 war auf 200 Stück limitiert
+
+palette:               # Marken- und Shopfarben (Hex aus dem Theme); Produktfarben siehe library/colors.yaml
+  kitetzu_red: "#e63322"
+  red_deep: "#a31407"
+  ink: "#0a0a0b"
+  ink_2: "#101012"
+  ink_3: "#161619"
+  text_dark: "#141416"
+  off_white: "#f4f4f5"
+  light_grey: "#ececee"
+  white: "#ffffff"
+
+typography:
+  display: Bebas Neue
+  body: Inter
+  kanji: System-Serif (Noto Serif JP wurde entfernt)
+
+shop:
+  fit_note_de: "Oversize-Fit: fällt bewusst groß aus – für einen regulären Fit eine Größe kleiner wählen."
+  free_shipping_from_eur: 80
+  return_days: 14
+  size_guide: /pages/size-guide

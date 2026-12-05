@@ -1,0 +1,344 @@
+{
+  
+  "id": "art-deco-evening-accessory",
+  "domain": "fashion",
+  "name": "Art Deco evening accessory",
+  "aliases": [
+    "Deco minaudière and evening bag",
+    "1920s–30s vanity case"
+  ],
+  "era_id": "interwar-modern",
+  "branch": "accessories",
+  "time_period": {
+    "start": 1925,
+    "end": 1939,
+    "label": "1925–1939"
+  },
+  "region": "Paris, France",
+  "summary": "The small, hard, bright accessories of evening dress between the wars. They include enamelled and engraved cases, the minaudière, beaded satin pouches and long kid gloves, in geometric forms of black, silver and a jewel colour.",
+  "philosophy": {
+    "core_thesis": "An evening accessory is a jewel that holds a powder compact, and its geometry shows modern taste.",
+    "design_principles": [
+      "Cut the form in a clean geometry: a rectangle, a circle or a stepped edge.",
+      "Keep the case small, 12 to 20 cm wide, so that the hand holds it as a jewel.",
+      "Set a bold contrast: black enamel with silver, or jade green with gold.",
+      "Fit the inside with a mirror, a powder compact and a lipstick holder.",
+      "Repeat angular motifs in rows: a sunburst, a chevron or a stepped line.",
+      "Finish the clasp with a row of small stones or a bar of enamel.",
+      "Use a chain or a cord of 20 to 40 cm so that the case is carried in the hand or on the wrist.",
+      "Pair the case with long kid gloves and a satin dress."
+    ],
+    "anti_patterns": [
+      "A soft slouchy bag with no frame",
+      "Floral Art Nouveau curves",
+      "Bright plastic with moulded seams",
+      "A large daytime tote",
+      "Fringe and loose beads that hang unevenly"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 4,
+    "structure": 4,
+    "luxury": 5,
+    "technicality": 3,
+    "chromatic_intensity": 3
+  },
+  "silhouette": {
+    "shape": "A small rigid box or a flat pouch with a geometric outline and a bright clasp.",
+    "line": "A straight top line, a stepped or rounded corner and a bold bar clasp.",
+    "fit": "The case is held in the hand, tucked under the arm or hung from the wrist on a short chain.",
+    "proportion": "Case 12–20 cm wide, 8–12 cm high and 2–4 cm deep; wrist chain 20–40 cm.",
+    "rules": [
+      "Divide the face of the case into bold panels, each a single colour or a single metal.",
+      "Set the clasp as the one point of detail, with stones or a contrast bar.",
+      "Keep the case flat enough to hold on the hip under a close-fitting dress.",
+      "Match the metal of the case to the jewellery of the evening."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "satin",
+      "vitreous-enamel",
+      "exotic-skin",
+      "sterling-silver"
+    ],
+    "secondary": [
+      "bakelite",
+      "velvet",
+      "crepe-de-chine",
+      "kidskin",
+      "natural-pearl",
+      "diamond",
+      "paste",
+      "platinum"
+    ],
+    "avoid": [
+      "denim",
+      "polar-fleece",
+      "abs-plastic",
+      "pvc-leathercloth"
+    ],
+    "rule": "Use a hard, bright surface for the case: enamel, silver or lizard skin; use satin and beads for the soft pouch."
+  },
+  "construction": {
+    "methods": [
+      "hand-engraved metal case",
+      "enamel fired in layers on guilloché",
+      "fitted compartments with a mirror",
+      "beads sewn on satin in rows",
+      "gem setting in the clasp"
+    ],
+    "closures": "A hinged lid with a push-button catch, or a frame clasp with a bar of stones.",
+    "details": "A chain or cord handle, an inner mirror, a powder compact and a small stone on the thumb piece."
+  },
+  "surface": {
+    "finishes": [
+      "enamelled",
+      "engraved",
+      "guilloche",
+      "beaded",
+      "embroidered",
+      "polished",
+      "rhodium-plated",
+      "matte"
+    ],
+    "pattern": "Sunbursts, chevrons, stepped lines and bold blocks of colour, set in rows.",
+    "gloss": "Enamel and polished metal at 80–100 GU; satin at 40–60 GU; lizard skin at 15–25 GU.",
+    "wear": "A fine piece is kept new: enamel chips and silver tarnishes, and a repaired case loses much of its value."
+  },
+  "palette": {
+    "strategy": "High contrast: black with silver or gold, with one jewel colour as an accent.",
+    "colours": [
+      {
+        "name": "Enamel black",
+        "hex": "#101012",
+        "role": "case body"
+      },
+      {
+        "name": "Silver",
+        "hex": "#B9BCC0",
+        "role": "metal and frame"
+      },
+      {
+        "name": "Gold",
+        "hex": "#C8A24A",
+        "role": "clasp and chain"
+      },
+      {
+        "name": "Jade green",
+        "hex": "#2F7F6A",
+        "role": "accent"
+      },
+      {
+        "name": "Ivory",
+        "hex": "#EDE6D3",
+        "role": "satin pouch"
+      },
+      {
+        "name": "Vermilion",
+        "hex": "#C4352B",
+        "role": "accent"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "hand engraving",
+      "enamelling on guilloché",
+      "gem setting",
+      "bead embroidery",
+      "hand finishing of the case"
+    ],
+    "scale": "Jewellers made each case by hand for a client; department stores sold a cheaper range in enamelled metal and beaded satin.",
+    "signs": "Sharp edges, an even enamel with no bubbles and a catch that closes with a click."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "clutch",
+        "form": "Box clutch in black enamel with a stone clasp",
+        "material": "vitreous-enamel",
+        "finish": "polished"
+      },
+      {
+        "object": "clutch",
+        "form": "Minaudière: a rigid metal case with a mirror and a lipstick holder",
+        "material": "sterling-silver",
+        "finish": "engraved"
+      },
+      {
+        "object": "clutch",
+        "form": "Satin pouch with rows of angular beads",
+        "material": "satin",
+        "finish": "beaded"
+      },
+      {
+        "object": "handbag",
+        "form": "Evening bag in lizard skin with a metal frame",
+        "material": "exotic-skin",
+        "finish": "matte"
+      },
+      {
+        "object": "gloves",
+        "form": "Long evening gloves in kid",
+        "material": "kidskin",
+        "finish": "matte"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1920s Art Deco evening bag",
+      "minaudière",
+      "black enamel and silver",
+      "geometric sunburst motif",
+      "beaded satin pouch",
+      "long kid evening gloves",
+      "jewelled clasp",
+      "vanity case with mirror",
+      "Paris jeweller's workshop",
+      "studio still life, hard light"
+    ],
+    "negative": [
+      "leather tote",
+      "denim",
+      "fringe",
+      "logo",
+      "soft slouchy bag",
+      "bright plastic"
+    ],
+    "canonical_works": [
+      {
+        "work": "Minaudière",
+        "maker": "Van Cleef & Arpels",
+        "year": 1933
+      },
+      {
+        "work": "Exposition internationale des arts décoratifs",
+        "maker": "Paris jewellers",
+        "year": 1925
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Black metal evening bag.jpg",
+      "kind": "image",
+      "credit": "Downtowngal",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Black_metal_evening_bag.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Black_metal_evening_bag.jpg/960px-Black_metal_evening_bag.jpg"
+    },
+    {
+      "title": "Minaudière, porte-monnaie et houppette, Paris Musées 20230903122340(1).jpg",
+      "kind": "image",
+      "credit": "Anonyme",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Minaudi%C3%A8re,_porte-monnaie_et_houppette,_Paris_Mus%C3%A9es_20230903122340(1).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Minaudi%C3%A8re%2C_porte-monnaie_et_houppette%2C_Paris_Mus%C3%A9es_20230903122340%281%29.jpg/960px-Minaudi%C3%A8re%2C_porte-monnaie_et_houppette%2C_Paris_Mus%C3%A9es_20230903122340%281%29.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "garconne-flapper-dress"
+    ],
+    "rebelled_against": [],
+    "hybridized_with": [],
+    "echoes": [
+      "art-deco-product",
+      "art-deco-interior"
+    ]
+  },
+  "emotion": {
+    "target_response": "A sense of modern glamour: the viewer sees a small hard jewel that holds the night's needs.",
+    "keywords": [
+      "glamorous",
+      "geometric",
+      "precise",
+      "opulent",
+      "modern"
+    ],
+    "brand_archetypes": [
+      "lover",
+      "magician"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "art deco clutch",
+      "minaudiere",
+      "evening bag 1920s",
+      "deco vanity case",
+      "enamel clutch",
+      "great gatsby bag",
+      "1930s evening accessories",
+      "beaded pouch"
+    ],
+    "use_cases": [
+      "a costume brief for a 1920s or 1930s film",
+      "an evening accessory range with a deco look",
+      "a jewellery-case prop",
+      "a museum label for a deco evening bag"
+    ],
+    "avoid_when": [
+      "the brief is a daytime or work bag",
+      "the brief wants a soft, casual look"
+    ],
+    "modifiers": [
+      {
+        "request": "softer, 1950s",
+        "toward": "ladylike-handbag",
+        "how": "Replace the enamel case with a leather frame bag and keep a small, neat form."
+      },
+      {
+        "request": "a bigger, bolder case",
+        "toward": "it-bag",
+        "how": "Enlarge the case, keep the metal and stones in the clasp and add beads on the whole face."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Minaudière",
+      "url": "https://en.wikipedia.org/wiki/Minaudi%C3%A8re"
+    },
+    {
+      "title": "Wikipedia: Art Deco",
+      "url": "https://en.wikipedia.org/wiki/Art_Deco"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.7,
+      "min": 0.3,
+      "max": 1.0,
+      "note": "The case runs from a plain enamel box to a face covered in stones."
+    },
+    "proportion_scale": {
+      "default": 0.4,
+      "min": 0.2,
+      "max": 0.7
+    },
+    "surface_gloss": {
+      "default": 70,
+      "min": 20,
+      "max": 100
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "silver",
+      "options": [
+        "silver",
+        "white-gold",
+        "yellow-gold",
+        "chrome",
+        "black",
+        "none"
+      ]
+    }
+  }
+}

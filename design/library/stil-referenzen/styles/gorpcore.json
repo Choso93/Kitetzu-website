@@ -1,0 +1,347 @@
+{
+  
+  "id": "gorpcore",
+  "domain": "fashion",
+  "name": "Gorpcore",
+  "aliases": [
+    "Trail wear as fashion",
+    "Outdoor-gear chic",
+    "Ugly outdoor wear"
+  ],
+  "era_id": "contemporary-fashion",
+  "branch": "outdoor",
+  "time_period": {
+    "start": 2017,
+    "end": null,
+    "label": "2017–now"
+  },
+  "region": "New York, London and Tokyo",
+  "summary": "Trail and camp gear worn in the city as fashion. A fleece, a bright shell, a down vest and ripstop trousers, with no wish to look polished.",
+  "philosophy": {
+    "core_thesis": "The best dress is the kind you would take on a hike: it looks plain, it is tough, and its colours come from the trail.",
+    "design_principles": [
+      "Layer a fleece, a vest and a shell in three different colours.",
+      "Choose a trail trouser of ripstop nylon with a zip-off leg or a drawcord hem.",
+      "Wear a trail shoe or a sandal with a thick sole of 3 to 4 cm.",
+      "Add a cap or a bucket hat in the same cloth as the shell.",
+      "Keep gear details on show: toggles, drawcords and a bold zip.",
+      "Use bright blocks of colour in primary tones.",
+      "Wear the gear worn, with a mark of use."
+    ],
+    "anti_patterns": [
+      "A pressed, polished city suit",
+      "A black, stealth surface with no colour",
+      "A new-looking item with no gear detail",
+      "Fine, thin cloth that tears on a trail",
+      "A logo as the whole design"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 1,
+    "structure": 2,
+    "luxury": 3,
+    "technicality": 4,
+    "chromatic_intensity": 5
+  },
+  "silhouette": {
+    "shape": "A loose, boxy mix of fleece, shell and vest in bright blocks of colour, over wide trail trousers and chunky shoes.",
+    "line": "A soft, dropped shoulder, a roomy, boxy body and a straight or tapered leg.",
+    "fit": "Loose and layered, with room for a fleece under a shell; the drawcords and toggles tune the fit.",
+    "proportion": "Jacket to the hip; wide leg of 22 to 26 cm at the hem; roughly 1 to 1.2 chest to hip.",
+    "rules": [
+      "Put a fleece under a shell in a clashing colour.",
+      "Pair a loose top with a wide or a zip-off trail trouser.",
+      "Leave toggles, drawcords and cord locks on show.",
+      "Add a cap, a bucket hat or a small chest bag.",
+      "Wear a chunky trail shoe with a thick sole."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "polar-fleece",
+      "ripstop-nylon",
+      "eptfe-laminate"
+    ],
+    "secondary": [
+      "goose-down",
+      "synthetic-insulation",
+      "ballistic-nylon",
+      "eva-foam",
+      "vulcanised-rubber",
+      "canvas"
+    ],
+    "avoid": [
+      "tweed",
+      "taffeta",
+      "satin",
+      "patent-leather",
+      "velvet"
+    ],
+    "rule": "Choose the fleece, ripstop and membrane cloths of the trail, in bright blocks: the gear must look as if it could go on a mountain."
+  },
+  "construction": {
+    "methods": [
+      "napped polyester fleece",
+      "ripstop nylon shell",
+      "membrane laminate shell",
+      "colour-block panels",
+      "drawcord and toggle details",
+      "zip-off trouser leg"
+    ],
+    "closures": "Front zips with a bold pull, cord locks and toggles at the hem and the hood, and hook-and-loop cuffs.",
+    "details": "A colour-block yoke, a chest zip pocket, a high fleece collar, bright zip pulls and a drawcord at the hem."
+  },
+  "surface": {
+    "finishes": [
+      "napped",
+      "water-repellent",
+      "matte",
+      "synthetic-dyed",
+      "quilted"
+    ],
+    "pattern": "Colour blocks and a plain fleece; a small outdoor graphic on a tee.",
+    "gloss": "Fleece at 1–3 GU; ripstop at 15–35 GU; shell at 15–50 GU.",
+    "wear": "The fleece pills and the shell scuffs; the style takes the signs of use as a good mark."
+  },
+  "palette": {
+    "strategy": "Primary colour blocks against earth tones, with a safety orange or a red as the lead.",
+    "colours": [
+      {
+        "name": "Trail orange",
+        "hex": "#E8661C",
+        "role": "shell"
+      },
+      {
+        "name": "Lake blue",
+        "hex": "#2D6FB3",
+        "role": "fleece"
+      },
+      {
+        "name": "Pine green",
+        "hex": "#2E5B3C",
+        "role": "vest"
+      },
+      {
+        "name": "Sand",
+        "hex": "#C2B28F",
+        "role": "trouser"
+      },
+      {
+        "name": "Summit yellow",
+        "hex": "#EFC32A",
+        "role": "accent"
+      },
+      {
+        "name": "Rock grey",
+        "hex": "#7C8085",
+        "role": "trouser"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "knit and nap of polyester fleece",
+      "weave of ripstop nylon",
+      "lamination of the membrane",
+      "pattern cutting for a layered fit",
+      "sewing and taping in a factory"
+    ],
+    "scale": "Made in factories by outdoor firms in the thousand, and in small runs in a collaboration with a fashion label.",
+    "signs": "A bright colour-block fleece, a shell in a clash colour, drawcords and toggles on show, and a chunky trail shoe."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "fleece-jacket",
+        "form": "Boxy fleece in colour blocks with a chest pocket",
+        "material": "polar-fleece",
+        "finish": "napped"
+      },
+      {
+        "object": "shell-jacket",
+        "form": "Bright membrane shell with a hood and a bold zip",
+        "material": "eptfe-laminate",
+        "finish": "water-repellent"
+      },
+      {
+        "object": "gilet",
+        "form": "Quilted vest in ripstop with a high collar",
+        "material": "ripstop-nylon",
+        "finish": "quilted"
+      },
+      {
+        "object": "cargo-trousers",
+        "form": "Wide trail trouser in ripstop with a zip-off leg",
+        "material": "ripstop-nylon",
+        "finish": "matte"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "gorpcore",
+      "colour-block fleece",
+      "bright membrane shell",
+      "quilted ripstop vest",
+      "wide ripstop trail trousers",
+      "zip-off legs",
+      "chunky trail shoes",
+      "bucket hat and chest bag",
+      "city street, soft daylight",
+      "street style photograph"
+    ],
+    "negative": [
+      "tailored suit",
+      "stealth black",
+      "tweed",
+      "formal dress",
+      "silk",
+      "pointed shoes",
+      "logo clutter"
+    ],
+    "canonical_works": [
+      {
+        "work": "Synchilla fleece jacket",
+        "maker": "Patagonia",
+        "year": 1985
+      },
+      {
+        "work": "Polartec fleece",
+        "maker": "Malden Mills",
+        "year": 1981
+      },
+      {
+        "work": "Gorpcore trend report",
+        "maker": "Jason Chen",
+        "year": 2017
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Balaclava of thin fabric with polar fleece",
+      "kind": "image",
+      "credit": "Wikimedia Commons contributors",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Balaclava_with_modern_cut_in_red_made_of_thin_fabric_with_polar_fleece_on_the_inside.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Balaclava_with_modern_cut_in_red_made_of_thin_fabric_with_polar_fleece_on_the_inside.jpg/960px-Balaclava_with_modern_cut_in_red_made_of_thin_fabric_with_polar_fleece_on_the_inside.jpg"
+    },
+    {
+      "title": "Trail running shoe with membrane",
+      "kind": "image",
+      "credit": "Wikimedia Commons contributors",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Brooks_Ghost_14_GTX.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Brooks_Ghost_14_GTX.jpg/960px-Brooks_Ghost_14_GTX.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "technical-shell-alpinism"
+    ],
+    "rebelled_against": [
+      "minimalist-fashion"
+    ],
+    "hybridized_with": [
+      "streetwear",
+      "techwear"
+    ],
+    "echoes": [
+      "street-photography"
+    ]
+  },
+  "emotion": {
+    "target_response": "A warm, playful sense of the open air in the city: the wearer looks relaxed, practical and a little wry.",
+    "keywords": [
+      "playful",
+      "outdoorsy",
+      "colourful",
+      "relaxed",
+      "wry"
+    ],
+    "brand_archetypes": [
+      "jester",
+      "explorer"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "gorpcore",
+      "trail wear in the city",
+      "fleece and shell outfit",
+      "outdoor gear fashion",
+      "hiking core",
+      "ugly outdoor",
+      "trail sandals"
+    ],
+    "use_cases": [
+      "a styling brief for an outdoor-gear collaboration",
+      "an image prompt for a street-style scene",
+      "a trend note on outdoor dress in the city",
+      "a product brief for a fleece line"
+    ],
+    "avoid_when": [
+      "the brief is formal or evening dress",
+      "the brief wants stealth black wear",
+      "the brief is a heritage, waxed look"
+    ],
+    "modifiers": [
+      {
+        "request": "darker, sealed",
+        "toward": "techwear",
+        "how": "Dye the shell black, add pockets and buckles, and taper the leg."
+      },
+      {
+        "request": "plainer, quiet",
+        "toward": "minimalist-fashion",
+        "how": "Drop the colour blocks and logos, keep one muted tone and a clean cut."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Gorpcore",
+      "url": "https://en.wikipedia.org/wiki/Gorpcore"
+    },
+    {
+      "title": "Wikipedia: Polar fleece",
+      "url": "https://en.wikipedia.org/wiki/Polar_fleece"
+    },
+    {
+      "title": "Wikipedia: Patagonia, Inc.",
+      "url": "https://en.wikipedia.org/wiki/Patagonia,_Inc."
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.3,
+      "min": 0,
+      "max": 0.7,
+      "note": "Colour blocks and gear details carry the ornament; the cloth stays plain."
+    },
+    "proportion_scale": {
+      "default": 0.8,
+      "min": 0.4,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 15,
+      "min": 2,
+      "max": 70
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "black",
+      "options": [
+        "black",
+        "silver",
+        "steel",
+        "none"
+      ]
+    }
+  }
+}

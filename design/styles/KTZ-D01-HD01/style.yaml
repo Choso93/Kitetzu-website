@@ -1,0 +1,62 @@
+# Style-Spezifikation – siehe KTZ-A01-WB01/style.yaml für alle Felder mit Erklärung.
+id: KTZ-D01-HD01
+name_en: DROP 1 Hoodie
+name_de: DROP 1 Hoodie
+collection: DROP-1
+status: production
+version: 1
+updated: 2026-12-05
+source_ideas: []
+quelle: Website (Drop-Zone "DROP 1 — HOODIE", Launch 2026-12-14) – Produktdetails nicht im Repo
+
+description_de: Oversize-Hoodie für DROP 1. Details (Stoff, Prints, Farben) noch nicht in der Datenbank.
+description_en: Oversized pullover hoodie with kangaroo pocket and drawcord hood.
+
+block: hoodie-oversize
+pattern:
+  sizes: [S, M, L, XL]
+  base_size: M
+  formats: [a0, dxf]
+  options: {}
+  construction_mm: {}
+
+colorways:
+  - code: TBD
+    name: TBD
+    parts: {body: TBD, rib: TBD}
+
+bom:
+  - {material: french-terry-heavy, placement: "Body, sleeves, hood, kangaroo pocket", color_part: body}
+  - {material: rib-2x2, placement: Cuffs and hem band, color_part: rib}
+  - {trim: drawcord-flat, placement: Hood, qty: 1}
+  - {trim: eyelet-metal, placement: Hood front, qty: 2}
+  - {trim: label-main, placement: CB neck, qty: 1}
+  - {trim: label-size, placement: Next to main label, qty: 1}
+  - {trim: label-care, placement: Left side seam, 15 cm above hem, qty: 1}
+  - {trim: hangtag, placement: Through care label, qty: 1}
+  - {trim: polybag, placement: Packing, qty: 1}
+
+artwork: []
+construction_extra: []
+
+labels_packaging:
+  care_instructions: TBD
+  country_of_origin: TBD
+  folding: "Fold 30 × 35 cm, hood flat on back, sleeves folded behind"
+
+order:
+  quantity_total: TBD
+  size_split: TBD
+  target_fob_eur: TBD
+  retail_eur: TBD
+  ex_factory: TBD
+  supplier: TBD
+
+extra_poms: []
+open_questions:
+  - Stoffgewicht und Qualität des Hoodies (280 GSM wie die Shirts oder schwerer?)
+  - Colorways und Prints von DROP 1
+  - Stückzahl / Limit
+
+revisions:
+  - {version: 1, date: 2026-12-05, note: "Angelegt aus Website-Angaben"}

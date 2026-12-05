@@ -1,0 +1,18 @@
+# Ideen-Karte – Kreativphase. Status: raw | explore | shortlist | approved (→ Style) | parked | rejected
+id: IDEA-0005
+title: Ghost-Crewneck mit Tonal-Puffprint
+status: raw
+created: 2026-12-05
+author: claude-vorschlag        # Startidee aus der Marken-DNA, vom Team zu bewerten
+collection_target: TBD
+blocks: ['crewneck-oversize']
+tags: ['puff-print', 'tonal', 'boxy']
+style_refs: ['minimalist-fashion', 'quiet-luxury-fashion']            # IDs aus library/stil-referenzen
+colors: ['ghost']
+description: >-
+  Boxy Crewneck in Ghost mit erhabenem Puffprint Ton in Ton (Kanji-Raster auf der Brust). Ruhiger Gegenpol zu den reflektierenden Teilen.
+why_kitetzu: >-
+  Zweite Farbwelt neben Onyx; zeigt Qualität über Material statt Kontrast.
+references: []                 # Bilder/Skizzen in diesem Ordner ablegen und hier auflisten
+notes: []
+ip_check: offen                # offen | ok – keine fremden Figuren, Logos, Namen, Szenen

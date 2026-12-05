@@ -1,0 +1,61 @@
+# Stoffe (Oberstoffe, Bündchen, Futter). Lieferantentaugliche Felder auf Englisch,
+# interne Notizen auf Deutsch (notiz).
+#
+# status: proposal (Vorschlag, nicht bestellt) | sourced (Muster da) | approved (freigegeben)
+# generator_fabric: Stoffart für den Schnitt-Generator (woven, jersey, sweat, fleece, rib, softshell …)
+# width_cm: nutzbare Breite – bestimmt den Stoffverbrauch im Schnittlagebild.
+# composition: Pflichtangabe auf dem Pflegeetikett (EU-Textilkennzeichnungsverordnung 1007/2011).
+
+materials:
+  jersey-280:
+    name: Heavy single jersey 280 gsm
+    type: knit
+    composition: 100% cotton            # bestätigen
+    weight_gsm: 280
+    width_cm: 180
+    generator_fabric: jersey
+    finish: enzyme wash, pre-shrunk (shrinkage max. 5 %)
+    status: proposal
+    notiz: Markenversprechen "280 GSM" – Grundlage für T-Shirts
+
+  french-terry-heavy:
+    name: Heavy French terry (loopback)
+    type: knit
+    composition: 100% cotton            # bestätigen
+    weight_gsm: TBD                     # typisch 400–480 gsm für Oversize-Hoodies
+    width_cm: 180
+    generator_fabric: sweat
+    finish: pre-shrunk
+    status: proposal
+    notiz: Vorschlag für DROP 1 Hoodie – Gewicht festlegen
+
+  rib-2x2:
+    name: 2x2 rib
+    type: knit
+    composition: 95% cotton, 5% elastane   # bestätigen
+    weight_gsm: TBD
+    width_cm: 100                        # Schlauchware oft offen 2 × 50 cm – beim Lieferanten fragen
+    generator_fabric: rib
+    status: proposal
+    notiz: Bündchen (Ärmel, Saum, Halsblende), in Oberstofffarbe färben
+
+  nylon-ripstop-dwr:
+    name: Nylon ripstop with DWR finish
+    type: woven
+    composition: 100% polyamide          # bestätigen (alternativ recyceltes Polyester)
+    weight_gsm: TBD
+    width_cm: 145
+    generator_fabric: woven
+    finish: durable water repellent (DWR, PFAS-free)
+    status: proposal
+    notiz: Website ARC 01 – "Wind- und wasserabweisend"; Zusammensetzung nicht dokumentiert
+
+  mesh-lining:
+    name: Polyester mesh lining
+    type: knit
+    composition: 100% polyester
+    weight_gsm: TBD
+    width_cm: 150
+    generator_fabric: woven
+    status: proposal
+    notiz: optionales Futter für Windbreaker/Kapuze

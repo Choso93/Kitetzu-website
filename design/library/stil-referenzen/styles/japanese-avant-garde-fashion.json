@@ -1,0 +1,391 @@
+{
+  
+  "id": "japanese-avant-garde-fashion",
+  "domain": "fashion",
+  "name": "Japanese avant-garde fashion",
+  "aliases": [
+    "Japanese deconstruction",
+    "Hiroshima chic",
+    "Paris Japanese wave",
+    "Anti-fashion"
+  ],
+  "era_id": "power-and-subculture",
+  "branch": "costume",
+  "time_period": {
+    "start": 1981,
+    "end": 1999,
+    "label": "1981–1999"
+  },
+  "region": "Tokyo, Japan, and Paris, France",
+  "summary": "The black, loose and torn clothes that Rei Kawakubo, Yohji Yamamoto and Issey Miyake showed in Paris from 1981. The clothes are oversized, asymmetric and unfinished, with no wish to show the body.",
+  "philosophy": {
+    "core_thesis": "A garment is a space around the body, not a copy of it: it can be loose, torn, uneven and black, and still be beautiful.",
+    "design_principles": [
+      "Cut the garment 20 to 40 cm wider than the body, so that it hangs in folds.",
+      "Wear black as the base, and use white, grey and indigo as the main other colours.",
+      "Leave an edge raw, a seam outside or a hem uneven.",
+      "Set a sleeve, a collar or a hem off the centre, so that the cut is asymmetric.",
+      "Make a cloth with texture: boiled wool, felt, a holed knit or a heat-set pleat.",
+      "Place a lump or a fold on the body, so that the outline changes.",
+      "Treat the cloth as the first idea and cut the garment from it."
+    ],
+    "anti_patterns": [
+      "A tight, sexy waist and bust",
+      "Bright, cheerful colour",
+      "Smooth, new and symmetric tailoring",
+      "Shiny decoration and logos",
+      "A tidy, matched set",
+      "A short, revealing hem"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 2,
+    "structure": 4,
+    "luxury": 4,
+    "technicality": 4,
+    "chromatic_intensity": 1
+  },
+  "silhouette": {
+    "shape": "A large, loose and often asymmetric shape that stands away from the body: a long coat, a wide trouser or a draped dress.",
+    "line": "A dropped shoulder, no waist, and a hem that is uneven or off the level.",
+    "fit": "Very loose; the body is hidden and the garment moves round it with room to spare.",
+    "proportion": "Garment 20 to 40 cm wider than the body. Hem at the calf or the ankle. A lopsided hem is 10 to 25 cm out of line.",
+    "rules": [
+      "Remove the waist and the bust shaping.",
+      "Cut a coat or a dress as one large wrapped piece.",
+      "Leave a frayed or turned-out edge at the hem.",
+      "Use a hole, a twist or a fold to break the plain surface.",
+      "Pair the garment with a flat shoe."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "boiled-wool",
+      "jersey",
+      "gabardine",
+      "felt"
+    ],
+    "secondary": [
+      "calico",
+      "linen-cloth",
+      "worsted-suiting"
+    ],
+    "avoid": [
+      "brocade",
+      "taffeta",
+      "satin",
+      "velvet",
+      "jacquard"
+    ],
+    "rule": "Choose a cloth with texture and weight that hangs in folds: boiled wool, felt, plain jersey and black gabardine, in a dull finish."
+  },
+  "construction": {
+    "methods": [
+      "flat pattern from one large piece",
+      "raw and frayed edges",
+      "seams turned to the outside",
+      "holes knitted into the cloth",
+      "heat-set garment pleating",
+      "off-centre openings and sleeves"
+    ],
+    "closures": "Large hidden snaps, ties and wrap closures, or a single button; no waist closure.",
+    "details": "A single large pocket, a dropped sleeve, a seam on the outside, a hanging flap and a hole in the knit."
+  },
+  "surface": {
+    "finishes": [
+      "fulled",
+      "heat-set-pleated",
+      "distressed",
+      "indigo-dyed",
+      "matte"
+    ],
+    "pattern": "Plain black, white or grey; texture from the weave; sometimes holes and lumps that make a pattern.",
+    "gloss": "Wool and felt at 1–4 GU; cotton at 2–6 GU; the style avoids a high gloss.",
+    "wear": "The style likes a worn and unfinished surface: a frayed edge, a faded black and a wrinkled cloth."
+  },
+  "palette": {
+    "strategy": "Black first, then white, grey and indigo; colour appears only in small, flat blocks.",
+    "colours": [
+      {
+        "name": "Black",
+        "hex": "#101010",
+        "role": "coat and dress"
+      },
+      {
+        "name": "Charcoal",
+        "hex": "#3A3A3C",
+        "role": "knit"
+      },
+      {
+        "name": "Chalk white",
+        "hex": "#EFEDE8",
+        "role": "shirt"
+      },
+      {
+        "name": "Ash grey",
+        "hex": "#9B9C9E",
+        "role": "felt"
+      },
+      {
+        "name": "Indigo",
+        "hex": "#26375C",
+        "role": "cotton"
+      },
+      {
+        "name": "Rust",
+        "hex": "#8A3B22",
+        "role": "accent"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "flat pattern cutting in the studio",
+      "garment pleating by heat press",
+      "knitting on a loose-gauge machine",
+      "weaving and dyeing of custom cloth",
+      "ready-to-wear shown in Paris"
+    ],
+    "scale": "Designer ready-to-wear in small runs, shown in Paris twice each year, with a large amount of made-to-order cloth.",
+    "signs": "Raw edges, outside seams, a heavy fall, and a cloth that the maker wove or knitted to order."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "dress",
+        "form": "Large wrapped dress with a lopsided hem",
+        "material": "boiled-wool",
+        "finish": "fulled"
+      },
+      {
+        "object": "overcoat",
+        "form": "Long coat with no waist and a dropped shoulder",
+        "material": "felt",
+        "finish": "matte"
+      },
+      {
+        "object": "knit-jumper",
+        "form": "Loose knit with holes and an uneven hem",
+        "material": "jersey",
+        "finish": "distressed"
+      },
+      {
+        "object": "dress",
+        "form": "Pleated dress of heat-set jersey",
+        "material": "jersey",
+        "finish": "heat-set-pleated"
+      },
+      {
+        "object": "trousers",
+        "form": "Wide black trousers with a dropped crotch",
+        "material": "gabardine",
+        "finish": "matte"
+      },
+      {
+        "object": "shirt",
+        "form": "Oversized shirt with an off-centre opening",
+        "material": "linen-cloth",
+        "finish": "matte"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1980s Japanese avant-garde fashion",
+      "oversized black coat",
+      "asymmetric hem",
+      "raw frayed edges",
+      "boiled wool dress",
+      "holes in black knit",
+      "heat-set pleated dress",
+      "loose draped shape",
+      "all black layers",
+      "deconstructed",
+      "Paris runway photograph"
+    ],
+    "negative": [
+      "sexy tight dress",
+      "bright colour",
+      "sequins",
+      "logo",
+      "neat tailored suit",
+      "short hem"
+    ],
+    "canonical_works": [
+      {
+        "work": "Paris debut collection",
+        "maker": "Rei Kawakubo",
+        "year": 1981
+      },
+      {
+        "work": "Body Meets Dress, Dress Meets Body",
+        "maker": "Rei Kawakubo",
+        "year": 1997
+      },
+      {
+        "work": "Pleats Please line",
+        "maker": "Issey Miyake",
+        "year": 1993
+      },
+      {
+        "work": "Paris debut collection",
+        "maker": "Yohji Yamamoto",
+        "year": 1981
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Jumper dress by Rei Kawakubo for Comme des Garcons, 1983-84",
+      "kind": "image",
+      "maker": "Rei Kawakubo",
+      "year": 1983,
+      "credit": "Photographer working for Rhode Island School of Design Museum of Art",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Jumper_dress_by_Rei_Kawakubo_for_Comme_des_Garcons,_1983-84.jpg",
+      "file": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Jumper_dress_by_Rei_Kawakubo_for_Comme_des_Garcons%2C_1983-84.jpg"
+    },
+    {
+      "title": "Issey miyake, pleats please, series n.1, a-i 1996-97 (hasselt, modemuseum)",
+      "kind": "image",
+      "maker": "Issey Miyake",
+      "year": 1996,
+      "credit": "Francesco Bini",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Issey_miyake,_pleats_please,_series_n.1,_a-i_1996-97_(hasselt,_modemuseum).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Issey_miyake%2C_pleats_please%2C_series_n.1%2C_a-i_1996-97_%28hasselt%2C_modemuseum%29.jpg/960px-Issey_miyake%2C_pleats_please%2C_series_n.1%2C_a-i_1996-97_%28hasselt%2C_modemuseum%29.jpg"
+    },
+    {
+      "title": "Yohji Yamamoto polyester gown 1998",
+      "kind": "image",
+      "maker": "Yohji Yamamoto",
+      "year": 1998,
+      "credit": "ellenm1",
+      "licence": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Yohji_Yamamoto_polyester_gown_1998.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Yohji_Yamamoto_polyester_gown_1998.jpg/960px-Yohji_Yamamoto_polyester_gown_1998.jpg"
+    },
+    {
+      "title": "Comme des Garcons at the Met 01",
+      "kind": "image",
+      "maker": "Rei Kawakubo",
+      "credit": "vi_britannia57",
+      "licence": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Comme_des_Garcons_at_the_Met_01.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Comme_des_Garcons_at_the_Met_01.jpg/960px-Comme_des_Garcons_at_the_Met_01.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [],
+    "rebelled_against": [
+      "new-look"
+    ],
+    "hybridized_with": [
+      "punk-fashion"
+    ],
+    "echoes": [
+      "japanese-graphic-modernism",
+      "wabi-sabi-web"
+    ]
+  },
+  "emotion": {
+    "target_response": "A quiet shock and a sense of thought: the viewer sees a dark, loose form that asks what a garment is for.",
+    "keywords": [
+      "austere",
+      "intellectual",
+      "dark",
+      "sculptural",
+      "unfinished",
+      "poetic"
+    ],
+    "brand_archetypes": [
+      "creator",
+      "outlaw",
+      "sage"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "japanese avant-garde",
+      "comme des garcons",
+      "yohji yamamoto",
+      "issey miyake pleats",
+      "hiroshima chic",
+      "deconstruction",
+      "asymmetric black coat",
+      "anti-fashion"
+    ],
+    "use_cases": [
+      "a conceptual fashion image prompt",
+      "a costume for a dark, quiet film",
+      "a collection brief with sculptural cut",
+      "a study note on 1980s Paris fashion"
+    ],
+    "avoid_when": [
+      "the brief wants a sexy, fitted or glamorous look",
+      "the brief wants bright colour or ornament",
+      "the brief wants a clean, neat uniform"
+    ],
+    "modifiers": [
+      {
+        "request": "cleaner, neater",
+        "toward": "minimalist-fashion",
+        "how": "Keep the loose cut and the dark palette, remove the raw edges and the holes, and finish each seam."
+      },
+      {
+        "request": "more rebel",
+        "toward": "punk-fashion",
+        "how": "Keep the black and the tears, add leather and pins, and shorten the shape."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Japanese fashion",
+      "url": "https://en.wikipedia.org/wiki/Japanese_fashion"
+    },
+    {
+      "title": "Wikipedia: Rei Kawakubo",
+      "url": "https://en.wikipedia.org/wiki/Rei_Kawakubo"
+    },
+    {
+      "title": "Wikipedia: Yohji Yamamoto",
+      "url": "https://en.wikipedia.org/wiki/Yohji_Yamamoto"
+    },
+    {
+      "title": "Wikipedia: Issey Miyake",
+      "url": "https://en.wikipedia.org/wiki/Issey_Miyake"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.1,
+      "min": 0,
+      "max": 0.5
+    },
+    "proportion_scale": {
+      "default": 0.9,
+      "min": 0.5,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 5,
+      "min": 1,
+      "max": 40
+    },
+    "era_blend": {
+      "default": 0.3,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "black",
+      "options": [
+        "none",
+        "black",
+        "silver",
+        "steel"
+      ]
+    }
+  }
+}

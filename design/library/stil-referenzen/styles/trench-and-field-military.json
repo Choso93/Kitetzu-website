@@ -1,0 +1,345 @@
+{
+  
+  "id": "trench-and-field-military",
+  "domain": "fashion",
+  "name": "Trench and field military",
+  "aliases": [
+    "Trench coat",
+    "Officer's field dress",
+    "Khaki field dress"
+  ],
+  "era_id": "belle-epoque-and-war",
+  "branch": "outdoor",
+  "time_period": {
+    "start": 1914,
+    "end": 1945,
+    "label": "1914–1945"
+  },
+  "region": "Britain and the Western Front",
+  "summary": "The dress of the officer and the soldier in the field. A double-breasted gabardine trench coat with a storm flap and a belt, and a khaki cotton field jacket with four pockets.",
+  "philosophy": {
+    "core_thesis": "A uniform earns each strap, flap and pocket from a task in the mud: keep the rain out, carry the kit, and show rank.",
+    "design_principles": [
+      "Cut the coat 10 to 15 cm below the knee, so that it covers the thigh in a crouch.",
+      "Double the front with a 10 cm overlap and two rows of six buttons.",
+      "Add a storm flap over the right shoulder, to throw rain from the front.",
+      "Add a gun flap over the chest; use a belt of the same cloth with a D-ring.",
+      "Use a rain cloth that sheds water and lets the body breathe.",
+      "Put a button-in lining in the coat so that the wearer can change it with the season.",
+      "Colour the cloth in khaki, stone or olive, the colours of dust and mud."
+    ],
+    "anti_patterns": [
+      "A bright, shiny rain cloth",
+      "A short, thin coat that soaks the knee",
+      "Decorative straps that carry nothing",
+      "A tight sleeve that blocks the rifle arm",
+      "A fashion colour of pink or white"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 1,
+    "structure": 4,
+    "luxury": 3,
+    "technicality": 3,
+    "chromatic_intensity": 1
+  },
+  "silhouette": {
+    "shape": "A long, double-breasted coat that falls to the knee, with a wide skirt, a belt at the waist. A collar that closes at the throat.",
+    "line": "A wide, strapped shoulder, a belted waist and a straight hem at the knee.",
+    "fit": "Roomy over a tunic and a greatcoat layer; the belt pulls the body in at the waist.",
+    "proportion": "Hem 10 to 15 cm below the knee; roughly 1 to 1.2 waist to hip with the belt closed.",
+    "rules": [
+      "Double-breast the front with a deep lapel that closes at the throat.",
+      "Put a storm flap on the right shoulder and a gun flap on the chest.",
+      "Add a cuff strap and a buckle at each sleeve.",
+      "Use a self belt with a D-ring buckle at the waist.",
+      "Back the yoke with a second layer of cloth that sheds water."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "gabardine",
+      "khaki-drill",
+      "serge",
+      "mackintosh-cloth"
+    ],
+    "secondary": [
+      "flannel",
+      "canvas",
+      "calico",
+      "vegetable-tanned-leather",
+      "brass",
+      "oilskin"
+    ],
+    "avoid": [
+      "velvet",
+      "satin",
+      "polar-fleece",
+      "eptfe-laminate",
+      "tulle",
+      "spandex-jersey"
+    ],
+    "rule": "Choose a close, steep twill that sheds rain and breathes, and dye it in khaki. Gabardine for the officer's coat, cotton drill for the field jacket."
+  },
+  "construction": {
+    "methods": [
+      "steep cotton twill woven from proofed yarn",
+      "double-breasted front with a storm flap",
+      "button-in wool lining",
+      "strapped cuff and belt with a D-ring",
+      "taped and stitched seams for rain",
+      "metal eyelets under the arm for air"
+    ],
+    "closures": "Two rows of horn or leather buttons, a throat latch, a buckled belt with D-rings and a strap at each cuff.",
+    "details": "A storm flap, a gun flap, shoulder epaulettes, two deep slash pockets and a vent at the back for a horse or a march."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "wax-proofed",
+      "napped",
+      "distressed"
+    ],
+    "pattern": "Plain khaki, with a check lining in the officer's coat; no print on the face.",
+    "gloss": "Gabardine at 3–10 GU, a low sheen; rubberised cloth at 20–40 GU.",
+    "wear": "The coat takes mud and creases at the elbow and the belt. The colour fades to a pale stone, and the wearer keeps it for years."
+  },
+  "palette": {
+    "strategy": "Khaki, stone and olive, the colours of the field; leather and horn in brown.",
+    "colours": [
+      {
+        "name": "Trench stone",
+        "hex": "#B6A583",
+        "role": "coat"
+      },
+      {
+        "name": "Khaki drill",
+        "hex": "#A39367",
+        "role": "field jacket"
+      },
+      {
+        "name": "Olive drab",
+        "hex": "#6B6A47",
+        "role": "field jacket"
+      },
+      {
+        "name": "Mud brown",
+        "hex": "#6A5A44",
+        "role": "leather"
+      },
+      {
+        "name": "Horn",
+        "hex": "#4A3A2A",
+        "role": "button"
+      },
+      {
+        "name": "Check lining",
+        "hex": "#B8956A",
+        "role": "coat lining"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "weaving of proofed cotton yarn",
+      "cutting and sewing in a military contract shop",
+      "taping and sealing of seams",
+      "hand finish of the buckle and strap"
+    ],
+    "scale": "Tailors and outfitters made the officer's coat to order; contract factories made the field jacket by the thousand.",
+    "signs": "A storm flap, a gun flap, a belt with a D-ring, a deep skirt, and a cloth that sheds a rain shower."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "trench-coat",
+        "form": "Double-breasted coat with a storm flap, belt and D-ring",
+        "material": "gabardine",
+        "finish": "matte"
+      },
+      {
+        "object": "trench-coat",
+        "form": "Rubberised coat for the wet, with taped seams",
+        "material": "mackintosh-cloth",
+        "finish": "wax-proofed"
+      },
+      {
+        "object": "field-jacket",
+        "form": "Four-pocket field jacket with a standing collar",
+        "material": "khaki-drill",
+        "finish": "matte"
+      },
+      {
+        "object": "cargo-trousers",
+        "form": "Field trousers with a map pocket on the thigh",
+        "material": "serge",
+        "finish": "napped"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "First World War officer",
+      "double-breasted trench coat",
+      "storm flap and gun flap",
+      "belted at the waist with D-rings",
+      "stone gabardine",
+      "khaki cotton drill",
+      "four-pocket field jacket",
+      "horn buttons",
+      "misty rain, grey light",
+      "documentary photograph from the front"
+    ],
+    "negative": [
+      "bright colour",
+      "slim fashion cut",
+      "sequins",
+      "logo",
+      "denim",
+      "sportswear",
+      "fur trim"
+    ],
+    "canonical_works": [
+      {
+        "work": "Officer's trench coat for the War Office",
+        "maker": "Burberry",
+        "year": 1914
+      },
+      {
+        "work": "Gabardine",
+        "maker": "Thomas Burberry",
+        "year": 1879
+      },
+      {
+        "work": "Tielocken coat",
+        "maker": "Burberry",
+        "year": 1912
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Woman wearing a trench coat",
+      "kind": "image",
+      "credit": "Wikimedia Commons contributors",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Woman_wearing_trench_coat.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Woman_wearing_trench_coat.jpg/960px-Woman_wearing_trench_coat.jpg"
+    },
+    {
+      "title": "Trench coat, line drawing",
+      "kind": "image",
+      "credit": "Wikimedia Commons contributors",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Adobe_illustrator_trench_coat.png",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Adobe_illustrator_trench_coat.png/960px-Adobe_illustrator_trench_coat.png"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "country-sporting-tweed"
+    ],
+    "rebelled_against": [],
+    "hybridized_with": [
+      "americana-workwear"
+    ],
+    "echoes": [
+      "industrial-utility-product"
+    ]
+  },
+  "emotion": {
+    "target_response": "A sense of duty and shelter: the wearer looks guarded, upright and ready for bad weather.",
+    "keywords": [
+      "disciplined",
+      "guarded",
+      "dutiful",
+      "austere",
+      "enduring"
+    ],
+    "brand_archetypes": [
+      "ruler",
+      "hero"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "trench coat",
+      "officer's coat",
+      "khaki field jacket",
+      "first world war uniform",
+      "gabardine coat",
+      "military field dress",
+      "storm flap",
+      "d-ring belt"
+    ],
+    "use_cases": [
+      "a period costume brief for a First World War drama",
+      "a heritage coat line",
+      "an image prompt for a wet-weather scene",
+      "a study note on military sources of civil dress"
+    ],
+    "avoid_when": [
+      "the brief is a light summer look",
+      "the brief wants a soft, loose knit",
+      "the brief is technical shell wear"
+    ],
+    "modifiers": [
+      {
+        "request": "lighter, for the hill",
+        "toward": "early-mountaineering",
+        "how": "Shorten the coat to the hip, use the same gabardine, and add a hood and a wool layer."
+      },
+      {
+        "request": "more technical",
+        "toward": "technical-shell-alpinism",
+        "how": "Move to a laminated membrane, tape the seams and drop the horn buttons for a storm zip."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Trench coat",
+      "url": "https://en.wikipedia.org/wiki/Trench_coat"
+    },
+    {
+      "title": "Wikipedia: Gabardine",
+      "url": "https://en.wikipedia.org/wiki/Gabardine"
+    },
+    {
+      "title": "Wikipedia: Thomas Burberry",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Burberry"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.1,
+      "min": 0,
+      "max": 0.35,
+      "note": "Straps and flaps do the work of ornament; a plain coat stays near zero."
+    },
+    "proportion_scale": {
+      "default": 0.6,
+      "min": 0.3,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 8,
+      "min": 2,
+      "max": 40
+    },
+    "era_blend": {
+      "default": 0.3,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "brass",
+      "options": [
+        "brass",
+        "gunmetal",
+        "steel",
+        "none"
+      ]
+    }
+  }
+}

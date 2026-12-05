@@ -1,0 +1,350 @@
+{
+  
+  "id": "streetwear",
+  "domain": "fashion",
+  "name": "Streetwear",
+  "aliases": [
+    "Street style",
+    "Skate and surf wear",
+    "Hype wear",
+    "Urban casual"
+  ],
+  "era_id": "power-and-subculture",
+  "branch": "costume",
+  "time_period": {
+    "start": 1980,
+    "end": null,
+    "label": "1980–present"
+  },
+  "region": "Los Angeles, New York and Tokyo",
+  "summary": "The casual dress that grew from surf, skate, hip-hop and sport clubs from 1980. It has the graphic T-shirt, the hoodie, the baggy jean, the nylon trouser and the cap, sold in small drops.",
+  "philosophy": {
+    "core_thesis": "Dress comes from the street and the club: the wearer joins a group by a plain, comfortable garment that carries a mark.",
+    "design_principles": [
+      "Cut the T-shirt and the hoodie boxy and 5 to 10 cm wider than the body.",
+      "Print a mark, a name or a graphic on the chest in one to four flat colours by screen print.",
+      "Choose heavy cotton jersey of 200 to 300 g/m² and brushed-back loopback terry for the hoodie.",
+      "Cut the jean or the trouser wide and straight, and let the hem break on the shoe.",
+      "Add one sport or work element: a nylon panel, a zip pocket or a drawcord.",
+      "Release the piece in a small run, so that few people own it.",
+      "Pair the garment with a cap and a sneaker."
+    ],
+    "anti_patterns": [
+      "Sharp tailoring and a pressed crease",
+      "Formal silk and satin",
+      "Delicate lace and frills",
+      "Tight, fitted sheath cuts",
+      "Fine, fragile cloth that cannot be washed",
+      "Quiet, unmarked luxury"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 3,
+    "structure": 2,
+    "luxury": 2,
+    "technicality": 3,
+    "chromatic_intensity": 4
+  },
+  "silhouette": {
+    "shape": "A loose, boxy rectangle on top with a wide, straight leg, finished by a cap and a thick-soled shoe.",
+    "line": "A dropped shoulder, a hem at the hip, and a trouser hem that rests on the shoe.",
+    "fit": "Loose and comfortable; the garment hangs free of the body and is easy to move in.",
+    "proportion": "T-shirt 5 to 10 cm wider than the chest. Hoodie hem at the hip. Jean leg 22 to 26 cm at the hem. Cap crown 10 cm.",
+    "rules": [
+      "Drop the shoulder seam 4 to 8 cm below the natural line.",
+      "Keep the hoodie hem and cuff in a rib knit.",
+      "Cut the jean or trouser wide and full from the hip.",
+      "Place the mark on the chest or the back, at 10 to 25 cm in width.",
+      "Add a cap or a beanie and a sneaker."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "jersey",
+      "terry",
+      "denim",
+      "canvas"
+    ],
+    "secondary": [
+      "ripstop-nylon",
+      "polar-fleece",
+      "chino-twill",
+      "felt"
+    ],
+    "avoid": [
+      "worsted-suiting",
+      "taffeta",
+      "satin",
+      "tulle",
+      "velvet",
+      "brocade"
+    ],
+    "rule": "Choose a hard-wearing, washable cloth from work and sport: heavy cotton jersey, loopback terry, denim, canvas and nylon."
+  },
+  "construction": {
+    "methods": [
+      "boxy cut with a dropped shoulder",
+      "ribbed cuff and hem",
+      "screen-printed chest graphic",
+      "embroidered or woven label",
+      "garment dyeing and washing",
+      "drawcord and zip pocket"
+    ],
+    "closures": "A drawcord, a kangaroo pocket, a zip or a snap; trousers with an elastic or drawcord waist.",
+    "details": "A woven label, a printed back graphic, a kangaroo pocket, a ribbed collar and a cap with a flat brim."
+  },
+  "surface": {
+    "finishes": [
+      "screen-printed",
+      "embroidered",
+      "stonewashed",
+      "distressed",
+      "napped",
+      "water-repellent",
+      "matte"
+    ],
+    "pattern": "A logo, a name or a graphic on the chest or the back; a camouflage or a plain block of colour.",
+    "gloss": "Cotton at 2–8 GU; nylon at 20–50 GU; a print at 10–40 GU.",
+    "wear": "The style takes wear well: a washed, faded and softened piece is liked, but a new drop is also prized."
+  },
+  "palette": {
+    "strategy": "A base of black, white and grey with one or two strong accent colours taken from a team or a skate brand.",
+    "colours": [
+      {
+        "name": "Black",
+        "hex": "#121212",
+        "role": "hoodie and tee"
+      },
+      {
+        "name": "Heather grey",
+        "hex": "#A5A8AB",
+        "role": "hoodie"
+      },
+      {
+        "name": "White",
+        "hex": "#F4F4F1",
+        "role": "tee"
+      },
+      {
+        "name": "Red accent",
+        "hex": "#D62828",
+        "role": "print"
+      },
+      {
+        "name": "Washed indigo",
+        "hex": "#3E5B88",
+        "role": "jean"
+      },
+      {
+        "name": "Olive drab",
+        "hex": "#5B6140",
+        "role": "trouser"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "cut and sew in small runs",
+      "screen printing of graphics",
+      "garment dyeing and washing",
+      "limited release by drop",
+      "collaboration with other makers"
+    ],
+    "scale": "Small independent runs and limited drops; larger brands and sport firms make the same pieces in mass runs.",
+    "signs": "A woven neck label, a printed hang tag, and a heavy knit with a clean rib."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "t-shirt",
+        "form": "Boxy cotton T-shirt with a chest graphic",
+        "material": "jersey",
+        "finish": "screen-printed"
+      },
+      {
+        "object": "hoodie",
+        "form": "Heavy hooded sweatshirt with a kangaroo pocket",
+        "material": "terry",
+        "finish": "napped"
+      },
+      {
+        "object": "jeans",
+        "form": "Wide, straight jeans with a stonewashed face",
+        "material": "denim",
+        "finish": "stonewashed"
+      },
+      {
+        "object": "trousers",
+        "form": "Wide nylon track trouser with a drawcord",
+        "material": "ripstop-nylon",
+        "finish": "water-repellent"
+      },
+      {
+        "object": "shirt",
+        "form": "Heavy canvas work overshirt with a patch",
+        "material": "canvas",
+        "finish": "distressed"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "streetwear",
+      "oversized graphic T-shirt",
+      "heavy hoodie",
+      "wide baggy jeans",
+      "nylon track trousers",
+      "flat-brim cap",
+      "sneakers",
+      "screen-printed logo",
+      "washed black cotton",
+      "skate and hip-hop",
+      "street photograph, daylight"
+    ],
+    "negative": [
+      "tailored suit",
+      "silk",
+      "evening gown",
+      "couture",
+      "formal shoes",
+      "lace"
+    ],
+    "canonical_works": [
+      {
+        "work": "Signature T-shirt with a hand-written mark",
+        "maker": "Shawn Stussy",
+        "year": 1980
+      },
+      {
+        "work": "Printed T-shirt and sweatshirt line",
+        "maker": "Shawn Stussy",
+        "year": 1984
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Hoodie m7agar",
+      "kind": "image",
+      "credit": "YoussefTahoun",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Hoodie_m7agar.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Hoodie_m7agar.jpg/960px-Hoodie_m7agar.jpg"
+    },
+    {
+      "title": "Coverse x Stussy",
+      "kind": "image",
+      "maker": "Stüssy",
+      "credit": "AmyRincor",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Coverse_x_Stussy.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Coverse_x_Stussy.jpg/960px-Coverse_x_Stussy.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "ivy-style"
+    ],
+    "rebelled_against": [],
+    "hybridized_with": [
+      "punk-fashion"
+    ],
+    "echoes": []
+  },
+  "emotion": {
+    "target_response": "A feeling of belonging and ease: the viewer sees a relaxed, tough look that signals the wearer's group.",
+    "keywords": [
+      "casual",
+      "urban",
+      "youthful",
+      "tribal",
+      "relaxed",
+      "bold"
+    ],
+    "brand_archetypes": [
+      "everyman",
+      "outlaw"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "streetwear",
+      "hoodie and sneakers",
+      "skate fashion",
+      "graphic tee",
+      "hype drop",
+      "urban casual",
+      "oversized tee",
+      "baggy jeans",
+      "hip-hop style"
+    ],
+    "use_cases": [
+      "a casual clothing line and drop",
+      "a street fashion image prompt",
+      "a costume brief for a youth film",
+      "a study note on subculture and brands"
+    ],
+    "avoid_when": [
+      "the brief wants formal or tailored dress",
+      "the brief wants a quiet, luxury, no-logo look",
+      "the brief wants a historic costume"
+    ],
+    "modifiers": [
+      {
+        "request": "more luxury, quieter",
+        "toward": "quiet-luxury-fashion",
+        "how": "Remove the graphic, use a fine knit and a plain cut, and keep the loose shape."
+      },
+      {
+        "request": "more technical",
+        "toward": "minimalist-fashion",
+        "how": "Strip the print and the logo, and cut the same shapes in plain nylon and wool."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Streetwear",
+      "url": "https://en.wikipedia.org/wiki/Streetwear"
+    },
+    {
+      "title": "Wikipedia: Stüssy",
+      "url": "https://en.wikipedia.org/wiki/St%C3%BCssy"
+    },
+    {
+      "title": "Wikipedia: Shawn Stussy",
+      "url": "https://en.wikipedia.org/wiki/Shawn_Stussy"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.3,
+      "min": 0,
+      "max": 0.8
+    },
+    "proportion_scale": {
+      "default": 0.8,
+      "min": 0.5,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 10,
+      "min": 2,
+      "max": 50
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none",
+        "silver",
+        "steel",
+        "black"
+      ]
+    }
+  }
+}

@@ -1,2 +1,7 @@
 # Claude Ads working state (campaign exports, audits, profiles — confidential, never commit)
 .claude-ads/
+
+# KITETZU design skill: generated output and caches
+design/out/
+__pycache__/
+.claude/skills/sewing-pattern-generator/profiles/

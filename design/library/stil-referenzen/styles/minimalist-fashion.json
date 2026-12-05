@@ -1,0 +1,369 @@
+{
+  
+  "id": "minimalist-fashion",
+  "domain": "fashion",
+  "name": "Minimalist fashion",
+  "aliases": [
+    "1990s minimalism",
+    "Clean line fashion",
+    "Pared-back dress"
+  ],
+  "era_id": "power-and-subculture",
+  "branch": "costume",
+  "time_period": {
+    "start": 1990,
+    "end": 2000,
+    "label": "1990–2000"
+  },
+  "region": "Hamburg, Milan and New York",
+  "summary": "The plain, quiet dress of the 1990s. It has clean lines, fine cloth in grey, black and white, no logo and no trim, and a cut that does all the work.",
+  "philosophy": {
+    "core_thesis": "After the show of the 1980s, dress is plain: a perfect cut in fine cloth needs no ornament.",
+    "design_principles": [
+      "Cut each piece with as few seams as the body allows.",
+      "Remove each trim, logo, pocket flap and extra button that has no use.",
+      "Choose fine, dense cloth in wool, silk crepe, poplin and cashmere.",
+      "Keep the palette to black, white, grey, navy and camel.",
+      "Cut a straight, long line: a slim trouser, a long jacket and a column dress.",
+      "Hide the seam and the facing, and finish the inside as clean as the outside.",
+      "Keep the shoulder natural, with no pad."
+    ],
+    "anti_patterns": [
+      "Wide padded shoulders",
+      "A logo or a monogram",
+      "Ruffles, lace and sequins",
+      "Bold print and strong colour",
+      "Visible hardware and trim",
+      "A fussy, layered outfit"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 1,
+    "structure": 3,
+    "luxury": 4,
+    "technicality": 3,
+    "chromatic_intensity": 1
+  },
+  "silhouette": {
+    "shape": "A narrow, straight column: a slim trouser, a long, lean jacket and a simple shift or slip dress.",
+    "line": "A natural shoulder, a straight body with no waist, and a long vertical line.",
+    "fit": "Close but easy; the cloth follows the body without a cling and has no extra fabric.",
+    "proportion": "Jacket to mid-thigh; trouser leg 18 to 20 cm at the hem; lapel 6 to 7 cm; dress hem at the knee or the ankle.",
+    "rules": [
+      "Cut a narrow lapel or none.",
+      "Keep the trouser slim and the hem clean.",
+      "Remove the pocket flap and sew the pocket inside the seam.",
+      "Use one cloth and one colour for the whole outfit.",
+      "Finish with a plain flat shoe or a slim sandal."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "worsted-suiting",
+      "poplin",
+      "crepe-de-chine",
+      "jersey"
+    ],
+    "secondary": [
+      "gabardine",
+      "linen-cloth",
+      "flannel",
+      "cashmere-knit"
+    ],
+    "avoid": [
+      "brocade",
+      "jacquard",
+      "velvet",
+      "tartan",
+      "machine-lace"
+    ],
+    "rule": "Choose a fine, plain cloth with a clean surface: wool crepe, poplin, silk crepe and a fine knit, with no pattern."
+  },
+  "construction": {
+    "methods": [
+      "close-fitting seamless cut",
+      "concealed seams and facings",
+      "bound and turned edges",
+      "invisible zip",
+      "single-colour cloth",
+      "fine hand finishing inside"
+    ],
+    "closures": "A hidden zip or hook, or one flat button; a coat with a hidden placket.",
+    "details": "No visible pocket flap, a narrow collar or none, a clean hem and a plain, flat button."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "mercerised",
+      "sanforised"
+    ],
+    "pattern": "Plain colour only; a very fine weave or a rib is the only texture.",
+    "gloss": "Wool and crepe at 2–6 GU; poplin at 10–25 GU; silk at 20–40 GU.",
+    "wear": "The style wants a clean, new surface; a crease or a mark shows at once."
+  },
+  "palette": {
+    "strategy": "A near-neutral set: black, white, grey, navy and camel, with a pale tint at most.",
+    "colours": [
+      {
+        "name": "Black",
+        "hex": "#161616",
+        "role": "dress and trouser"
+      },
+      {
+        "name": "White",
+        "hex": "#F5F5F2",
+        "role": "shirt"
+      },
+      {
+        "name": "Mist grey",
+        "hex": "#B9BBBE",
+        "role": "jacket"
+      },
+      {
+        "name": "Navy",
+        "hex": "#1F2A44",
+        "role": "suit"
+      },
+      {
+        "name": "Camel",
+        "hex": "#B8936A",
+        "role": "coat"
+      },
+      {
+        "name": "Bone",
+        "hex": "#E6DFD0",
+        "role": "knit"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "precise flat pattern cutting",
+      "fine tailoring with clean inside finish",
+      "bonded and fused seams",
+      "high-quality ready-to-wear",
+      "small runs of fine cloth"
+    ],
+    "scale": "Designer ready-to-wear in Italy and Germany; each piece made in a good factory with a high standard of finish.",
+    "signs": "A clean inside, an invisible seam, a flat hem and an exact edge."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "suit-jacket",
+        "form": "Long lean jacket with a natural shoulder",
+        "material": "worsted-suiting",
+        "finish": "matte"
+      },
+      {
+        "object": "trousers",
+        "form": "Slim straight trousers with a clean hem",
+        "material": "worsted-suiting",
+        "finish": "matte"
+      },
+      {
+        "object": "dress",
+        "form": "Slim column dress with no trim",
+        "material": "crepe-de-chine",
+        "finish": "matte"
+      },
+      {
+        "object": "shirt",
+        "form": "Crisp white shirt with a narrow collar",
+        "material": "poplin",
+        "finish": "mercerised"
+      },
+      {
+        "object": "knit-jumper",
+        "form": "Fine, slim jumper with a clean neck",
+        "material": "cashmere-knit",
+        "finish": "matte"
+      },
+      {
+        "object": "overcoat",
+        "form": "Long straight coat with a hidden placket",
+        "material": "flannel",
+        "finish": "matte"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1990s minimalist fashion",
+      "slim black trousers",
+      "long lean jacket",
+      "white poplin shirt",
+      "slip dress in silk crepe",
+      "no logo",
+      "grey wool coat",
+      "clean lines",
+      "monochrome",
+      "natural shoulder",
+      "studio fashion photograph, soft light"
+    ],
+    "negative": [
+      "logo",
+      "ruffles",
+      "sequins",
+      "bold print",
+      "padded shoulder",
+      "fringe"
+    ],
+    "canonical_works": [
+      {
+        "work": "Pared-back tailoring collections",
+        "maker": "Jil Sander",
+        "year": 1990
+      },
+      {
+        "work": "Slip dress",
+        "maker": "Calvin Klein",
+        "year": 1994
+      },
+      {
+        "work": "Minimalist collections",
+        "maker": "Helmut Lang",
+        "year": 1990
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Calvin Klein jersey evening dress, 1996–97",
+      "kind": "image",
+      "maker": "Calvin Klein",
+      "year": 1996,
+      "credit": "Staff photographer for Rhode Island School of Design Museum of Art",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:1996-97_Cavin_Klein_blue_rayon_jersey_evening_dress_01.jpg",
+      "file": "https://upload.wikimedia.org/wikipedia/commons/3/32/1996-97_Cavin_Klein_blue_rayon_jersey_evening_dress_01.jpg"
+    },
+    {
+      "title": "Calvin Klein jersey evening dress, 1996–97 (back)",
+      "kind": "image",
+      "maker": "Calvin Klein",
+      "year": 1996,
+      "credit": "Staff photographer for Rhode Island School of Design Museum of Art",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:1996-97_Cavin_Klein_blue_rayon_jersey_evening_dress_02.jpg",
+      "file": "https://upload.wikimedia.org/wikipedia/commons/8/82/1996-97_Cavin_Klein_blue_rayon_jersey_evening_dress_02.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "bias-cut-glamour"
+    ],
+    "rebelled_against": [
+      "power-dressing"
+    ],
+    "hybridized_with": [
+      "japanese-avant-garde-fashion"
+    ],
+    "echoes": [
+      "minimalist-interior",
+      "minimalism-web",
+      "minimalism-painting"
+    ]
+  },
+  "emotion": {
+    "target_response": "A calm, clear and confident feeling: the viewer sees nothing extra and trusts the cut.",
+    "keywords": [
+      "calm",
+      "precise",
+      "refined",
+      "restrained",
+      "modern",
+      "clean"
+    ],
+    "brand_archetypes": [
+      "sage",
+      "creator"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "minimalist fashion",
+      "90s minimalism",
+      "clean lines",
+      "slip dress",
+      "no logo",
+      "pared back",
+      "monochrome wardrobe",
+      "capsule wardrobe",
+      "jil sander"
+    ],
+    "use_cases": [
+      "a capsule wardrobe brief",
+      "a minimal fashion image prompt",
+      "a corporate dress code",
+      "a study note on 1990s fashion"
+    ],
+    "avoid_when": [
+      "the brief wants ornament, print or colour",
+      "the brief wants a historic or romantic costume",
+      "the brief wants a loud street look"
+    ],
+    "modifiers": [
+      {
+        "request": "richer, softer",
+        "toward": "quiet-luxury-fashion",
+        "how": "Keep the plain cut, and move to cashmere, loden and a warm neutral palette."
+      },
+      {
+        "request": "more avant-garde",
+        "toward": "japanese-avant-garde-fashion",
+        "how": "Keep the black and the plain surface, and widen the cut, drop the waist and leave an edge raw."
+      },
+      {
+        "request": "more street",
+        "toward": "streetwear",
+        "how": "Keep the plain cloth, loosen the cut, and add a hood and a cap."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Minimalism (fashion)",
+      "url": "https://en.wikipedia.org/wiki/Minimalism_(fashion)"
+    },
+    {
+      "title": "Wikipedia: Jil Sander",
+      "url": "https://en.wikipedia.org/wiki/Jil_Sander"
+    },
+    {
+      "title": "Wikipedia: Helmut Lang",
+      "url": "https://en.wikipedia.org/wiki/Helmut_Lang_(fashion_designer)"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.05,
+      "min": 0,
+      "max": 0.3
+    },
+    "proportion_scale": {
+      "default": 0.6,
+      "min": 0.3,
+      "max": 0.9
+    },
+    "surface_gloss": {
+      "default": 8,
+      "min": 2,
+      "max": 40
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none",
+        "silver",
+        "steel",
+        "black"
+      ]
+    }
+  }
+}

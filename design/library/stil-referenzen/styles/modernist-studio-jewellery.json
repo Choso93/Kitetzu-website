@@ -1,0 +1,347 @@
+{
+  
+  "id": "modernist-studio-jewellery",
+  "domain": "fashion",
+  "name": "Modernist Studio Jewellery",
+  "aliases": [
+    "Studio jewellery",
+    "Modern handmade jewellery",
+    "Sculptural jewellery of the 1940s and 1950s"
+  ],
+  "era_id": "war-and-new-look",
+  "branch": "jewellery",
+  "time_period": {
+    "start": 1940,
+    "end": 1969,
+    "label": "1940–1969"
+  },
+  "region": "United States, Britain and Scandinavia",
+  "summary": "Small sculptures to wear, made by one artist at the bench. The materials are silver, brass wire and cut crystal, in abstract forms from modern art, with no regard for the value of the metal.",
+  "philosophy": {
+    "core_thesis": "A jewel is a small sculpture. An artist makes it by hand from an idea about form, and the metal and the stones serve the idea.",
+    "design_principles": [
+      "Begin with an abstract form from modern art: a mobile, a line, a plane or a biomorphic shape.",
+      "Make each piece by hand at the bench, and make no more than a few of each.",
+      "Use a modest metal such as sterling silver, brass or copper, and choose it for its form, not its value.",
+      "Cut a stone to a new design, for example a rock crystal with an optical line cut under the surface.",
+      "Bend and join wire into an open line, and let the empty space count as part of the design.",
+      "Keep the piece to one gesture and to two or three materials.",
+      "Leave the hand marks, and sign each piece with a mark.",
+      "Design the piece for the body: a pin that sits on the lapel, a cuff that follows the arm."
+    ],
+    "anti_patterns": [
+      "Rows of equal diamonds in a platinum frame",
+      "Ribbon and bow forms",
+      "Cast, repeated costume parts",
+      "Mourning jet and hair",
+      "Heavy ornament in all directions",
+      "A closed, symmetrical, formal design"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 2,
+    "structure": 4,
+    "luxury": 2,
+    "technicality": 3,
+    "chromatic_intensity": 2
+  },
+  "silhouette": {
+    "shape": "A small abstract sculpture: an open brooch of wire, a cuff of bent silver, a pendant of rock crystal in a metal frame.",
+    "line": "Open and linear, with curves and straight lines used as in a drawing; asymmetrical.",
+    "fit": "Pinned on a plain lapel, hung on a short chain over a knit, worn on the wrist as a cuff.",
+    "proportion": "A brooch is 4 to 9 cm wide; a pendant is 3 to 8 cm tall; a cuff is 2 to 5 cm wide.",
+    "rules": [
+      "Make the design as a drawing in line, with open space around it.",
+      "Mount a stone cut with an optical line in a plain bezel of silver.",
+      "Bend brass wire into a free line, and join the ends with a visible solder.",
+      "Place the piece off centre on the dress."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "sterling-silver",
+      "coloured-gemstone",
+      "rock-crystal",
+      "yellow-gold",
+      "brass"
+    ],
+    "secondary": [
+      "copper",
+      "vitreous-enamel",
+      "acrylic-glass",
+      "burr-walnut",
+      "natural-pearl",
+      "aluminium"
+    ],
+    "avoid": [
+      "platinum",
+      "paste",
+      "cultured-pearl",
+      "pinchbeck",
+      "cut-steel",
+      "human-hair"
+    ],
+    "rule": "Use silver and brass wire for the line, and one cut stone or a piece of wood for the point of interest."
+  },
+  "construction": {
+    "methods": [
+      "hand-bent wire and sheet silver",
+      "bench-cast silver and gold",
+      "stones cut to an artist's design",
+      "visible solder joints",
+      "bezel settings in plain silver",
+      "cold joins with a rivet or a pin"
+    ],
+    "closures": "A simple pin with a catch, a spring clasp or a slide; a cuff with a spring fit.",
+    "details": "An off-centre form, a single cut stone, a visible hand mark and a maker's signature on the back."
+  },
+  "surface": {
+    "finishes": [
+      "polished",
+      "brushed",
+      "hammered",
+      "oxidised",
+      "faceted",
+      "cabochon",
+      "matte"
+    ],
+    "pattern": "Open lines and planes; no repeat; a single accent of a polished stone.",
+    "gloss": "Low to medium: brushed or hammered silver at 20 to 50 GU, with a bright stone.",
+    "wear": "Silver tarnishes and softens; wire bends if it is pulled, so wear is part of the piece."
+  },
+  "palette": {
+    "strategy": "Silver, brass and the clear colour of one stone, in a plain, quiet scheme.",
+    "colours": [
+      {
+        "name": "Brushed silver",
+        "hex": "#BFC2C5",
+        "role": "metal"
+      },
+      {
+        "name": "Brass",
+        "hex": "#B8923A",
+        "role": "wire"
+      },
+      {
+        "name": "Rock crystal",
+        "hex": "#E8EEF2",
+        "role": "stone"
+      },
+      {
+        "name": "Copper",
+        "hex": "#B0663E",
+        "role": "metal"
+      },
+      {
+        "name": "Walnut brown",
+        "hex": "#5B3A24",
+        "role": "wood"
+      },
+      {
+        "name": "Black patina",
+        "hex": "#2A2A2D",
+        "role": "oxide"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "hand bending and soldering of wire",
+      "bench casting",
+      "stone cutting to a design",
+      "hand polishing and brushing",
+      "bezel setting"
+    ],
+    "scale": "One artist at a bench or a small studio; a few of each design, sold through a gallery or a museum shop.",
+    "signs": "A hand mark, an off-centre design, a visible solder joint and a signed back."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "brooch",
+        "form": "Open brooch of bent silver wire",
+        "material": "sterling-silver",
+        "finish": "hammered"
+      },
+      {
+        "object": "pendant",
+        "form": "Pendant of rock crystal with an optical cut in a silver frame",
+        "material": "rock-crystal",
+        "finish": "faceted"
+      },
+      {
+        "object": "bracelet",
+        "form": "Brushed silver cuff with an open end",
+        "material": "sterling-silver",
+        "finish": "brushed"
+      },
+      {
+        "object": "necklace",
+        "form": "Brass wire necklace in a free line",
+        "material": "brass",
+        "finish": "polished"
+      },
+      {
+        "object": "ring",
+        "form": "Ring with an off-centre cabochon in a plain bezel",
+        "material": "coloured-gemstone",
+        "finish": "cabochon"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "modernist studio jewellery",
+      "abstract silver wire brooch",
+      "rock crystal with an optical cut",
+      "brushed silver cuff",
+      "brass wire necklace",
+      "off-centre form",
+      "open space in the design",
+      "hand-made at the bench",
+      "1950s gallery photograph",
+      "soft daylight"
+    ],
+    "negative": [
+      "platinum",
+      "rows of diamonds",
+      "ribbon and bow",
+      "costume paste",
+      "hair jewellery",
+      "symmetrical formal frame"
+    ],
+    "canonical_works": [
+      {
+        "work": "Pin of silver and optical-cut quartz",
+        "maker": "Margaret De Patta",
+        "year": 1947
+      },
+      {
+        "work": "Brass wire necklace",
+        "maker": "Alexander Calder",
+        "year": 1940
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Margaret de patta, anello, 1940",
+      "kind": "image",
+      "maker": "Margaret De Patta",
+      "year": 1940,
+      "credit": "Sailko",
+      "licence": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Margaret_de_patta,_anello,_1940.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Margaret_de_patta%2C_anello%2C_1940.jpg/960px-Margaret_de_patta%2C_anello%2C_1940.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "arts-and-crafts-jewellery"
+    ],
+    "rebelled_against": [
+      "retro-cocktail-jewellery"
+    ],
+    "hybridized_with": [],
+    "echoes": [
+      "mid-century-modern-product",
+      "bauhaus-product",
+      "contemporary-craft-product"
+    ]
+  },
+  "emotion": {
+    "target_response": "A quiet, thoughtful and curious feeling: the viewer reads a small idea in a line and a stone.",
+    "keywords": [
+      "abstract",
+      "sculptural",
+      "quiet",
+      "intellectual",
+      "handmade"
+    ],
+    "brand_archetypes": [
+      "creator",
+      "sage"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "studio jewellery",
+      "modernist jewellery",
+      "art jewellery",
+      "calder jewellery",
+      "optical cut",
+      "silver wire brooch",
+      "sculptural jewellery",
+      "1950s studio craft"
+    ],
+    "use_cases": [
+      "a gallery or a museum shop line of art jewellery",
+      "costume design for a 1950s artist",
+      "a museum label for a studio piece",
+      "an image prompt for abstract hand-made jewels"
+    ],
+    "avoid_when": [
+      "the brief wants a rich, precious or formal look",
+      "the brief wants a repeat pattern or a set"
+    ],
+    "modifiers": [
+      {
+        "request": "rougher, heavier",
+        "toward": "brutalist-jewellery",
+        "how": "Cast the metal with a rough surface, enlarge the form and set uncut stones."
+      },
+      {
+        "request": "more ornate",
+        "toward": "art-nouveau-jewellery",
+        "how": "Add a flowing line, enamel and a natural subject, and keep the hand-made silver."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Margaret De Patta",
+      "url": "https://en.wikipedia.org/wiki/Margaret_De_Patta"
+    },
+    {
+      "title": "Wikipedia: Studio craft",
+      "url": "https://en.wikipedia.org/wiki/Studio_craft"
+    },
+    {
+      "title": "Wikipedia: Art jewelry",
+      "url": "https://en.wikipedia.org/wiki/Art_jewelry"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.2,
+      "min": 0,
+      "max": 0.5,
+      "note": "The form gives the interest; a plain cuff carries no ornament."
+    },
+    "proportion_scale": {
+      "default": 0.45,
+      "min": 0.2,
+      "max": 0.8
+    },
+    "surface_gloss": {
+      "default": 40,
+      "min": 10,
+      "max": 75
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "silver",
+      "options": [
+        "silver",
+        "brass",
+        "yellow-gold",
+        "steel",
+        "none"
+      ]
+    }
+  }
+}

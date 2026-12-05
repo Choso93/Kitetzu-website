@@ -1,0 +1,339 @@
+{
+  
+  "id": "logomania",
+  "domain": "fashion",
+  "name": "Logomania",
+  "aliases": [
+    "Designer logo fashion",
+    "Monogram bags and belts"
+  ],
+  "era_id": "power-and-subculture",
+  "branch": "accessories",
+  "time_period": {
+    "start": 1985,
+    "end": 2005,
+    "label": "1985–2005"
+  },
+  "region": "New York and Paris",
+  "summary": "Accessories that carry a brand mark on the whole surface. Examples are a monogram repeat on coated canvas, large metal letters on a belt and a logo on a scarf. The mark is the design, and it shows status.",
+  "philosophy": {
+    "core_thesis": "The mark of the maker is the ornament, and the wearer shows a place in the world by it.",
+    "design_principles": [
+      "Repeat the mark across the whole surface in rows, 2 to 4 cm tall.",
+      "Print or weave the mark in a tone that contrasts with the ground.",
+      "Use a coated canvas that shows the print and wears well.",
+      "Set a large metal letter or a double mark as a buckle or a clasp, 4 to 8 cm wide.",
+      "Carry the mark from the bag to the belt, the wallet and the scarf, so that the set matches.",
+      "Keep the leather trim in a plain tan or black to frame the print.",
+      "Place the mark so that it reads at a distance of 5 m.",
+      "Make a copy, a remix or a custom piece in the same logic, in the street."
+    ],
+    "anti_patterns": [
+      "A plain unmarked leather bag",
+      "A small, hidden logo on the inside",
+      "A quiet monochrome palette",
+      "Natural linen and hand-sewn edges",
+      "Random, unrelated prints"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 5,
+    "structure": 3,
+    "luxury": 4,
+    "technicality": 2,
+    "chromatic_intensity": 4
+  },
+  "silhouette": {
+    "shape": "A simple bag, belt or scarf shape that serves as a field for the mark.",
+    "line": "A clean outline, so that the pattern reads: a rectangular tote, a square scarf, a wide belt.",
+    "fit": "The item is worn in view: on the arm, at the waist or round the neck.",
+    "proportion": "Mark repeat 2–4 cm tall; belt buckle letter 4–8 cm; tote 35–45 cm wide; scarf 90 cm square.",
+    "rules": [
+      "Fill the whole face with the repeat, and run it on the seams.",
+      "Pick a mark that is known at a glance, and show it big.",
+      "Bind the edges in plain leather in a warm tone.",
+      "Fit the hardware in gilt metal and engrave the mark on it."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "canvas",
+      "pvc-leathercloth",
+      "jacquard",
+      "calfskin"
+    ],
+    "secondary": [
+      "silk-twill",
+      "brass",
+      "chrome-plate",
+      "chrome-tanned-leather",
+      "ballistic-nylon"
+    ],
+    "avoid": [
+      "linen-cloth",
+      "tweed",
+      "shell-cordovan",
+      "vegetable-tanned-leather"
+    ],
+    "rule": "Use a surface that holds a printed or woven repeat: coated canvas, PVC cloth or jacquard, with leather at the edges."
+  },
+  "construction": {
+    "methods": [
+      "coated canvas cut and matched on the repeat",
+      "logo printed on leather",
+      "jacquard weave of the mark",
+      "leather binding at the edges",
+      "engraved gilt hardware"
+    ],
+    "closures": "A zip with a metal pull in the shape of the mark, a turn-lock or a large letter buckle.",
+    "details": "The mark on the clasp, a leather tab with the name, a bold stripe on the strap and a matching lining."
+  },
+  "surface": {
+    "finishes": [
+      "coated",
+      "screen-printed",
+      "roller-printed",
+      "gilded",
+      "embroidered",
+      "polished",
+      "matte",
+      "patent-lacquered"
+    ],
+    "pattern": "A monogram or a double letter, repeated in rows with an offset; sometimes a stripe or a check beside it.",
+    "gloss": "Coated canvas at 20–40 GU; gilt letters at 80–90 GU; patent leather at 85–100 GU.",
+    "wear": "The surface wears well: the coating hides scuffs, and the print stays; a fake or a remix is part of the style's life."
+  },
+  "palette": {
+    "strategy": "A brown, tan or black ground with a mark in a tone on tone or in a bold contrast, and a gilt metal.",
+    "colours": [
+      {
+        "name": "Monogram brown",
+        "hex": "#5A3A22",
+        "role": "ground"
+      },
+      {
+        "name": "Tan",
+        "hex": "#B58B4F",
+        "role": "mark and leather trim"
+      },
+      {
+        "name": "Cream",
+        "hex": "#EDE3CB",
+        "role": "mark on dark ground"
+      },
+      {
+        "name": "Navy",
+        "hex": "#1B2A4A",
+        "role": "ground"
+      },
+      {
+        "name": "Signal red",
+        "hex": "#B3202A",
+        "role": "accent"
+      },
+      {
+        "name": "Gilt",
+        "hex": "#C9A24A",
+        "role": "hardware"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "screen printing on leather",
+      "coating of canvas",
+      "jacquard weaving",
+      "die-stamped hardware",
+      "matched cutting on the repeat"
+    ],
+    "scale": "Houses made the mark in large series for sale in shops; custom ateliers in the street remade the marks on leather and on clothing.",
+    "signs": "A mark that is matched at the seams, a clear print and an engraved metal piece."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "handbag",
+        "form": "Tote in coated canvas with an all-over monogram repeat",
+        "material": "canvas",
+        "finish": "coated"
+      },
+      {
+        "object": "handbag",
+        "form": "Shoulder bag in PVC cloth with a printed double mark",
+        "material": "pvc-leathercloth",
+        "finish": "screen-printed"
+      },
+      {
+        "object": "belt",
+        "form": "Wide belt with a large metal letter buckle",
+        "material": "brass",
+        "finish": "gilded"
+      },
+      {
+        "object": "scarf",
+        "form": "Silk scarf printed with a repeat of the house letters",
+        "material": "silk-twill",
+        "finish": "roller-printed"
+      },
+      {
+        "object": "wallet",
+        "form": "Wallet woven in logo jacquard",
+        "material": "jacquard",
+        "finish": "matte"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1980s designer logo accessories",
+      "monogram canvas tote",
+      "all-over logo print",
+      "large metal logo belt buckle",
+      "logo silk scarf",
+      "coated canvas with leather trim",
+      "tan and brown monogram",
+      "Harlem custom logo leather",
+      "status fashion 1990s",
+      "studio still life, flash lit"
+    ],
+    "negative": [
+      "plain unmarked leather",
+      "hand-sewn edge",
+      "muted palette",
+      "linen",
+      "artisan craft"
+    ],
+    "canonical_works": [
+      {
+        "work": "Monogram canvas",
+        "maker": "Louis Vuitton",
+        "year": 1896
+      },
+      {
+        "work": "Zucca print",
+        "maker": "Karl Lagerfeld for Fendi",
+        "year": 1965
+      },
+      {
+        "work": "Logo-printed leather jackets",
+        "maker": "Dapper Dan",
+        "year": 1985
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Camp - Notes on Fashion at the Met - Gucci and Louis Vuitton (73828).jpg",
+      "kind": "image",
+      "credit": "Rhododendrites",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Camp_-_Notes_on_Fashion_at_the_Met_-_Gucci_and_Louis_Vuitton_(73828).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Camp_-_Notes_on_Fashion_at_the_Met_-_Gucci_and_Louis_Vuitton_%2873828%29.jpg/960px-Camp_-_Notes_on_Fashion_at_the_Met_-_Gucci_and_Louis_Vuitton_%2873828%29.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "malletier-luggage"
+    ],
+    "rebelled_against": [],
+    "hybridized_with": [
+      "streetwear"
+    ],
+    "echoes": [
+      "pop-art-painting",
+      "pop-screen-print"
+    ]
+  },
+  "emotion": {
+    "target_response": "A sense of status and of membership: the viewer reads the mark at once, and it names a place in the world.",
+    "keywords": [
+      "bold",
+      "status",
+      "loud",
+      "branded",
+      "aspirational"
+    ],
+    "brand_archetypes": [
+      "ruler",
+      "outlaw"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "logomania",
+      "monogram bag",
+      "logo print",
+      "designer logo",
+      "dapper dan",
+      "all-over logo",
+      "logo belt",
+      "status bag"
+    ],
+    "use_cases": [
+      "a fashion image prompt with a 1990s status look",
+      "a brief for a logo repeat on leather goods",
+      "a study of brand marks in dress",
+      "a street-fashion collection with custom logo prints"
+    ],
+    "avoid_when": [
+      "the brief wants a quiet, unmarked object",
+      "the brief is a craft or heritage piece with no brand"
+    ],
+    "modifiers": [
+      {
+        "request": "quieter, no marks",
+        "toward": "stealth-luxury-accessory",
+        "how": "Take the mark off, keep the shape and the leather, and match the tone of the leather to the cloth."
+      },
+      {
+        "request": "as a bag of the season",
+        "toward": "it-bag",
+        "how": "Drop the repeat, make a single new shape in a bold material and name it after a season."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Logomania",
+      "url": "https://en.wikipedia.org/wiki/Logomania"
+    },
+    {
+      "title": "Wikipedia: Dapper Dan",
+      "url": "https://en.wikipedia.org/wiki/Dapper_Dan"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.9,
+      "min": 0.5,
+      "max": 1.0,
+      "note": "The mark covers the whole surface; a quiet version keeps one letter on the clasp."
+    },
+    "proportion_scale": {
+      "default": 0.6,
+      "min": 0.3,
+      "max": 1.0
+    },
+    "surface_gloss": {
+      "default": 40,
+      "min": 15,
+      "max": 100
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "yellow-gold",
+      "options": [
+        "yellow-gold",
+        "silver",
+        "rose-gold",
+        "chrome",
+        "brass",
+        "none"
+      ]
+    }
+  }
+}

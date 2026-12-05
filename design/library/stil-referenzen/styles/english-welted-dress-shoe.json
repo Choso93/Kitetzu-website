@@ -1,0 +1,338 @@
+{
+  
+  "id": "english-welted-dress-shoe",
+  "domain": "fashion",
+  "name": "English welted dress shoe",
+  "aliases": [
+    "Goodyear-welted Oxford",
+    "Bespoke Northampton shoe",
+    "Gentleman's dress shoe"
+  ],
+  "era_id": "victorian-dress",
+  "branch": "shoes",
+  "time_period": {
+    "start": 1871,
+    "end": null,
+    "label": "1871–present"
+  },
+  "region": "Northampton and London, England",
+  "summary": "The lace-up dress shoe of the English gentleman. It is a closed-lacing Oxford or an open-lacing Derby in polished calf, sewn to a leather sole with a welt that a cobbler can replace.",
+  "philosophy": {
+    "core_thesis": "A dress shoe lasts decades when its sole is welted and the upper is fine calf, so the shoe is a quiet sign of care.",
+    "design_principles": [
+      "Stitch the leather sole to the upper through a welt, so that a cobbler can resole it four to six times.",
+      "Close the throat of an Oxford with a lace tab that is sewn under the vamp.",
+      "Keep the toe round or slightly chiselled, and the toe cap plain.",
+      "Cut the heel stack at 2.5 cm and the waist of the sole narrow and close.",
+      "Burnish the toe and the heel to a dark shine in two coats of polish.",
+      "Use 5 to 6 pairs of eyelets, with a flat waxed lace.",
+      "Choose a last with a quiet shape: no sharp toe, no square toe."
+    ],
+    "anti_patterns": [
+      "A glued rubber sole on a dress shoe",
+      "A square, bulky toe",
+      "Decorative buckles and chains on a business shoe",
+      "Chrome tanned leather with a plastic shine",
+      "Trainer soles under a suit"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 1,
+    "structure": 4,
+    "luxury": 4,
+    "technicality": 3,
+    "chromatic_intensity": 1
+  },
+  "silhouette": {
+    "shape": "A long, low shoe with a round, slightly chiselled toe and a waisted sole.",
+    "line": "One clean line from the toe cap along the vamp to the lace, with a low arch.",
+    "fit": "Close at the heel and the instep; the lace tightens the quarters around the foot.",
+    "proportion": "Heel 2.5 cm; vamp length about 40 percent of the shoe; five or six eyelet pairs.",
+    "rules": [
+      "Hold the line plain: a toe cap or a wing tip, but not both.",
+      "Stitch the welt at the edge of the sole in fine, even stitches.",
+      "Match the belt to the shoe in colour and finish.",
+      "Wear black for the city, brown for the country."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "calfskin",
+      "shell-cordovan",
+      "vegetable-tanned-leather"
+    ],
+    "secondary": [
+      "suede",
+      "kidskin",
+      "patent-leather"
+    ],
+    "avoid": [
+      "eva-foam",
+      "pvc-leathercloth",
+      "abs-plastic",
+      "spandex-jersey"
+    ],
+    "rule": "Use calfskin for the upper, vegetable-tanned leather for the sole and the welt, and shell cordovan or suede as the luxury and country choices."
+  },
+  "construction": {
+    "methods": [
+      "Goodyear welt stitched around the insole rib",
+      "hand lasting over a wooden last",
+      "channelled insole",
+      "closed-throat Oxford quarters",
+      "leather and cork filler under the insole",
+      "cut and stitched toe cap"
+    ],
+    "closures": "Flat waxed laces through five or six pairs of eyelets; closed lacing for an Oxford, open lacing for a Derby.",
+    "details": "A straight toe cap, a perforated medallion on a brogue, a leather-lined heel, a stacked leather heel with a rubber top piece."
+  },
+  "surface": {
+    "finishes": [
+      "burnished",
+      "matte",
+      "patent-lacquered",
+      "woven-leather"
+    ],
+    "pattern": "Plain, or fine perforations (brogueing) along the seams on a country shoe.",
+    "gloss": "Polished calf at 30–60 GU; suede at 2–5 GU; patent for evening at 80–95 GU.",
+    "wear": "The style wants a patina: the leather darkens, creases at the flex and takes a deeper shine each year."
+  },
+  "palette": {
+    "strategy": "Black for town, a range of browns for the country, and one plain oxblood.",
+    "colours": [
+      {
+        "name": "Oxford black",
+        "hex": "#17171A",
+        "role": "town shoe"
+      },
+      {
+        "name": "Mahogany",
+        "hex": "#5A2E1B",
+        "role": "dress brown"
+      },
+      {
+        "name": "Chestnut",
+        "hex": "#7A4A2C",
+        "role": "country shoe"
+      },
+      {
+        "name": "Oxblood",
+        "hex": "#4A1717",
+        "role": "burgundy shoe"
+      },
+      {
+        "name": "Tan",
+        "hex": "#A9713F",
+        "role": "summer shoe"
+      },
+      {
+        "name": "Suede mushroom",
+        "hex": "#8A7A68",
+        "role": "suede shoe"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "hand cutting and closing the upper",
+      "hand lasting",
+      "Goodyear welting by machine",
+      "hand-finished heel and edge",
+      "polish and burnish by hand"
+    ],
+    "scale": "Bespoke from a last carved for each client (about 40 hours) or factory made in Northampton, with 200 steps for each pair.",
+    "signs": "A clean welt stitch, an even edge finish, and a shape that holds after years of wear."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "oxford",
+        "form": "Closed-lacing Oxford with a straight toe cap",
+        "material": "calfskin",
+        "finish": "burnished"
+      },
+      {
+        "object": "derby",
+        "form": "Open-lacing Derby with a full brogue pattern",
+        "material": "calfskin",
+        "finish": "burnished"
+      },
+      {
+        "object": "loafer",
+        "form": "Penny loafer with a saddle strap on a welted sole",
+        "material": "shell-cordovan",
+        "finish": "burnished"
+      },
+      {
+        "object": "oxford",
+        "form": "Plain evening Oxford in patent leather",
+        "material": "patent-leather",
+        "finish": "patent-lacquered"
+      },
+      {
+        "object": "ankle-boot",
+        "form": "Chelsea boot with elastic side panels",
+        "material": "suede",
+        "finish": "matte"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "English bespoke dress shoe",
+      "closed lacing Oxford",
+      "polished black calfskin",
+      "visible welt stitch",
+      "straight toe cap",
+      "leather sole",
+      "wooden shoe tree",
+      "Northampton shoemaker",
+      "mahogany brown",
+      "studio product photograph, soft light"
+    ],
+    "negative": [
+      "sneaker",
+      "chunky rubber sole",
+      "platform heel",
+      "bright neon colour",
+      "logo",
+      "plastic shine"
+    ],
+    "canonical_works": [
+      {
+        "work": "Goodyear welt machine",
+        "maker": "Charles Goodyear Jr.",
+        "year": 1871
+      },
+      {
+        "work": "Bespoke boot and shoe",
+        "maker": "John Lobb",
+        "year": 1866
+      },
+      {
+        "work": "Dress shoe in calf",
+        "maker": "Church's",
+        "year": 1873
+      },
+      {
+        "work": "Penny loafer",
+        "maker": "G.H. Bass",
+        "year": 1936
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Samuel Windsor oxford shoe",
+      "kind": "image",
+      "credit": "Matt at Samuel Windsor",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Samuel_Windsor_oxford_shoe.jpg",
+      "file": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Samuel_Windsor_oxford_shoe.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "victorian-boot"
+    ],
+    "rebelled_against": [],
+    "hybridized_with": [
+      "english-bespoke-tailoring"
+    ],
+    "echoes": []
+  },
+  "emotion": {
+    "target_response": "A feeling of quiet trust: an old, careful craft that does not need to show off.",
+    "keywords": [
+      "restrained",
+      "durable",
+      "formal",
+      "dependable",
+      "masculine"
+    ],
+    "brand_archetypes": [
+      "sage",
+      "ruler"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "oxford shoe",
+      "goodyear welted",
+      "bespoke shoe",
+      "dress shoe",
+      "derby shoe",
+      "english shoemaker",
+      "northampton"
+    ],
+    "use_cases": [
+      "a brief for a tailored menswear shoe",
+      "a heritage footwear catalogue",
+      "a still-life prompt for a leather shoe",
+      "a care guide for a resolable shoe"
+    ],
+    "avoid_when": [
+      "the brief wants a sports shoe",
+      "the brief wants a fashion heel",
+      "the brief wants a glued, cheap shoe"
+    ],
+    "modifiers": [
+      {
+        "request": "heavier, rebel",
+        "toward": "subculture-workboot",
+        "how": "Thicken the sole, raise the shaft to the ankle, and add a yellow welt stitch."
+      },
+      {
+        "request": "lighter, casual",
+        "toward": "canvas-court-sneaker",
+        "how": "Replace the leather with canvas and the welted sole with a vulcanised rubber sole."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Goodyear welt",
+      "url": "https://en.wikipedia.org/wiki/Goodyear_welt"
+    },
+    {
+      "title": "Wikipedia: Oxford shoe",
+      "url": "https://en.wikipedia.org/wiki/Oxford_shoe"
+    },
+    {
+      "title": "Wikipedia: John Lobb Bootmaker",
+      "url": "https://en.wikipedia.org/wiki/John_Lobb_Bootmaker"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.1,
+      "min": 0,
+      "max": 0.35,
+      "note": "Brogueing and a medallion are the only ornament of a dress shoe."
+    },
+    "proportion_scale": {
+      "default": 0.5,
+      "min": 0.4,
+      "max": 0.9
+    },
+    "surface_gloss": {
+      "default": 45,
+      "min": 2,
+      "max": 95
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none",
+        "brass",
+        "steel",
+        "yellow-gold"
+      ]
+    }
+  }
+}

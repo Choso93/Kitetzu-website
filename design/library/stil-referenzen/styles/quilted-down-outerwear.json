@@ -1,0 +1,337 @@
+{
+  
+  "id": "quilted-down-outerwear",
+  "domain": "fashion",
+  "name": "Quilted down outerwear",
+  "aliases": [
+    "Down jacket",
+    "Puffer jacket",
+    "Baffled down coat"
+  ],
+  "era_id": "interwar-modern",
+  "branch": "outdoor",
+  "time_period": {
+    "start": 1936,
+    "end": null,
+    "label": "1936–now"
+  },
+  "region": "Seattle, the Pacific North-West, and then the world",
+  "summary": "The jacket that holds a warm cloud of goose down in rows of stitched cells; Eddie Bauer made the first one in Seattle in 1936.",
+  "philosophy": {
+    "core_thesis": "Warmth comes from trapped air. Sew the down into baffles that stop it from sliding, and the jacket gives the most heat for the least weight.",
+    "design_principles": [
+      "Sew the cells in rows 8 to 15 cm wide, so that the down cannot move to the bottom.",
+      "Fill each cell with 90 to 230 g of goose down, by the cold that the jacket must meet.",
+      "Choose a shell of 20 to 70 g per square metre that is tight enough to hold the down.",
+      "Bind the cuff and the hem with elastic, to seal the warm air in.",
+      "Cut the hood and the collar to close over the chin.",
+      "Add a zip with a storm flap that covers the draught.",
+      "Stitch each baffle through to a wall, not to the shell, to remove cold spots."
+    ],
+    "anti_patterns": [
+      "A thin, loose shell that leaks down",
+      "Stitch lines that run through with no baffle wall",
+      "A wet, flat jacket that has lost its loft",
+      "Bare, uncovered seams at the elbow",
+      "A short jacket that leaves the kidney bare"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 1,
+    "structure": 3,
+    "luxury": 2,
+    "technicality": 4,
+    "chromatic_intensity": 3
+  },
+  "silhouette": {
+    "shape": "A round, padded jacket with horizontal or vertical rows of puffed cells, a high collar and a snug cuff.",
+    "line": "A rounded, soft shoulder, a body that puffs in rows and a hem at the hip.",
+    "fit": "Roomy over a jumper; the elastic cuff and hem keep the warm air in.",
+    "proportion": "Jacket to the hip bone or to the thigh; roughly 1 to 1.2 chest to hip with the fill.",
+    "rules": [
+      "Divide the body into baffles in even rows.",
+      "Put a high collar and a fixed or a rolled hood on the jacket.",
+      "Close the cuff and the hem with elastic or a drawcord.",
+      "Cover the zip with a flap held by studs.",
+      "Keep a pocket at the chest and at the hip, lined with brushed cloth."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "ripstop-nylon",
+      "goose-down",
+      "poplin"
+    ],
+    "secondary": [
+      "synthetic-insulation",
+      "canvas",
+      "flannel",
+      "ballistic-nylon",
+      "shearling"
+    ],
+    "avoid": [
+      "tweed",
+      "velvet",
+      "serge",
+      "brocade",
+      "satin"
+    ],
+    "rule": "Choose a light, tight shell of cotton poplin or ripstop nylon, and fill it with goose down. The down gives the warmth, the shell holds it."
+  },
+  "construction": {
+    "methods": [
+      "box-baffle sewing in even rows",
+      "goose down fill in each cell",
+      "tight ripstop or poplin shell",
+      "elastic cuff and hem",
+      "storm flap over the front zip",
+      "quilted stitch lines through two layers"
+    ],
+    "closures": "A full-length zip with a storm flap, stud snaps over the flap, and a drawcord at the hem.",
+    "details": "A baffled body, a high collar, a hood with a drawcord, two hand pockets and a chest pocket."
+  },
+  "surface": {
+    "finishes": [
+      "quilted",
+      "matte",
+      "water-repellent",
+      "synthetic-dyed"
+    ],
+    "pattern": "Plain colour in horizontal or vertical baffles; the stitch lines make the pattern.",
+    "gloss": "A matte shell at 5–15 GU; a polished nylon shell at 40–80 GU.",
+    "wear": "The loft falls with wet and with crush; the owner washes and tumbles the jacket to bring the down back."
+  },
+  "palette": {
+    "strategy": "A single saturated or dark colour, which the baffles show in light and shade.",
+    "colours": [
+      {
+        "name": "Expedition red",
+        "hex": "#B02A2A",
+        "role": "jacket"
+      },
+      {
+        "name": "Navy",
+        "hex": "#1F2B47",
+        "role": "jacket"
+      },
+      {
+        "name": "Black",
+        "hex": "#1A1A1C",
+        "role": "jacket"
+      },
+      {
+        "name": "Forest green",
+        "hex": "#2F4A36",
+        "role": "jacket"
+      },
+      {
+        "name": "Mustard",
+        "hex": "#C79B2A",
+        "role": "jacket"
+      },
+      {
+        "name": "Down white",
+        "hex": "#EDE9DC",
+        "role": "fill and trim"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "baffle design and pattern cutting",
+      "cutting of the shell and the wall cloth",
+      "sewing of the baffles by machine",
+      "weighing and blowing in of the down",
+      "closing of each cell and bar tack"
+    ],
+    "scale": "Made by hand in a Seattle shop from 1936; made in the thousand by factories from the 1950s and by the million today.",
+    "signs": "Even rows of puffed baffles, a high collar, an elastic cuff, and a tight shell that holds the down."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "down-jacket",
+        "form": "Hip-length jacket with horizontal box baffles and a high collar",
+        "material": "ripstop-nylon",
+        "finish": "quilted"
+      },
+      {
+        "object": "gilet",
+        "form": "Sleeveless down vest with vertical baffles",
+        "material": "ripstop-nylon",
+        "finish": "quilted"
+      },
+      {
+        "object": "down-jacket",
+        "form": "Early jacket with a cotton shell and sewn baffles",
+        "material": "poplin",
+        "finish": "quilted"
+      },
+      {
+        "object": "parka",
+        "form": "Long hooded parka with a down fill and a storm flap",
+        "material": "ripstop-nylon",
+        "finish": "quilted"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "quilted goose down jacket",
+      "horizontal box baffles",
+      "puffed rows of cells",
+      "high collar",
+      "elastic cuff",
+      "ripstop nylon shell",
+      "storm flap with snaps",
+      "snowy forest, soft daylight",
+      "a single bold colour",
+      "product photograph"
+    ],
+    "negative": [
+      "thin shell",
+      "tweed",
+      "formal tailoring",
+      "logo",
+      "fur",
+      "denim",
+      "flat jacket"
+    ],
+    "canonical_works": [
+      {
+        "work": "Skyliner quilted down jacket",
+        "maker": "Eddie Bauer",
+        "year": 1936
+      },
+      {
+        "work": "B-9 flight parka",
+        "maker": "Eddie Bauer",
+        "year": 1942
+      },
+      {
+        "work": "Karakoram down jacket",
+        "maker": "Eddie Bauer",
+        "year": 1953
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Quilted black down jacket",
+      "kind": "image",
+      "credit": "Wikimedia Commons contributors",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Men's_black_PVC_down_jacket_02.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Men%27s_black_PVC_down_jacket_02.jpg/960px-Men%27s_black_PVC_down_jacket_02.jpg"
+    },
+    {
+      "title": "Down jacket with box baffles",
+      "kind": "image",
+      "credit": "Wikimedia Commons contributors",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Adidas_Helionic_Down_Jacket.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Adidas_Helionic_Down_Jacket.jpg/960px-Adidas_Helionic_Down_Jacket.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "early-mountaineering"
+    ],
+    "rebelled_against": [],
+    "hybridized_with": [],
+    "echoes": []
+  },
+  "emotion": {
+    "target_response": "A warm, soft sense of safety against the cold: the wearer looks padded, round and snug.",
+    "keywords": [
+      "warm",
+      "cosy",
+      "protective",
+      "soft",
+      "practical"
+    ],
+    "brand_archetypes": [
+      "caregiver",
+      "explorer"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "down jacket",
+      "puffer jacket",
+      "quilted jacket",
+      "goose down",
+      "baffled jacket",
+      "skyliner",
+      "insulated parka"
+    ],
+    "use_cases": [
+      "a product brief for a winter jacket line",
+      "an image prompt for a cold-weather scene",
+      "a study note on insulation",
+      "a costume brief for a 1950s climbing film"
+    ],
+    "avoid_when": [
+      "the brief is a tailored city coat",
+      "the brief is a hot-weather look",
+      "the brief wants a slim, flat line"
+    ],
+    "modifiers": [
+      {
+        "request": "flatter, for the city",
+        "toward": "nordic-functional-outdoor",
+        "how": "Drop the baffles to a thin quilt, use a twill shell and add a plain, deep hood."
+      },
+      {
+        "request": "lighter, for the climb",
+        "toward": "technical-shell-alpinism",
+        "how": "Use a thinner ripstop shell, a slim cut and add a laminated hard shell over it."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Down jacket",
+      "url": "https://en.wikipedia.org/wiki/Down_jacket"
+    },
+    {
+      "title": "Wikipedia: Eddie Bauer",
+      "url": "https://en.wikipedia.org/wiki/Eddie_Bauer"
+    },
+    {
+      "title": "Wikipedia: Down feather",
+      "url": "https://en.wikipedia.org/wiki/Down_feather"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.05,
+      "min": 0,
+      "max": 0.25,
+      "note": "The baffle rows are the only decoration; colour blocking adds more."
+    },
+    "proportion_scale": {
+      "default": 0.8,
+      "min": 0.4,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 35,
+      "min": 5,
+      "max": 80
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none",
+        "black",
+        "silver"
+      ]
+    }
+  }
+}

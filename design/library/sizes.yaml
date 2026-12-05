@@ -1,0 +1,42 @@
+# Größensystem KITETZU (Unisex, Basis Herren-Körpermaße)
+#
+# WICHTIG: Das sind KÖRPERMASSE (nicht Fertigmaße). Die Fertigmaße entstehen aus Körpermaß +
+# Mehrweite der Passform (oversized ≈ +35 % Brust). Vorschlag nach gängigen Herren-Größentabellen
+# (EN 13402); mit eurem Größenguide (/pages/size-guide) und dem ersten Proto abgleichen.
+#
+# generator: Größencode des Schnitt-Generators (m44–m60 = Herrengrößen 44–60).
+# body_cm:   überschreibt einzelne Werte der Generator-Tabelle (z. B. für XS/XXL außerhalb der Tabelle).
+
+system: KITETZU unisex
+base_size: M          # Mustergröße für Proto und Fit-Sample
+sizes:
+  XS:
+    generator: m44
+    body_cm: {chest: 84, waist: 72, hip: 88}
+    note: unter der Generator-Tabelle (m44 = Brust 88) – Brust/Taille/Hüfte überschrieben
+  S:
+    generator: m46     # Brust 92
+  M:
+    generator: m50     # Brust 100
+  L:
+    generator: m54     # Brust 108
+  XL:
+    generator: m58     # Brust 116
+  XXL:
+    generator: m60
+    body_cm: {chest: 124, waist: 122, hip: 125, neck: 46}
+    note: über der Generator-Tabelle (m60 = Brust 120) – extrapoliert
+
+# Standard-Toleranzen für die Maßtabelle (± cm), je POM überschreibbar in blocks.yaml / style.yaml
+tolerances_cm:
+  default: 1.0
+  chest_half: 1.0
+  hem_half: 1.0
+  body_length: 1.0
+  sleeve_length: 1.0
+  bicep_half: 0.6
+  sleeve_opening_half: 0.5
+  neck_opening: 0.5
+  hood_height: 1.0
+  hood_width: 1.0
+  zip_length: 0.5

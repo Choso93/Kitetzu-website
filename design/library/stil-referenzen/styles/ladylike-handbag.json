@@ -1,0 +1,348 @@
+{
+  
+  "id": "ladylike-handbag",
+  "domain": "fashion",
+  "name": "Ladylike handbag",
+  "aliases": [
+    "1950s structured handbag",
+    "Top-handle and chain-strap bag"
+  ],
+  "era_id": "war-and-new-look",
+  "branch": "accessories",
+  "time_period": {
+    "start": 1955,
+    "end": 1969,
+    "label": "1955–1969"
+  },
+  "region": "Paris, France",
+  "summary": "The neat, matched handbag of the 1950s and early 1960s. It is a rigid calfskin box with a top handle and a turn-lock, or a quilted flap bag on a chain. The wearer carries it on the arm with gloves and a small hat.",
+  "philosophy": {
+    "core_thesis": "A lady's bag completes her outfit, and it is small, firm and kept in order.",
+    "design_principles": [
+      "Build a firm box on a frame, 20 to 30 cm wide, that stands on its own.",
+      "Hold the bag by a short top handle, 8 to 12 cm tall, or on the forearm.",
+      "Close the flap with a brass turn-lock or a kiss clasp.",
+      "Quilt a soft skin in diamond rows of 3 to 4 cm, and hang it on a chain strap.",
+      "Match the bag to the shoes and the gloves.",
+      "Line the inside in silk twill, with a pocket for a mirror and a purse.",
+      "Make the stitches small and even, 8 to 10 to the cm, by hand.",
+      "Keep the hardware small, gold in tone and plain."
+    ],
+    "anti_patterns": [
+      "A soft slouch bag with no frame",
+      "A large logo plate on the front",
+      "Bright canvas and nylon",
+      "A cross-body strap in webbing",
+      "Studs and fringe"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 3,
+    "structure": 5,
+    "luxury": 5,
+    "technicality": 2,
+    "chromatic_intensity": 2
+  },
+  "silhouette": {
+    "shape": "A small, firm box or a flat flap bag with a clean outline and square or softly rounded corners.",
+    "line": "A level top edge, a straight flap and a short handle that stands up.",
+    "fit": "The bag is carried on the forearm or held in the gloved hand; the chain version hangs from the shoulder at the hip.",
+    "proportion": "Box bag 20–30 cm wide, 15–20 cm high and 8–12 cm deep; handle drop 8–12 cm; chain strap 55–60 cm.",
+    "rules": [
+      "Keep the shape rigid with a frame and a stiff lining.",
+      "Set one lock or one clasp at the centre of the flap.",
+      "Match the colour of the bag to the shoes, the gloves or the hat.",
+      "Carry no more on the surface than a quilted pattern or a clasp."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "calfskin",
+      "kidskin",
+      "patent-leather",
+      "brass"
+    ],
+    "secondary": [
+      "exotic-skin",
+      "silk-twill",
+      "jersey",
+      "satin",
+      "yellow-gold"
+    ],
+    "avoid": [
+      "canvas",
+      "ballistic-nylon",
+      "pvc-leathercloth",
+      "polar-fleece",
+      "eva-foam"
+    ],
+    "rule": "Use a fine leather that holds a frame: calfskin for the box, kid for the quilted bag, patent for the evening; line it in silk."
+  },
+  "construction": {
+    "methods": [
+      "wood and card frame",
+      "hand-cut and hand-sewn calfskin panels",
+      "diamond quilting on a padded skin",
+      "chain strap threaded with leather",
+      "silk twill lining",
+      "edges painted and burnished"
+    ],
+    "closures": "A brass turn-lock on the flap, a kiss clasp on a frame bag, or a clasp with a metal bar.",
+    "details": "A short top handle, an inner pocket for a mirror, a small foot at each corner and a stamp of the house inside the flap."
+  },
+  "surface": {
+    "finishes": [
+      "burnished",
+      "quilted",
+      "patent-lacquered",
+      "matte",
+      "gilded",
+      "woven-leather"
+    ],
+    "pattern": "Plain leather in one colour; a diamond quilt on the flap; a thin line of stitching at the edge.",
+    "gloss": "Calfskin at 20–35 GU; patent leather at 85–100 GU; gilt hardware at 80–90 GU.",
+    "wear": "The bag wants to look new and pressed: scuffs and bent corners spoil the shape, and the maker re-dyes and re-forms it."
+  },
+  "palette": {
+    "strategy": "One neutral leather colour, matched to the shoes, with gilt metal for the hardware.",
+    "colours": [
+      {
+        "name": "Black",
+        "hex": "#141414",
+        "role": "bag and shoes"
+      },
+      {
+        "name": "Camel",
+        "hex": "#B5834F",
+        "role": "day bag"
+      },
+      {
+        "name": "Navy",
+        "hex": "#1F2A44",
+        "role": "day bag"
+      },
+      {
+        "name": "Bordeaux",
+        "hex": "#6D1F2B",
+        "role": "evening bag"
+      },
+      {
+        "name": "Cream",
+        "hex": "#EFE6D0",
+        "role": "summer bag"
+      },
+      {
+        "name": "Gilt",
+        "hex": "#C4A04A",
+        "role": "clasp and chain"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "hand cutting of leather",
+      "saddle-stitch sewing",
+      "diamond quilting",
+      "frame fitting",
+      "edge painting and burnishing"
+    ],
+    "scale": "Leather workshops made the best bags in small numbers by hand; couture houses and shops sold a range in standard sizes.",
+    "signs": "Even stitches, painted edges, a lining that fits the frame and a lock that turns with no play."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "handbag",
+        "form": "Top-handle box bag with a flap and a turn-lock",
+        "material": "calfskin",
+        "finish": "burnished"
+      },
+      {
+        "object": "handbag",
+        "form": "Quilted flap bag with a gilt chain strap",
+        "material": "kidskin",
+        "finish": "quilted"
+      },
+      {
+        "object": "handbag",
+        "form": "Frame bag with a kiss clasp in patent leather",
+        "material": "patent-leather",
+        "finish": "patent-lacquered"
+      },
+      {
+        "object": "clutch",
+        "form": "Envelope clutch in crocodile skin",
+        "material": "exotic-skin",
+        "finish": "matte"
+      },
+      {
+        "object": "gloves",
+        "form": "Short kid gloves with a button at the wrist",
+        "material": "kidskin",
+        "finish": "matte"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1950s structured handbag",
+      "top-handle box bag",
+      "quilted flap bag with a gilt chain",
+      "brass turn-lock",
+      "calfskin in black or camel",
+      "kid gloves and matching shoes",
+      "1950s Paris fashion",
+      "patent leather frame bag",
+      "hand-stitched edge",
+      "studio still life, soft light"
+    ],
+    "negative": [
+      "canvas tote",
+      "nylon backpack",
+      "logo plate",
+      "fringe",
+      "slouchy hobo",
+      "neon"
+    ],
+    "canonical_works": [
+      {
+        "work": "2.55 bag",
+        "maker": "Gabrielle Chanel",
+        "year": 1955
+      },
+      {
+        "work": "Kelly bag",
+        "maker": "Hermès",
+        "year": 1956
+      },
+      {
+        "work": "Bamboo handle bag",
+        "maker": "Gucci",
+        "year": 1947
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Handbag, woman's (AM 1994.11-1).jpg",
+      "kind": "image",
+      "credit": "Holiday",
+      "licence": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Handbag,_woman%27s_(AM_1994.11-1).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Handbag%2C_woman%27s_%28AM_1994.11-1%29.jpg/960px-Handbag%2C_woman%27s_%28AM_1994.11-1%29.jpg"
+    },
+    {
+      "title": "Handbag, woman's (AM 1994.11-3).jpg",
+      "kind": "image",
+      "credit": "Holiday",
+      "licence": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Handbag,_woman%27s_(AM_1994.11-3).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Handbag%2C_woman%27s_%28AM_1994.11-3%29.jpg/960px-Handbag%2C_woman%27s_%28AM_1994.11-3%29.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "new-look",
+      "art-deco-evening-accessory"
+    ],
+    "rebelled_against": [],
+    "hybridized_with": [],
+    "echoes": [
+      "classical-hollywood"
+    ]
+  },
+  "emotion": {
+    "target_response": "A sense of order and polish: the bag is small and neat, and it shows that the wearer plans her outfit.",
+    "keywords": [
+      "polished",
+      "neat",
+      "feminine",
+      "composed",
+      "refined"
+    ],
+    "brand_archetypes": [
+      "ruler",
+      "lover"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "ladylike handbag",
+      "1950s handbag",
+      "kelly bag",
+      "quilted chain bag",
+      "top handle bag",
+      "structured handbag",
+      "grace kelly bag",
+      "box bag"
+    ],
+    "use_cases": [
+      "a costume brief for a 1950s film",
+      "a heritage leather goods line",
+      "a fashion image prompt with a 1950s lady",
+      "a handbag museum label"
+    ],
+    "avoid_when": [
+      "the brief is a casual, soft or sports bag",
+      "the brief wants a big, bold logo"
+    ],
+    "modifiers": [
+      {
+        "request": "louder, with a logo",
+        "toward": "logomania",
+        "how": "Cover the flap with a repeat monogram and add a large metal initial on the clasp."
+      },
+      {
+        "request": "quieter, with no marks",
+        "toward": "stealth-luxury-accessory",
+        "how": "Drop the clasp plate and the quilt; use plain calfskin with a single hand-sewn seam."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Handbag",
+      "url": "https://en.wikipedia.org/wiki/Handbag"
+    },
+    {
+      "title": "Wikipedia: Kelly bag",
+      "url": "https://en.wikipedia.org/wiki/Kelly_bag"
+    },
+    {
+      "title": "Wikipedia: Chanel 2.55",
+      "url": "https://en.wikipedia.org/wiki/Chanel_2.55"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.2,
+      "min": 0.05,
+      "max": 0.5,
+      "note": "The surface carries a quilt or a clasp and no more."
+    },
+    "proportion_scale": {
+      "default": 0.5,
+      "min": 0.3,
+      "max": 0.8
+    },
+    "surface_gloss": {
+      "default": 30,
+      "min": 15,
+      "max": 100
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "yellow-gold",
+      "options": [
+        "yellow-gold",
+        "rose-gold",
+        "silver",
+        "none"
+      ]
+    }
+  }
+}

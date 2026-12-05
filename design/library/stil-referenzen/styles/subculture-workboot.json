@@ -1,0 +1,340 @@
+{
+  
+  "id": "subculture-workboot",
+  "domain": "fashion",
+  "name": "Subculture workboot",
+  "aliases": [
+    "Eight-eye boot",
+    "Air-cushioned boot",
+    "Skinhead and punk boot"
+  ],
+  "era_id": "youthquake",
+  "branch": "shoes",
+  "time_period": {
+    "start": 1960,
+    "end": null,
+    "label": "1960–present"
+  },
+  "region": "Northamptonshire, England",
+  "summary": "The lace-up leather workboot turned youth badge. It has a smooth calf shaft, eight to fourteen eyelets, a yellow welt stitch and a thick air-cushioned sole. Skinheads, punks and others wear it.",
+  "philosophy": {
+    "core_thesis": "A work boot on a young foot is a signal of class and group. It is heavy, plain, cheap and hard to damage. The owner wears it to show that he or she belongs.",
+    "design_principles": [
+      "Cut the shaft from smooth calf of 2 mm, and lace it with 8 to 14 eyelets.",
+      "Stitch the welt with a yellow thread that shows against the black sole.",
+      "Mould the sole in an air-cushioned form 3 to 4 cm thick, with a grooved tread.",
+      "Add a pull loop at the heel, and a scripted tag on the loop.",
+      "Add a steel toe cap under the leather, or leave the toe plain.",
+      "Polish the leather to a hard shine, or scuff it on purpose.",
+      "Lace the boot in a set pattern; the lace colour marks the group."
+    ],
+    "anti_patterns": [
+      "A thin, dress sole",
+      "A soft, slouched upper",
+      "A fashionable heel",
+      "Decorative embroidery on the leather",
+      "A pale, delicate colour"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 1,
+    "structure": 4,
+    "luxury": 1,
+    "technicality": 3,
+    "chromatic_intensity": 2
+  },
+  "silhouette": {
+    "shape": "A thick boot: a rounded toe, a straight shaft to the ankle or the calf, and a heavy sole.",
+    "line": "A strong, flat horizontal line at the sole, and a high, tight shaft.",
+    "fit": "Firm at the ankle, laced tight; the toe box is roomy and round.",
+    "proportion": "Sole 3 to 4 cm; shaft 15 to 30 cm; 8 to 14 eyelets.",
+    "rules": [
+      "Keep the toe round and the sole thick.",
+      "Show the yellow welt stitch.",
+      "Lace the boot tight and evenly.",
+      "Wear the boot with the trouser turned up to show it."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "chrome-tanned-leather",
+      "calfskin",
+      "vulcanised-rubber"
+    ],
+    "secondary": [
+      "patent-leather",
+      "pressed-steel",
+      "suede",
+      "canvas"
+    ],
+    "avoid": [
+      "kidskin",
+      "satin",
+      "tulle",
+      "brocade"
+    ],
+    "rule": "Use a hard-wearing chrome-tanned calf for the upper, a moulded rubber sole, and a pressed steel toe cap for the work version. Keep the cloth to a canvas lining."
+  },
+  "construction": {
+    "methods": [
+      "Goodyear welt with a yellow thread",
+      "moulded air-cushioned sole",
+      "hand lasting over a round last",
+      "pressed steel toe cap",
+      "reinforced heel counter",
+      "machine stitched pull loop"
+    ],
+    "closures": "Flat or round laces through 8 to 14 eyelets, with a hook or metal eyelet at the top.",
+    "details": "A yellow welt stitch, a heel pull loop, a grooved sole, a rounded toe cap, a smooth or an arcadia grain leather."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "burnished",
+      "distressed",
+      "patent-lacquered"
+    ],
+    "pattern": "Plain, in black, oxblood or cherry; a scuffed, cut or painted surface for display.",
+    "gloss": "Smooth leather at 15–40 GU; patent at 80–90 GU.",
+    "wear": "The boot looks best broken in: a creased shaft and a scuffed toe cap are part of the style."
+  },
+  "palette": {
+    "strategy": "Black, oxblood and cherry red, with a yellow stitch and a white or red lace.",
+    "colours": [
+      {
+        "name": "Boot black",
+        "hex": "#141416",
+        "role": "upper"
+      },
+      {
+        "name": "Oxblood",
+        "hex": "#4B1618",
+        "role": "upper"
+      },
+      {
+        "name": "Cherry red",
+        "hex": "#8E1B22",
+        "role": "upper"
+      },
+      {
+        "name": "Welt yellow",
+        "hex": "#E2B91F",
+        "role": "stitch"
+      },
+      {
+        "name": "Sole black",
+        "hex": "#1B1B1D",
+        "role": "sole"
+      },
+      {
+        "name": "Lace white",
+        "hex": "#EFEDE6",
+        "role": "lace"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "cutting hides",
+      "welting by machine",
+      "moulding the sole in a mould",
+      "breaking in by wear",
+      "hand polishing"
+    ],
+    "scale": "Factory made in the thousands, in a plain range with the same last for many years.",
+    "signs": "A yellow welt stitch, a grooved sole, a heel loop, a round toe and a thick leather upper."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "work-boot",
+        "form": "Eight-eye boot with a yellow welt stitch and a thick sole",
+        "material": "calfskin",
+        "finish": "burnished"
+      },
+      {
+        "object": "work-boot",
+        "form": "Black laced boot with a pressed steel toe cap",
+        "material": "chrome-tanned-leather",
+        "finish": "matte"
+      },
+      {
+        "object": "ankle-boot",
+        "form": "Three-eye shoe on the same air-cushioned sole",
+        "material": "calfskin",
+        "finish": "matte"
+      },
+      {
+        "object": "tall-boot",
+        "form": "Fourteen-eye boot, laced to the calf",
+        "material": "chrome-tanned-leather",
+        "finish": "distressed"
+      },
+      {
+        "object": "work-boot",
+        "form": "Cherry-red patent eight-eye boot",
+        "material": "patent-leather",
+        "finish": "patent-lacquered"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "eight eye leather boot",
+      "yellow welt stitch",
+      "thick air-cushioned sole",
+      "smooth black calf",
+      "skinhead and punk boot",
+      "heel pull loop",
+      "1960s Northampton workboot",
+      "scuffed leather",
+      "black and oxblood",
+      "street photograph, grey day"
+    ],
+    "negative": [
+      "stiletto heel",
+      "satin",
+      "sneaker",
+      "delicate",
+      "pastel colour",
+      "glitter"
+    ],
+    "canonical_works": [
+      {
+        "work": "1460 eight-eye boot",
+        "maker": "Dr. Martens (R. Griggs Group)",
+        "year": 1960
+      },
+      {
+        "work": "1461 three-eye shoe",
+        "maker": "Dr. Martens (R. Griggs Group)",
+        "year": 1960
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Dr. Martens boots. Made in England",
+      "kind": "image",
+      "credit": "Mishimishimishi",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Dr._Martens_boots._Made_in_England.jpeg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Dr._Martens_boots._Made_in_England.jpeg/960px-Dr._Martens_boots._Made_in_England.jpeg"
+    },
+    {
+      "title": "Pair of brown Dr Martens 1460 boots with the sole of one boot showing",
+      "kind": "image",
+      "credit": "Nick-D",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Pair_of_brown_Dr_Martens_1460_boots_with_the_sole_of_one_boot_showing.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Pair_of_brown_Dr_Martens_1460_boots_with_the_sole_of_one_boot_showing.jpg/960px-Pair_of_brown_Dr_Martens_1460_boots_with_the_sole_of_one_boot_showing.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [],
+    "rebelled_against": [
+      "english-welted-dress-shoe"
+    ],
+    "hybridized_with": [
+      "americana-workwear"
+    ],
+    "echoes": [
+      "punk-zine",
+      "industrial-utility-product"
+    ]
+  },
+  "emotion": {
+    "target_response": "A feeling of toughness and belonging: a heavy, plain boot that shows loyalty and class.",
+    "keywords": [
+      "tough",
+      "defiant",
+      "plain",
+      "heavy",
+      "tribal"
+    ],
+    "brand_archetypes": [
+      "outlaw",
+      "everyman"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "doc martens",
+      "eight eye boot",
+      "workboot",
+      "skinhead boot",
+      "punk boot",
+      "yellow stitch",
+      "air cushioned sole"
+    ],
+    "use_cases": [
+      "a costume brief for a British youth film",
+      "a punk or skinhead styling note",
+      "a boot image prompt for a street scene",
+      "a heritage workwear collection"
+    ],
+    "avoid_when": [
+      "the brief wants a delicate or formal shoe",
+      "the brief wants a heel",
+      "the brief wants a light sports shoe"
+    ],
+    "modifiers": [
+      {
+        "request": "more dress, quiet",
+        "toward": "english-welted-dress-shoe",
+        "how": "Thin the sole, narrow the toe, polish the calf and remove the yellow stitch."
+      },
+      {
+        "request": "more glam, 1970s",
+        "toward": "glam-platform-shoe",
+        "how": "Add a 6 cm platform, brighten the leather to a bold colour, and add stars or stripes."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Dr. Martens",
+      "url": "https://en.wikipedia.org/wiki/Dr._Martens"
+    },
+    {
+      "title": "Wikipedia: Work boot",
+      "url": "https://en.wikipedia.org/wiki/Work_boot"
+    },
+    {
+      "title": "Wikipedia: Skinhead",
+      "url": "https://en.wikipedia.org/wiki/Skinhead"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.1,
+      "min": 0,
+      "max": 0.5,
+      "note": "Ornament is a stitch, a lace or a sticker; nothing is embroidered."
+    },
+    "proportion_scale": {
+      "default": 0.7,
+      "min": 0.5,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 35,
+      "min": 2,
+      "max": 90
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "steel",
+      "options": [
+        "steel",
+        "none",
+        "chrome",
+        "black"
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+# Produktfarben (Colorways). Pantone/TCX erst eintragen, wenn mit dem Lieferanten abgestimmt
+# (Lab-Dip freigegeben). status: proposal | lab_dip_sent | approved
+#
+# name/code sind lieferantentauglich (englisch); notiz ist intern.
+
+colors:
+  onyx:
+    code: ONX
+    name: Onyx
+    hex: "#0b0b0c"
+    pantone: TBD            # z. B. 19-4007 TCX Anthracite / 19-0303 TCX Jet Black – per Lab-Dip festlegen
+    status: proposal
+    notiz: Colorway ARC 01 (Website "Onyx & Ghost")
+  ghost:
+    code: GHT
+    name: Ghost
+    hex: "#e6e6e3"
+    pantone: TBD
+    status: proposal
+    notiz: Colorway ARC 01 – genauer Ton (Weiß/Hellgrau) nicht dokumentiert, bitte ergänzen
+  kitetzu-red:
+    code: RED
+    name: Kitetzu Red
+    hex: "#e63322"
+    pantone: TBD            # nahe 172 C / 17-1563 TCX – per Lab-Dip prüfen
+    status: proposal
+    notiz: Markenrot aus dem Shop (Buttons, Badges) – für Prints/Akzente
+  ink:
+    code: INK
+    name: Ink
+    hex: "#101012"
+    pantone: TBD
+    status: proposal
+  reflective-silver:
+    code: RFS
+    name: Reflective Silver
+    hex: "#b9bcc0"
+    pantone: n/a            # Reflexfolie: Farbe laut Folienhersteller
+    status: proposal
+    notiz: Reflektierende Prints/Panels (Markensignatur)

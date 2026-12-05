@@ -1,0 +1,389 @@
+{
+  
+  "id": "space-age-couture",
+  "domain": "fashion",
+  "name": "Space Age couture",
+  "aliases": [
+    "Space Age fashion",
+    "Courrèges look",
+    "Cosmos line",
+    "Moon Girl look"
+  ],
+  "era_id": "youthquake",
+  "branch": "costume",
+  "time_period": {
+    "start": 1964,
+    "end": 1970,
+    "label": "1964–1970"
+  },
+  "region": "Paris, France",
+  "summary": "The Paris couture of 1964 to 1970 that took its look from the space race. It uses white and silver, short A-line dresses and flat trousers. It also has vinyl, plastic and metal discs, and low boots with a visor or helmet hat.",
+  "philosophy": {
+    "core_thesis": "Dress for the future shows clean, geometric lines and new materials. The body moves free in a short, flat, hard-edged shape of white, silver and plastic.",
+    "design_principles": [
+      "Cut the hem 10 to 15 cm above the knee on a day dress, and keep the skirt in a plain A-line.",
+      "Make each seam a visible line, with a flat welt or a top-stitched seam in a contrast colour.",
+      "Choose a stiff cloth with body, such as heavy gabardine, that holds the A-line away from the leg.",
+      "Use white, silver and one bright colour, and keep the plain areas wide.",
+      "Cut a window, a circle or a square into the dress, so that the shape is geometric.",
+      "Join plastic or metal discs of 5 to 8 cm with small rings in place of thread.",
+      "Finish with flat boots, a visor or a helmet cap, and tinted glasses."
+    ],
+    "anti_patterns": [
+      "Soft ruffles and lace",
+      "A fitted waist with a full petticoat skirt",
+      "Floral prints and pastel tones",
+      "Heavy ornament and fringe",
+      "A high heel and a long skirt",
+      "Visible hand sewing and a worn, aged cloth"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 2,
+    "structure": 4,
+    "luxury": 3,
+    "technicality": 5,
+    "chromatic_intensity": 4
+  },
+  "silhouette": {
+    "shape": "A short A-line or a straight tunic with a flat bust and no waist, worn with straight trousers and flat boots.",
+    "line": "A straight shoulder, a high empire or no waist, and a hem 10 to 15 cm above the knee.",
+    "fit": "Free of the body at the waist and hip; the stiff cloth stands away and does not cling.",
+    "proportion": "Hem 10 to 15 cm above the knee. Trouser leg straight and ankle-length. Boot heel 2 to 3 cm. Hat brim or visor 4 to 6 cm.",
+    "rules": [
+      "Cut the dress in a trapeze that opens from the shoulder to the hem.",
+      "Set a seam or a welt in a different colour so that it draws the shape.",
+      "Pair a short dress with flat white boots and tinted glasses.",
+      "Keep a plain neck and no collar, or a small round collar.",
+      "Make a metal-disc dress as a short, sleeveless shift."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "gabardine",
+      "pvc-leathercloth",
+      "aluminium",
+      "jersey"
+    ],
+    "secondary": [
+      "acetate-sheet",
+      "patent-leather",
+      "acrylic-glass",
+      "spandex-jersey"
+    ],
+    "avoid": [
+      "brocade",
+      "velvet",
+      "tweed",
+      "machine-lace",
+      "taffeta"
+    ],
+    "rule": "Choose a cloth or a material of the new age. Use stiff wool gabardine for the day, then vinyl, plastic discs and metal rings for the show."
+  },
+  "construction": {
+    "methods": [
+      "heavy gabardine cut flat with welted seams",
+      "top-stitched seams in a contrast colour",
+      "plastic or metal discs joined with ring links",
+      "bonded and heat-sealed vinyl",
+      "cut-out window panels",
+      "hand fitting on the model"
+    ],
+    "closures": "A concealed zip or a flat front button band; vinyl coats close with a plain press stud.",
+    "details": "A helmet cap or a visor, tinted glasses, flat white boots, and a small cut-out circle on the waist or the back."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "polished",
+      "patent-lacquered",
+      "brushed",
+      "screen-printed"
+    ],
+    "pattern": "Plain white or one bright colour; a geometric block of two colours; for the show, a sheet of linked discs.",
+    "gloss": "Gabardine at 2–5 GU; vinyl and lacquer at 60–90 GU; polished aluminium at 80–100 GU.",
+    "wear": "The style wants a clean, new surface; a creased, soiled or faded piece loses the effect."
+  },
+  "palette": {
+    "strategy": "White and silver as the base, with one bright accent colour and black for the line.",
+    "colours": [
+      {
+        "name": "Optic white",
+        "hex": "#F7F7F4",
+        "role": "dress and trouser"
+      },
+      {
+        "name": "Aluminium silver",
+        "hex": "#C4C8CC",
+        "role": "disc dress"
+      },
+      {
+        "name": "Orbit orange",
+        "hex": "#F26B1D",
+        "role": "accent"
+      },
+      {
+        "name": "Sky blue",
+        "hex": "#7FB2E5",
+        "role": "accent"
+      },
+      {
+        "name": "Jet black",
+        "hex": "#16171A",
+        "role": "boot and line"
+      },
+      {
+        "name": "Pale yellow",
+        "hex": "#F5E27A",
+        "role": "coat"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "haute couture to the measure of the client",
+      "flat pattern cutting in the atelier",
+      "welded seams in vinyl",
+      "linking of discs by hand with pliers",
+      "ready-to-wear line from 1965"
+    ],
+    "scale": "Haute couture in the house, then a ready-to-wear line; licensed copies sold in department stores from 1965.",
+    "signs": "Flat welted seams, ring links between the discs, and a clean edge with no visible hand stitch."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "dress",
+        "form": "Short A-line dress with welted contrast seams",
+        "material": "gabardine",
+        "finish": "matte"
+      },
+      {
+        "object": "trousers",
+        "form": "Straight ankle-length trousers with a flat front",
+        "material": "gabardine",
+        "finish": "matte"
+      },
+      {
+        "object": "dress",
+        "form": "Sleeveless shift of linked metal discs",
+        "material": "aluminium",
+        "finish": "polished"
+      },
+      {
+        "object": "overcoat",
+        "form": "Short boxy coat of white vinyl with a flat collar",
+        "material": "pvc-leathercloth",
+        "finish": "patent-lacquered"
+      },
+      {
+        "object": "dress",
+        "form": "Knit tunic with a bold geometric block",
+        "material": "jersey",
+        "finish": "screen-printed"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1960s space age fashion",
+      "short white A-line mini dress",
+      "metal disc dress",
+      "white vinyl coat",
+      "flat white boots",
+      "visor helmet hat",
+      "geometric cut-out window",
+      "silver and white",
+      "contrast top-stitched seams",
+      "clean futuristic couture",
+      "studio fashion photograph, hard light"
+    ],
+    "negative": [
+      "lace",
+      "floral print",
+      "petticoat",
+      "long skirt",
+      "fringe",
+      "vintage sepia"
+    ],
+    "canonical_works": [
+      {
+        "work": "Space Age collection",
+        "maker": "André Courrèges",
+        "year": 1964
+      },
+      {
+        "work": "Cosmos line",
+        "maker": "Pierre Cardin",
+        "year": 1964
+      },
+      {
+        "work": "12 Unwearable Dresses in Contemporary Materials",
+        "maker": "Paco Rabanne",
+        "year": 1966
+      },
+      {
+        "work": "Moon Girl collection",
+        "maker": "André Courrèges",
+        "year": 1969
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "André Courrèges dress and coat, c.1966",
+      "kind": "image",
+      "maker": "André Courrèges",
+      "year": 1966,
+      "credit": "Photographer for the Rhode Island School of Design Museum of Art",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Courr%C3%A8ges_dress_and_coat,_c.1966.jpg",
+      "file": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Andr%C3%A9_Courr%C3%A8ges_dress_and_coat%2C_c.1966.jpg"
+    },
+    {
+      "title": "1967 yellow wool Courreges dress",
+      "kind": "image",
+      "maker": "André Courrèges",
+      "year": 1967,
+      "credit": "Mabalu",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:1967_yellow_wool_Courreges_dress.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/1967_yellow_wool_Courreges_dress.jpg/960px-1967_yellow_wool_Courreges_dress.jpg"
+    },
+    {
+      "title": "Go-go boots by Andre Courreges, 1965",
+      "kind": "image",
+      "maker": "André Courrèges",
+      "year": 1965,
+      "credit": "Mabalu",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Go-go_boots_by_Andre_Courreges,_1965.jpg",
+      "file": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Go-go_boots_by_Andre_Courreges%2C_1965.jpg"
+    },
+    {
+      "title": "1969 Pierre Cardin little black cocktail dress with chrome metal detail 01",
+      "kind": "image",
+      "maker": "Pierre Cardin",
+      "year": 1969,
+      "credit": "Photographer for the Rhode Island School of Design Museum of Art",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:1969_Pierre_Cardin_little_black_cocktail_dress_with_chrome_metal_detail_01.jpg",
+      "file": "https://upload.wikimedia.org/wikipedia/commons/4/49/1969_Pierre_Cardin_little_black_cocktail_dress_with_chrome_metal_detail_01.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "mod-and-mini"
+    ],
+    "rebelled_against": [
+      "new-look"
+    ],
+    "hybridized_with": [],
+    "echoes": [
+      "space-age",
+      "space-age-pop-product"
+    ]
+  },
+  "emotion": {
+    "target_response": "A sense of speed and a clean future: the viewer sees a hard, bright shape that has no past.",
+    "keywords": [
+      "futuristic",
+      "optimistic",
+      "clean",
+      "youthful",
+      "geometric",
+      "bright"
+    ],
+    "brand_archetypes": [
+      "explorer",
+      "creator"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "space age fashion",
+      "courreges",
+      "1960s futuristic dress",
+      "moon girl",
+      "metal disc dress",
+      "white vinyl coat",
+      "mod space look",
+      "go-go boots",
+      "paco rabanne dress"
+    ],
+    "use_cases": [
+      "a period costume brief for a 1960s film",
+      "a futuristic fashion image prompt",
+      "a retro-future costume for a science fiction stage show",
+      "a study note on 1960s Paris couture"
+    ],
+    "avoid_when": [
+      "the brief wants a soft, romantic or historic dress",
+      "the brief needs a long, fitted evening dress",
+      "the brief is a modern technical shell or sportswear"
+    ],
+    "modifiers": [
+      {
+        "request": "softer, more youthful",
+        "toward": "mod-and-mini",
+        "how": "Drop the metal and vinyl, keep the short A-line, and use wool crepe with bold print."
+      },
+      {
+        "request": "sharper, more minimal",
+        "toward": "minimalist-fashion",
+        "how": "Remove the contrast seams and the discs, keep a flat shape in one plain cloth."
+      },
+      {
+        "request": "more romantic",
+        "toward": "hippie-bohemian-dress",
+        "how": "Swap the stiff cloth for soft cotton, lengthen the hem, and add embroidery."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Space Age fashion",
+      "url": "https://en.wikipedia.org/wiki/Space_Age_fashion"
+    },
+    {
+      "title": "Wikipedia: André Courrèges",
+      "url": "https://en.wikipedia.org/wiki/Andr%C3%A9_Courr%C3%A8ges"
+    },
+    {
+      "title": "Wikipedia: Paco Rabanne",
+      "url": "https://en.wikipedia.org/wiki/Paco_Rabanne"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.15,
+      "min": 0,
+      "max": 0.6,
+      "note": "Day pieces are plain; a disc dress is the ornament."
+    },
+    "proportion_scale": {
+      "default": 0.5,
+      "min": 0.2,
+      "max": 0.8
+    },
+    "surface_gloss": {
+      "default": 40,
+      "min": 2,
+      "max": 100
+    },
+    "era_blend": {
+      "default": 0.1,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "silver",
+      "options": [
+        "silver",
+        "chrome",
+        "white-gold",
+        "none"
+      ]
+    }
+  }
+}

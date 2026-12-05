@@ -1,0 +1,11 @@
+# Kollektion / Drop
+id: ARC-01
+name: ARC 01 — Windbreaker
+kanji: 零
+status: released            # planning | development | production | released | archived
+launch: TBD                 # Datum des Drops nicht im Repo dokumentiert
+limit_total: 200            # "Limitiert auf 200 Stück — danach nie wieder."
+restock: false
+styles: [KTZ-A01-WB01]
+story_de: "Onyx & Ghost. Reflektierende Panels. Limitiert auf 200 Stück — danach nie wieder."
+quelle: Website (theme/templates/index.json, Drop-Zone)

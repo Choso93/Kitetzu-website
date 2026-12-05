@@ -1,0 +1,348 @@
+{
+  
+  "id": "it-bag",
+  "domain": "fashion",
+  "name": "It bag",
+  "aliases": [
+    "Waiting-list handbag",
+    "Bag of the season"
+  ],
+  "era_id": "power-and-subculture",
+  "branch": "accessories",
+  "time_period": {
+    "start": 1997,
+    "end": 2010,
+    "label": "1997–2010"
+  },
+  "region": "Rome, Paris and London",
+  "summary": "The handbag that a house makes as the object of one season. It has a new shape in a bold material, a small run and a waiting list. A star carries it, and the street copies it within months.",
+  "philosophy": {
+    "core_thesis": "A single bag can carry the whole fashion of a season, and its scarcity is part of its design.",
+    "design_principles": [
+      "Give the bag one clear shape that a child can draw: a short strap bag, a saddle, a padlock tote.",
+      "Name the bag, so that people ask for it by name.",
+      "Cover it in a bold surface: beads, python skin, patent, studs or a woven weave.",
+      "Make a small first run, under 5,000 pieces, with a waiting list.",
+      "Give it to a star in the first month, so that the press shows it.",
+      "Carry it under the arm or on the shoulder, 20 to 30 cm wide.",
+      "Add a heavy gilt hardware piece as the second sign.",
+      "Offer it in a new material or colour each season."
+    ],
+    "anti_patterns": [
+      "A plain basic bag in black calfskin",
+      "A bag with no name",
+      "A large run in every shop",
+      "A hidden or mute design",
+      "A bag that matches the shoes"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 4,
+    "structure": 3,
+    "luxury": 4,
+    "technicality": 2,
+    "chromatic_intensity": 4
+  },
+  "silhouette": {
+    "shape": "A compact, easy shape with a short strap, a bold surface and heavy hardware.",
+    "line": "A soft, short curve of the strap, and a clear shape on the hip.",
+    "fit": "The bag is worn under the arm or on the shoulder, and is seen in profile on the street.",
+    "proportion": "Bag 20–35 cm wide, 10–25 cm high; strap drop 12–20 cm; hardware 3–6 cm.",
+    "rules": [
+      "Make one shape and repeat it in many surfaces.",
+      "Use a bold surface at the front and keep the back plain.",
+      "Fit a heavy gilt piece: a buckle, a padlock or a chain.",
+      "Keep the bag small enough to carry all day."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "calfskin",
+      "exotic-skin",
+      "satin",
+      "jacquard"
+    ],
+    "secondary": [
+      "patent-leather",
+      "suede",
+      "silk-twill",
+      "brass",
+      "cultured-pearl",
+      "paste",
+      "chrome-plate",
+      "kidskin"
+    ],
+    "avoid": [
+      "polar-fleece",
+      "spandex-jersey",
+      "ripstop-nylon",
+      "eva-foam"
+    ],
+    "rule": "Pick a rich, bold surface that photographs well: beaded satin, python skin, patent or woven calfskin."
+  },
+  "construction": {
+    "methods": [
+      "hand-sewn beads and sequins on satin",
+      "woven strips of calfskin",
+      "python skin cut on the pattern",
+      "padlock and chain hardware",
+      "suede panels with studs",
+      "hand-finished edges"
+    ],
+    "closures": "A magnetic flap, a turn-lock or a padlock with a key on a leather tab.",
+    "details": "A short strap, heavy gilt hardware, a named tag inside and a dust bag with the name of the bag."
+  },
+  "surface": {
+    "finishes": [
+      "beaded",
+      "embroidered",
+      "patent-lacquered",
+      "woven-leather",
+      "quilted",
+      "matte",
+      "polished",
+      "gilded"
+    ],
+    "pattern": "Beads, sequins, a woven weave, a python scale, studs or a bold stripe on the front.",
+    "gloss": "Beads and patent at 80–100 GU; calfskin at 20–35 GU; suede at 2–5 GU.",
+    "wear": "The bag wants to be new and kept in its dust bag; the star of the season ends when the next bag arrives."
+  },
+  "palette": {
+    "strategy": "A bold colour or a metallic for the season, with gilt hardware; a black version for the second year.",
+    "colours": [
+      {
+        "name": "Black",
+        "hex": "#141414",
+        "role": "safe version"
+      },
+      {
+        "name": "Fuchsia",
+        "hex": "#C2185B",
+        "role": "season colour"
+      },
+      {
+        "name": "Cobalt",
+        "hex": "#1F4FB4",
+        "role": "season colour"
+      },
+      {
+        "name": "Python tan",
+        "hex": "#B89A6B",
+        "role": "skin"
+      },
+      {
+        "name": "Silver bead",
+        "hex": "#C7CACF",
+        "role": "evening version"
+      },
+      {
+        "name": "Gilt",
+        "hex": "#C9A24A",
+        "role": "hardware"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "hand beading",
+      "hand weaving of leather strips",
+      "skin cutting and matching",
+      "gilt hardware casting",
+      "hand finishing"
+    ],
+    "scale": "A small first run in a few shops with a waiting list, then a wider run in more colours within a year.",
+    "signs": "Dense, even beads or weave, matched skin pattern at the seams and heavy, well-cast hardware."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "handbag",
+        "form": "Short strap bag covered in beads and sequins",
+        "material": "satin",
+        "finish": "beaded"
+      },
+      {
+        "object": "handbag",
+        "form": "Saddle-shaped shoulder bag with a metal initial buckle",
+        "material": "calfskin",
+        "finish": "woven-leather"
+      },
+      {
+        "object": "handbag",
+        "form": "Python skin bag with a gilt chain",
+        "material": "exotic-skin",
+        "finish": "matte"
+      },
+      {
+        "object": "clutch",
+        "form": "Patent clutch with a jewelled clasp",
+        "material": "patent-leather",
+        "finish": "patent-lacquered"
+      },
+      {
+        "object": "handbag",
+        "form": "Slouch hobo in suede with a padlock",
+        "material": "suede",
+        "finish": "distressed"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "late 1990s it bag",
+      "beaded baguette handbag",
+      "saddle bag with initial buckle",
+      "python skin bag with gilt chain",
+      "padlock tote",
+      "celebrity street style 2000s",
+      "bag of the season",
+      "heavy gilt hardware",
+      "luxury handbag still life",
+      "flash photography, white background"
+    ],
+    "negative": [
+      "plain basic black bag",
+      "canvas tote",
+      "backpack",
+      "nylon",
+      "logo repeat",
+      "hand-woven craft"
+    ],
+    "canonical_works": [
+      {
+        "work": "Baguette",
+        "maker": "Fendi",
+        "year": 1997
+      },
+      {
+        "work": "Saddle bag",
+        "maker": "Christian Dior",
+        "year": 1999
+      },
+      {
+        "work": "Paddington",
+        "maker": "Chloé",
+        "year": 2005
+      },
+      {
+        "work": "Lady Dior",
+        "maker": "Christian Dior",
+        "year": 1995
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Crocodile Birkin bag",
+      "kind": "image",
+      "maker": "Hermès",
+      "credit": "Ohconfucius",
+      "licence": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Croc_Birkin_bag.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Croc_Birkin_bag.jpg/960px-Croc_Birkin_bag.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "ladylike-handbag",
+      "logomania"
+    ],
+    "rebelled_against": [],
+    "hybridized_with": [],
+    "echoes": [
+      "y2k-aesthetic"
+    ]
+  },
+  "emotion": {
+    "target_response": "A sense of desire and of inside knowledge: the viewer wants the bag that everyone names.",
+    "keywords": [
+      "desirable",
+      "bold",
+      "scarce",
+      "glamorous",
+      "playful"
+    ],
+    "brand_archetypes": [
+      "lover",
+      "magician"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "it bag",
+      "baguette bag",
+      "bag of the season",
+      "waiting list bag",
+      "saddle bag",
+      "celebrity handbag",
+      "90s handbag",
+      "y2k handbag"
+    ],
+    "use_cases": [
+      "a fashion image prompt for a 2000s star look",
+      "a brief for one hero accessory in a collection",
+      "a study of the launch of a handbag",
+      "a window display of a seasonal bag"
+    ],
+    "avoid_when": [
+      "the brief wants a plain, long-lasting basic",
+      "the brief wants a quiet, unmarked bag"
+    ],
+    "modifiers": [
+      {
+        "request": "quieter, with no name",
+        "toward": "stealth-luxury-accessory",
+        "how": "Drop the name, the beads and the hardware; keep the shape in plain calfskin."
+      },
+      {
+        "request": "more formal, 1950s",
+        "toward": "ladylike-handbag",
+        "how": "Make the shape a firm box with a flap, and match it to the shoes."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: It bag",
+      "url": "https://en.wikipedia.org/wiki/It_bag"
+    },
+    {
+      "title": "Wikipedia: Fendi Baguette",
+      "url": "https://en.wikipedia.org/wiki/Baguette_(handbag)"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.7,
+      "min": 0.3,
+      "max": 1.0,
+      "note": "A plain version has gilt hardware only; the full version is covered in beads or skin."
+    },
+    "proportion_scale": {
+      "default": 0.5,
+      "min": 0.3,
+      "max": 0.8
+    },
+    "surface_gloss": {
+      "default": 40,
+      "min": 5,
+      "max": 100
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "yellow-gold",
+      "options": [
+        "yellow-gold",
+        "silver",
+        "rose-gold",
+        "chrome",
+        "gunmetal",
+        "none"
+      ]
+    }
+  }
+}

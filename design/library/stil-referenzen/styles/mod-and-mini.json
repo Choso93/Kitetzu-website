@@ -1,0 +1,362 @@
+{
+  
+  "id": "mod-and-mini",
+  "domain": "fashion",
+  "name": "Mod and mini",
+  "aliases": [
+    "Swinging London dress",
+    "Miniskirt and shift",
+    "Mod fashion",
+    "Carnaby Street look"
+  ],
+  "era_id": "youthquake",
+  "branch": "costume",
+  "time_period": {
+    "start": 1960,
+    "end": 1969,
+    "label": "1960s"
+  },
+  "region": "London, England",
+  "summary": "The young London look of the 1960s: the miniskirt, the short shift, a slim jacket and a bold print, sold by small boutiques.",
+  "philosophy": {
+    "core_thesis": "Fashion belongs to the young and the street: a short hem, a clean cut and a bold print show speed and fun.",
+    "design_principles": [
+      "Raise the hem to 10 to 20 cm above the knee for a miniskirt.",
+      "Cut the dress as a short, straight shift or an A-line, with the waist seam low or gone.",
+      "Keep the line clean: no darts that show, no ruffle, no trim.",
+      "Use bold shapes and op-art prints in black and white, or flat bright colours.",
+      "Use tights in opaque wool or nylon, and a flat or low-heeled shoe.",
+      "Cut the mod suit slim, with a short jacket, narrow lapels and a narrow trouser.",
+      "Make the fashion in small runs, and sell it in a boutique that opens late and plays music."
+    ],
+    "anti_patterns": [
+      "A hem at mid-calf",
+      "A built waist and a full petticoat skirt",
+      "Heavy, formal evening silk",
+      "A fussy trim of lace and bows",
+      "Pale, soft, sentimental pastels",
+      "A long, stiff, buttoned jacket"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 3,
+    "structure": 3,
+    "luxury": 2,
+    "technicality": 3,
+    "chromatic_intensity": 5
+  },
+  "silhouette": {
+    "shape": "A short, straight or A-line shift, a miniskirt above the knee and a slim jacket.",
+    "line": "A high hem, a low or absent waist, a round neckline, a small collar and a bare arm.",
+    "fit": "Close and light on the body; the dress hangs from the shoulder and does not hold the waist.",
+    "proportion": "Hem 10 to 20 cm above the knee on the miniskirt; jacket ends at the hip bone; trouser leg about 40 cm at the hem.",
+    "rules": [
+      "Raise the hem above the knee and keep the cut straight.",
+      "Use a clean seam, a round collar and a zip in place of buttons or bows.",
+      "Print the cloth in a large, flat, high-contrast pattern.",
+      "Add white tights or opaque tights, and a flat or low-heeled shoe.",
+      "Cut a man's jacket short, with two buttons and a narrow lapel."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "worsted-suiting",
+      "jersey",
+      "gabardine",
+      "pvc-leathercloth"
+    ],
+    "secondary": [
+      "poplin",
+      "corduroy",
+      "gingham",
+      "satin",
+      "nylon-sheer",
+      "chiffon"
+    ],
+    "avoid": [
+      "brocade",
+      "damask",
+      "bobbin-lace",
+      "harris-tweed",
+      "velvet"
+    ],
+    "rule": "Choose a light, clean cloth that holds a short, straight line: wool crêpe and jersey for the dress, gabardine for the coat, PVC for rain."
+  },
+  "construction": {
+    "methods": [
+      "short, straight pattern with few seams",
+      "invisible zip at the back",
+      "bonded or lined hem",
+      "slim suit cut on a short block",
+      "PVC seams welded or taped"
+    ],
+    "closures": "A back zip, a large metal ring, a snap or a plain button.",
+    "details": "A round or Peter Pan collar, a short sleeve or none, a cut-out, a flat bow, a patent shoe and large round earrings."
+  },
+  "surface": {
+    "finishes": [
+      "screen-printed",
+      "matte",
+      "patent-lacquered",
+      "synthetic-dyed"
+    ],
+    "pattern": "Op-art black and white, large flat flowers, stripes and checks; plain bright colour blocks.",
+    "gloss": "Wool and jersey at 3–8 GU; PVC at 60–90 GU.",
+    "wear": "The style wants a new, bright and fresh piece; it is cheap, made in a short run, and worn for a season."
+  },
+  "palette": {
+    "strategy": "Strong black and white, and flat, bright primary colours.",
+    "colours": [
+      {
+        "name": "Black",
+        "hex": "#161618",
+        "role": "shift dress"
+      },
+      {
+        "name": "White",
+        "hex": "#F6F5F1",
+        "role": "tights"
+      },
+      {
+        "name": "Pillar-box red",
+        "hex": "#C8202F",
+        "role": "PVC raincoat"
+      },
+      {
+        "name": "Electric blue",
+        "hex": "#2447B8",
+        "role": "dress"
+      },
+      {
+        "name": "Mustard yellow",
+        "hex": "#E2B72D",
+        "role": "shift"
+      },
+      {
+        "name": "Hot pink",
+        "hex": "#E0488B",
+        "role": "dress"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "short-run production in small workrooms",
+      "screen printing of op-art patterns",
+      "PVC coating and welding",
+      "boutique design for the young customer"
+    ],
+    "scale": "Boutique and small factory: short runs, a new line each season, and cheap copies in the high street; the young buyer set the price.",
+    "signs": "A high hem, a clean flat cut, a bold flat colour or print, and a zip in place of a button."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "skirt",
+        "form": "Miniskirt 15 cm above the knee",
+        "material": "worsted-suiting",
+        "finish": "matte"
+      },
+      {
+        "object": "dress",
+        "form": "A-line shift dress with an op-art print",
+        "material": "jersey",
+        "finish": "screen-printed"
+      },
+      {
+        "object": "suit-jacket",
+        "form": "Slim, short mod jacket with narrow lapels",
+        "material": "worsted-suiting",
+        "finish": "matte"
+      },
+      {
+        "object": "overcoat",
+        "form": "Raincoat of shiny PVC with a high collar",
+        "material": "pvc-leathercloth",
+        "finish": "patent-lacquered"
+      },
+      {
+        "object": "blouse",
+        "form": "Poplin blouse with a Peter Pan collar",
+        "material": "poplin",
+        "finish": "matte"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1965 London mod fashion",
+      "miniskirt above the knee",
+      "A-line shift dress",
+      "op-art black and white print",
+      "white opaque tights",
+      "shiny red PVC raincoat",
+      "bob haircut",
+      "Peter Pan collar",
+      "Carnaby Street boutique",
+      "flat bright colours",
+      "fashion photograph, high flash, 35 mm"
+    ],
+    "negative": [
+      "long skirt",
+      "petticoat",
+      "corset waist",
+      "lace",
+      "brocade",
+      "logo"
+    ],
+    "canonical_works": [
+      {
+        "work": "Wet collection of PVC raincoats",
+        "maker": "Mary Quant",
+        "year": 1963
+      },
+      {
+        "work": "Miniskirt",
+        "maker": "Mary Quant",
+        "year": 1965
+      },
+      {
+        "work": "Bazaar boutique, King's Road",
+        "maker": "Mary Quant",
+        "year": 1955
+      },
+      {
+        "work": "Blow-Up",
+        "maker": "Michelangelo Antonioni",
+        "year": 1966
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Mary Quant (1966).jpg",
+      "kind": "image",
+      "credit": "Jack de Nijs for Anefo",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mary_Quant_(1966).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Mary_Quant_%281966%29.jpg/960px-Mary_Quant_%281966%29.jpg",
+      "maker": "Jack de Nijs",
+      "year": 1966
+    },
+    {
+      "title": "King's Road, London UK - Mary Quant boutique location.jpg",
+      "kind": "image",
+      "credit": "Kwh1050",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:King%27s_Road,_London_UK_-_Mary_Quant_boutique_location.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/King%27s_Road%2C_London_UK_-_Mary_Quant_boutique_location.jpg/960px-King%27s_Road%2C_London_UK_-_Mary_Quant_boutique_location.jpg",
+      "year": 2020
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "ivy-style",
+      "english-bespoke-tailoring"
+    ],
+    "rebelled_against": [
+      "new-look"
+    ],
+    "hybridized_with": [],
+    "echoes": [
+      "pop-art-painting",
+      "pop-art-web"
+    ]
+  },
+  "emotion": {
+    "target_response": "A sense of speed and fun: the viewer sees a short hem and a bold print and reads youth, noise and freedom.",
+    "keywords": [
+      "youthful",
+      "cheeky",
+      "graphic",
+      "bright",
+      "fast",
+      "street"
+    ],
+    "brand_archetypes": [
+      "jester",
+      "outlaw"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "mod fashion",
+      "miniskirt",
+      "swinging london",
+      "1960s mini dress",
+      "carnaby street",
+      "op-art dress",
+      "PVC raincoat",
+      "twiggy look"
+    ],
+    "use_cases": [
+      "a period costume brief for a 1960s film in London",
+      "a retro mini dress or a mod suit line",
+      "a fashion image prompt for Carnaby Street in 1966",
+      "a study note on the youthquake"
+    ],
+    "avoid_when": [
+      "the brief is formal or a ball gown",
+      "the brief is a long skirt",
+      "the brief wants a built waist and a full skirt"
+    ],
+    "modifiers": [
+      {
+        "request": "more futuristic, metal and white",
+        "toward": "space-age-couture",
+        "how": "Use white and silver, PVC and a geometric cut, and add a helmet or a visor."
+      },
+      {
+        "request": "softer, longer, flowers",
+        "toward": "hippie-bohemian-dress",
+        "how": "Drop the hem to the ankle, use soft cotton with flowers, and loosen the cut."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Miniskirt",
+      "url": "https://en.wikipedia.org/wiki/Miniskirt"
+    },
+    {
+      "title": "Wikipedia: Mod (subculture)",
+      "url": "https://en.wikipedia.org/wiki/Mod_(subculture)"
+    },
+    {
+      "title": "Wikipedia: Mary Quant",
+      "url": "https://en.wikipedia.org/wiki/Mary_Quant"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.3,
+      "min": 0.05,
+      "max": 0.7,
+      "note": "The cut is plain; colour and print carry the style."
+    },
+    "proportion_scale": {
+      "default": 0.4,
+      "min": 0.2,
+      "max": 0.7
+    },
+    "surface_gloss": {
+      "default": 10,
+      "min": 2,
+      "max": 90
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none",
+        "silver",
+        "chrome",
+        "black"
+      ]
+    }
+  }
+}

@@ -1,0 +1,336 @@
+{
+  
+  "id": "art-deco-dance-shoe",
+  "domain": "fashion",
+  "name": "Art Deco dance shoe",
+  "aliases": [
+    "T-strap dance shoe",
+    "Charleston shoe",
+    "Jazz Age evening shoe"
+  ],
+  "era_id": "interwar-modern",
+  "branch": "shoes",
+  "time_period": {
+    "start": 1920,
+    "end": 1939,
+    "label": "1920–1939"
+  },
+  "region": "Paris, London and New York",
+  "summary": "The strap shoe of the Jazz Age. It has a T-strap or a bar strap over the instep and a Louis or Cuban heel. It uses satin, kid or metallic leather with a cut-out or beaded pattern.",
+  "philosophy": {
+    "core_thesis": "A dancing woman needs a shoe that stays on the foot, so the strap holds the instep and the Deco pattern shows in every step.",
+    "design_principles": [
+      "Fasten the shoe with a T-strap or a bar strap over the instep; fix it with a button or a small buckle.",
+      "Set the heel at 5 to 7 cm, curved in a Louis or a Cuban shape.",
+      "Round the toe, and cut the vamp low so that the instep shows.",
+      "Cut a geometric pattern in the vamp: a sunburst, a chevron or a step.",
+      "Cover the shoe in satin, in kid, or in a metallic leather that catches the light.",
+      "Match the shoe to the dress in colour; dye the satin to a sample of the cloth.",
+      "Use a thin leather sole that slides on the floor."
+    ],
+    "anti_patterns": [
+      "A thick rubber sole that grips the floor",
+      "A bare, strapless slip-on court shoe",
+      "A square, heavy toe",
+      "A pastel and floral Victorian pattern",
+      "A platform or a stiletto heel"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 4,
+    "structure": 2,
+    "luxury": 4,
+    "technicality": 2,
+    "chromatic_intensity": 3
+  },
+  "silhouette": {
+    "shape": "A low, light shoe with a round toe, a strap across the instep and a curved heel.",
+    "line": "A graphic line: the strap crosses the vamp at a right angle to the foot.",
+    "fit": "Close at the heel and held at the instep by the strap, so that the foot can move freely.",
+    "proportion": "Heel 5 to 7 cm; strap width 1 to 2 cm; vamp cut short, about one third of the foot.",
+    "rules": [
+      "Cross the instep with one strap or two straps, and fix it at the side.",
+      "Cut the pattern in a repeated geometric form.",
+      "Keep the sole thin and the heel curved.",
+      "Match the metal of the buckle to the dress."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "kidskin",
+      "satin",
+      "patent-leather",
+      "brocade"
+    ],
+    "secondary": [
+      "suede",
+      "exotic-skin",
+      "crepe-de-chine",
+      "velvet",
+      "vegetable-tanned-leather"
+    ],
+    "avoid": [
+      "canvas",
+      "eva-foam",
+      "vulcanised-rubber",
+      "pvc-leathercloth"
+    ],
+    "rule": "Use kid for day dances and satin or brocade for the evening. Add a metallic, snake or patent trim, and keep the sole in thin leather."
+  },
+  "construction": {
+    "methods": [
+      "lasting on a heel-high last",
+      "cut-out vamp",
+      "glued and stitched strap",
+      "sewn beading on the vamp",
+      "covered Louis heel",
+      "thin leather sole"
+    ],
+    "closures": "A bar strap or a T-strap with a button or a small buckle on the outside.",
+    "details": "A cut-out pattern, a rhinestone or a bead trim on the vamp, a metal buckle, a contrast heel and a kid lining."
+  },
+  "surface": {
+    "finishes": [
+      "beaded",
+      "embroidered",
+      "patent-lacquered",
+      "gilded",
+      "glazed"
+    ],
+    "pattern": "Geometric and flat: a sunburst, a chevron or stepped lines in two colours.",
+    "gloss": "Satin at 40–60 GU; patent and gilded leather at 70–95 GU.",
+    "wear": "The shoe looks best new and bright; a scuffed or faded satin shoe loses its effect."
+  },
+  "palette": {
+    "strategy": "Gold, silver and black with one colour for the dress; a second metal on the buckle.",
+    "colours": [
+      {
+        "name": "Gilt",
+        "hex": "#C9A24B",
+        "role": "gilded kid"
+      },
+      {
+        "name": "Silver",
+        "hex": "#B9BCC2",
+        "role": "metallic leather"
+      },
+      {
+        "name": "Jet black",
+        "hex": "#141417",
+        "role": "patent"
+      },
+      {
+        "name": "Ivory satin",
+        "hex": "#EDE3CF",
+        "role": "bridal shoe"
+      },
+      {
+        "name": "Emerald",
+        "hex": "#1F6B4C",
+        "role": "dyed satin"
+      },
+      {
+        "name": "Rouge",
+        "hex": "#A3262F",
+        "role": "dyed satin"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "hand cutting of the pattern",
+      "hand lasting",
+      "hand beading",
+      "dyeing the satin to match",
+      "hand finishing of the heel"
+    ],
+    "scale": "Made to order by a custom shoemaker for the client, with a ready-made line for the shop.",
+    "signs": "An even pattern cut, close beading, a firm strap and a smooth heel curve."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "dance-shoe",
+        "form": "T-strap shoe in satin with a beaded sunburst",
+        "material": "satin",
+        "finish": "beaded"
+      },
+      {
+        "object": "dance-shoe",
+        "form": "Bar-strap shoe in gilt kid with a Cuban heel",
+        "material": "kidskin",
+        "finish": "gilded"
+      },
+      {
+        "object": "court-shoe",
+        "form": "Black patent court shoe with a cut-out vamp",
+        "material": "patent-leather",
+        "finish": "patent-lacquered"
+      },
+      {
+        "object": "sandal",
+        "form": "Evening sandal in brocade with an ankle strap",
+        "material": "brocade",
+        "finish": "embroidered"
+      },
+      {
+        "object": "mule",
+        "form": "Satin mule with a covered heel",
+        "material": "satin",
+        "finish": "glazed"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1920s T-strap dance shoe",
+      "Art Deco geometric cut-out",
+      "gold kid leather",
+      "beaded satin vamp",
+      "Louis heel",
+      "Charleston era",
+      "button strap",
+      "sunburst pattern",
+      "gold and black",
+      "museum still-life photograph"
+    ],
+    "negative": [
+      "sneaker",
+      "stiletto heel",
+      "platform sole",
+      "rubber sole",
+      "modern minimalist pump",
+      "neon colour"
+    ],
+    "canonical_works": [
+      {
+        "work": "Custom shoes for film dancers",
+        "maker": "Salvatore Ferragamo",
+        "year": 1923
+      },
+      {
+        "work": "Evening shoe",
+        "maker": "Hellstern et Fils",
+        "year": 1925
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Evening shoes MET 1978.583.30ab F",
+      "kind": "image",
+      "maker": "Pierre Yantorny",
+      "credit": "Pierre Yantorny, The Metropolitan Museum of Art",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Evening_shoes_MET_1978.583.30ab_F.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Evening_shoes_MET_1978.583.30ab_F.jpg/960px-Evening_shoes_MET_1978.583.30ab_F.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "victorian-boot"
+    ],
+    "rebelled_against": [],
+    "hybridized_with": [
+      "garconne-flapper-dress"
+    ],
+    "echoes": [
+      "art-deco-product",
+      "art-deco-interior"
+    ]
+  },
+  "emotion": {
+    "target_response": "A sense of glamour and speed: a bright shoe that moves with the music.",
+    "keywords": [
+      "glamorous",
+      "lively",
+      "geometric",
+      "modern",
+      "sparkling"
+    ],
+    "brand_archetypes": [
+      "lover",
+      "jester"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "1920s shoe",
+      "t-strap",
+      "charleston shoe",
+      "art deco shoe",
+      "flapper shoe",
+      "jazz age shoes",
+      "dance shoe 1930"
+    ],
+    "use_cases": [
+      "a costume brief for a 1920s film or play",
+      "a Gatsby-style party look",
+      "an Art Deco evening shoe line",
+      "a museum label for a 1920s shoe"
+    ],
+    "avoid_when": [
+      "the brief wants a flat or sports shoe",
+      "the brief wants a stiletto or platform",
+      "the brief is a 1960s youth look"
+    ],
+    "modifiers": [
+      {
+        "request": "later, sharper",
+        "toward": "stiletto-heel",
+        "how": "Drop the strap, lengthen the toe to a point, and thin the heel to a steel-cored spike."
+      },
+      {
+        "request": "more rock, 1970s",
+        "toward": "glam-platform-shoe",
+        "how": "Add a 5 cm platform under the sole, raise the heel to 12 cm, and brighten the colour."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: T-bar shoe",
+      "url": "https://en.wikipedia.org/wiki/T-bar_shoe"
+    },
+    {
+      "title": "Wikipedia: Art Deco",
+      "url": "https://en.wikipedia.org/wiki/Art_Deco"
+    },
+    {
+      "title": "Wikipedia: Salvatore Ferragamo",
+      "url": "https://en.wikipedia.org/wiki/Salvatore_Ferragamo"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.6,
+      "min": 0.2,
+      "max": 1
+    },
+    "proportion_scale": {
+      "default": 0.5,
+      "min": 0.4,
+      "max": 0.8
+    },
+    "surface_gloss": {
+      "default": 55,
+      "min": 5,
+      "max": 95
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "yellow-gold",
+      "options": [
+        "yellow-gold",
+        "silver",
+        "white-gold",
+        "black",
+        "none"
+      ]
+    }
+  }
+}

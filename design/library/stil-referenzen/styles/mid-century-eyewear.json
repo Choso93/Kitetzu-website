@@ -1,0 +1,338 @@
+{
+  
+  "id": "mid-century-eyewear",
+  "domain": "fashion",
+  "name": "Mid-century eyewear",
+  "aliases": [
+    "Cat-eye and browline glasses",
+    "1940s–50s spectacle frames"
+  ],
+  "era_id": "interwar-modern",
+  "branch": "accessories",
+  "time_period": {
+    "start": 1937,
+    "end": 1965,
+    "label": "1937–1965"
+  },
+  "region": "United States and France",
+  "summary": "The glasses and sun glasses of the years after 1937. Frames in celluloid and acetate took the cat-eye, browline and round panto shapes, beside the thin gold-filled aviator. Glasses became a fashion item and not only a medical aid.",
+  "philosophy": {
+    "core_thesis": "Glasses are a part of the face, and the frame gives the wearer a character.",
+    "design_principles": [
+      "Cut the frame in plastic, 3 to 5 mm thick, with a keyhole or a flat bridge.",
+      "Raise the outer corner of the lens by 10 to 20 degrees for the cat-eye.",
+      "Join a heavy brow bar of plastic to a thin metal rim for the browline.",
+      "Choose a tortoiseshell pattern or a solid colour in the plastic.",
+      "Set rhinestones or metal studs in the upper corner of a ladies' frame.",
+      "Fix the temples with 5-barrel hinges on a core wire.",
+      "Make the lens 48 to 54 mm wide.",
+      "Offer one frame in many colours, so that the wearer owns more than one pair."
+    ],
+    "anti_patterns": [
+      "Rimless frames with no visible border",
+      "Thin titanium wire with a sports finish",
+      "Oversized wrap shields",
+      "Digital screen glasses",
+      "Bright neon plastic of the 1980s"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 3,
+    "structure": 4,
+    "luxury": 3,
+    "technicality": 3,
+    "chromatic_intensity": 3
+  },
+  "silhouette": {
+    "shape": "A pair of lenses in a frame that sweeps up at the outer edge, or sits heavy on the brow.",
+    "line": "A strong top line that follows the brow, and a lower rim that curves away.",
+    "fit": "The frame sits on the bridge of the nose, with the temples running straight back over the ears.",
+    "proportion": "Lens 48–54 mm wide; bridge 16–22 mm; temple 135–145 mm; cat-eye tip 10–20 degrees above the horizontal.",
+    "rules": [
+      "Lift the outer corner, so that the eye looks wider and longer.",
+      "Make the top of the frame heavier than the bottom.",
+      "Keep the bridge low and the temples slim.",
+      "Add detail only at the corner: a stud, a stone or a metal tip."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "acetate-sheet",
+      "celluloid",
+      "tortoiseshell",
+      "yellow-gold"
+    ],
+    "secondary": [
+      "stainless-steel",
+      "acrylic-glass",
+      "rose-gold",
+      "paste",
+      "brass",
+      "calfskin"
+    ],
+    "avoid": [
+      "titanium",
+      "carbon-fibre",
+      "abs-plastic",
+      "technical-ceramic"
+    ],
+    "rule": "Use a plastic that polishes to a deep gloss and takes a tortoiseshell pattern, and a thin gold-filled or steel wire for metal frames."
+  },
+  "construction": {
+    "methods": [
+      "frame cut from laminated acetate sheet",
+      "hot bending of the front",
+      "5-barrel hinge on a core wire",
+      "rhinestones set in the corner",
+      "metal rim joined to a plastic brow bar"
+    ],
+    "closures": "Temple arms on riveted hinges; a nose pad of plastic or of metal.",
+    "details": "Rhinestone studs, a keyhole bridge, a metal brow rod and a maker's mark on the temple."
+  },
+  "surface": {
+    "finishes": [
+      "polished",
+      "matte",
+      "brushed",
+      "rhodium-plated",
+      "engraved",
+      "cabochon"
+    ],
+    "pattern": "A tortoiseshell mottle, a solid colour or a laminate of two colours: black over pink or clear.",
+    "gloss": "Polished plastic at 90–100 GU; brushed steel at 20–35 GU.",
+    "wear": "A frame yellows and scratches with age; a clean, glossy frame is the aim, and a collector prizes an unworn pair."
+  },
+  "palette": {
+    "strategy": "A warm tortoiseshell or black frame as the base, with a pastel or a metal as an accent.",
+    "colours": [
+      {
+        "name": "Tortoiseshell amber",
+        "hex": "#8A5A2B",
+        "role": "frame"
+      },
+      {
+        "name": "Black",
+        "hex": "#151515",
+        "role": "browline"
+      },
+      {
+        "name": "Harlequin pink",
+        "hex": "#D88AA5",
+        "role": "cat-eye"
+      },
+      {
+        "name": "Powder blue",
+        "hex": "#8FB4D1",
+        "role": "cat-eye"
+      },
+      {
+        "name": "Gold fill",
+        "hex": "#C9A24B",
+        "role": "aviator wire"
+      },
+      {
+        "name": "Crystal clear",
+        "hex": "#E8ECEE",
+        "role": "laminate"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "frame cutting from laminated sheet",
+      "tumbling and polishing",
+      "hot bending",
+      "hand setting of studs",
+      "hinge fitting"
+    ],
+    "scale": "Optical factories made frames in the thousands; small shops cut limited runs by hand.",
+    "signs": "A deep, even polish, flush hinges and studs set without a gap."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "eyewear",
+        "form": "Cat-eye frame with raised corners and rhinestone studs",
+        "material": "acetate-sheet",
+        "finish": "polished"
+      },
+      {
+        "object": "eyewear",
+        "form": "Browline frame: a heavy plastic brow bar over a thin metal rim",
+        "material": "celluloid",
+        "finish": "polished"
+      },
+      {
+        "object": "eyewear",
+        "form": "Round panto frame in a tortoiseshell pattern, in celluloid",
+        "material": "celluloid",
+        "finish": "polished"
+      },
+      {
+        "object": "eyewear",
+        "form": "Teardrop aviator in thin gold-filled wire",
+        "material": "yellow-gold",
+        "finish": "polished"
+      },
+      {
+        "object": "eyewear",
+        "form": "Sun glasses with a brushed steel frame and bayonet temples",
+        "material": "stainless-steel",
+        "finish": "brushed"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1950s cat-eye glasses",
+      "browline frames",
+      "tortoiseshell acetate",
+      "rhinestone corner studs",
+      "gold-filled aviator",
+      "round panto glasses",
+      "mid-century optician's frames",
+      "glossy polished plastic",
+      "studio portrait of a woman in glasses",
+      "soft studio light"
+    ],
+    "negative": [
+      "rimless titanium",
+      "sports wrap shield",
+      "blue light screen glasses",
+      "neon plastic",
+      "logo on the lens"
+    ],
+    "canonical_works": [
+      {
+        "work": "Aviator sun glasses",
+        "maker": "Bausch & Lomb",
+        "year": 1937
+      },
+      {
+        "work": "Harlequin glasses",
+        "maker": "Altina Schinasi",
+        "year": 1939
+      },
+      {
+        "work": "Ronsir browline frame",
+        "maker": "Shuron",
+        "year": 1947
+      },
+      {
+        "work": "Wayfarer sun glasses",
+        "maker": "Raymond Stegeman",
+        "year": 1952
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "1950sGlasses.jpg",
+      "kind": "image",
+      "credit": "Nabokov (talk). Required citation is: \"Photo by Tom Oates, 2009\".",
+      "licence": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:1950sGlasses.jpg",
+      "file": "https://upload.wikimedia.org/wikipedia/commons/f/ff/1950sGlasses.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [],
+    "rebelled_against": [],
+    "hybridized_with": [],
+    "echoes": [
+      "mid-century-modern-product"
+    ]
+  },
+  "emotion": {
+    "target_response": "A sense of wit and of sharp attention: the frame gives the face a clear, confident line.",
+    "keywords": [
+      "witty",
+      "sharp",
+      "glamorous",
+      "intellectual",
+      "playful"
+    ],
+    "brand_archetypes": [
+      "creator",
+      "jester"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "cat eye glasses",
+      "browline",
+      "1950s glasses",
+      "mid-century eyewear",
+      "tortoiseshell frames",
+      "aviator sun glasses",
+      "vintage spectacles",
+      "harlequin glasses"
+    ],
+    "use_cases": [
+      "a costume brief for a 1950s film",
+      "a vintage frame collection",
+      "a fashion image prompt for 1950s eyewear",
+      "a museum label for spectacles"
+    ],
+    "avoid_when": [
+      "the brief is sports or safety eyewear",
+      "the brief wants a minimal rimless frame"
+    ],
+    "modifiers": [
+      {
+        "request": "more formal, for evening",
+        "toward": "art-deco-evening-accessory",
+        "how": "Keep the thin lines, set stones along the top rim and use black with silver."
+      },
+      {
+        "request": "rounder, 1960s",
+        "toward": "mod-and-mini",
+        "how": "Round the lens, thin the frame and pick a bright solid colour."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Glasses",
+      "url": "https://en.wikipedia.org/wiki/Glasses"
+    },
+    {
+      "title": "Wikipedia: Cat eye glasses",
+      "url": "https://en.wikipedia.org/wiki/Cat_eye_glasses"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.4,
+      "min": 0.1,
+      "max": 0.8,
+      "note": "A plain frame has no studs; a ladies' cat-eye carries rhinestones."
+    },
+    "proportion_scale": {
+      "default": 0.5,
+      "min": 0.3,
+      "max": 0.8
+    },
+    "surface_gloss": {
+      "default": 90,
+      "min": 20,
+      "max": 100
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "yellow-gold",
+      "options": [
+        "yellow-gold",
+        "rose-gold",
+        "silver",
+        "steel",
+        "black",
+        "none"
+      ]
+    }
+  }
+}

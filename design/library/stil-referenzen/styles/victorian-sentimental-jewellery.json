@@ -1,0 +1,355 @@
+{
+  
+  "id": "victorian-sentimental-jewellery",
+  "domain": "fashion",
+  "name": "Victorian Sentimental Jewellery",
+  "aliases": [
+    "Victorian mourning and love jewellery",
+    "Sentimental jewels of the Victorian era"
+  ],
+  "era_id": "victorian-dress",
+  "branch": "jewellery",
+  "time_period": {
+    "start": 1837,
+    "end": 1901,
+    "label": "1837–1901"
+  },
+  "region": "Britain",
+  "summary": "Jewels that hold a person or a feeling: lockets, hair work, cameos, snakes, hearts, and black jet for mourning. They were made in gold, jet and pearl in Britain after 1837.",
+  "philosophy": {
+    "core_thesis": "A jewel carries a memory: it holds a lock of hair, a name or a likeness close to the body.",
+    "design_principles": [
+      "Give each piece a hollow or a glass front for a lock of hair, a portrait or a monogram.",
+      "Carve jet or conch shell by hand into a flower, a hand, a cross or a head in relief.",
+      "Make mourning jewellery in black jet for the first year and the first two years of widowhood, with pearls as tears.",
+      "Shape the piece as a symbol: a heart, a snake with a tail in its mouth, a clasped hand, an anchor or a forget-me-not.",
+      "Engrave a date, a name or a motto on the back of the piece.",
+      "Wear a locket on a long chain or a short velvet ribbon, at the centre of the chest or the throat.",
+      "Set small stones in a ring so that the first letters of the stones spell a word, such as REGARD.",
+      "Fit a brooch with a safety catch and a hinged back, for a pin that holds a shawl or a collar."
+    ],
+    "anti_patterns": [
+      "Platinum and white diamond lines of 1905",
+      "Bare, plain metal with no message",
+      "Bright plastic or paste costume sparkle",
+      "Abstract forms with no symbol",
+      "Machine-bright chrome finish",
+      "Large cocktail stones"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 4,
+    "structure": 3,
+    "luxury": 3,
+    "technicality": 2,
+    "chromatic_intensity": 2
+  },
+  "silhouette": {
+    "shape": "A medium, hand-sized jewel with a message: an oval locket, a cameo brooch or a bracelet of hair with a gold clasp.",
+    "line": "Oval, round and heart outlines with a bead or a rope edge, kept simple so that the symbol reads.",
+    "fit": "Worn at the throat or the chest on a chain or a ribbon, pinned at the collar, or on the wrist.",
+    "proportion": "A locket is 3 to 5 cm tall. A cameo brooch is 4 to 6 cm wide. A mourning chain is 40 to 90 cm long.",
+    "rules": [
+      "Place a locket on a long chain at the centre of the chest.",
+      "Pin a cameo or a jet brooch at the high neck of a dark dress.",
+      "Make a bracelet of a gold band with a hinged snake head and a small stone for an eye.",
+      "Pair a black jet brooch, a bracelet and a drop earring as a mourning set."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "yellow-gold",
+      "jet",
+      "human-hair",
+      "conch-shell",
+      "natural-pearl",
+      "vitreous-enamel"
+    ],
+    "secondary": [
+      "rose-gold",
+      "pinchbeck",
+      "coloured-gemstone",
+      "diamond",
+      "paste",
+      "sterling-silver",
+      "vulcanised-rubber",
+      "velvet"
+    ],
+    "avoid": [
+      "platinum",
+      "bakelite",
+      "cultured-pearl",
+      "stainless-steel",
+      "acrylic-glass"
+    ],
+    "rule": "Use gold for the frame and an organic or black material for the message: jet for grief, shell for the cameo, hair for the likeness."
+  },
+  "construction": {
+    "methods": [
+      "hand-carved jet in relief",
+      "conch-shell cameo cut in layers",
+      "hair woven or coiled under a glass front",
+      "hollow locket with a hinged back",
+      "gold repoussé and engraved back",
+      "black enamel borders for a mourning ring"
+    ],
+    "closures": "A hinged back and a pin with a safety catch on a brooch; a spring ring on a chain; a bolt ring on a bracelet.",
+    "details": "A glass or crystal cover over hair, a pearl border, a gold rope or bead edge, a black enamel band and an engraved date."
+  },
+  "surface": {
+    "finishes": [
+      "carved",
+      "engraved",
+      "enamelled",
+      "polished",
+      "cabochon",
+      "faceted"
+    ],
+    "pattern": "Relief of flowers, hands and heads; engraved script and borders of beads or rope.",
+    "gloss": "Jet and polished gold take a glass-like shine of 60 to 80 GU; mourning pieces keep black and bright.",
+    "wear": "Jet chips and gold rubs on the edge; a worn locket shows the owner's hand and keeps its meaning."
+  },
+  "palette": {
+    "strategy": "Black jet against yellow gold for grief; gold, pearl and soft colour for love.",
+    "colours": [
+      {
+        "name": "Whitby black",
+        "hex": "#16141A",
+        "role": "jet"
+      },
+      {
+        "name": "Yellow gold",
+        "hex": "#C79A3B",
+        "role": "frame"
+      },
+      {
+        "name": "Pearl white",
+        "hex": "#EDE6D6",
+        "role": "pearl"
+      },
+      {
+        "name": "Cameo pink",
+        "hex": "#D8B5A0",
+        "role": "conch shell"
+      },
+      {
+        "name": "Hair brown",
+        "hex": "#5A3B26",
+        "role": "hair work"
+      },
+      {
+        "name": "Forget-me-not blue",
+        "hex": "#6A8FC4",
+        "role": "enamel"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "hand carving of jet and shell",
+      "hair work at the bench",
+      "engraving of names and dates",
+      "repoussé of gold sheet",
+      "die stamping of cheap pieces in Birmingham"
+    ],
+    "scale": "Workshops in Whitby, London and Birmingham, and the Italian cameo trade; mass output of cheap pieces after 1850.",
+    "signs": "Tool marks in the carving, a hinged back with an engraved date and a hair or a portrait behind glass."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "brooch",
+        "form": "Black jet brooch carved with a flower",
+        "material": "jet",
+        "finish": "carved"
+      },
+      {
+        "object": "pendant",
+        "form": "Gold locket with an engraved cover and a lock of hair",
+        "material": "yellow-gold",
+        "finish": "engraved"
+      },
+      {
+        "object": "brooch",
+        "form": "Cameo brooch of a head in conch shell with a gold rope edge",
+        "material": "conch-shell",
+        "finish": "carved"
+      },
+      {
+        "object": "bracelet",
+        "form": "Gold snake bracelet with an enamel head",
+        "material": "yellow-gold",
+        "finish": "enamelled"
+      },
+      {
+        "object": "necklace",
+        "form": "Seed-pearl necklace with a small drop",
+        "material": "natural-pearl",
+        "finish": "polished"
+      },
+      {
+        "object": "ring",
+        "form": "Gold mourning ring with a black enamel band",
+        "material": "yellow-gold",
+        "finish": "enamelled"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "Victorian sentimental jewellery",
+      "Whitby jet mourning brooch",
+      "gold locket with a lock of hair",
+      "carved shell cameo brooch",
+      "snake bracelet with an enamel head",
+      "seed pearl necklace",
+      "black enamel mourning ring",
+      "engraved date on the back",
+      "dark Victorian dress with a high collar",
+      "museum catalogue photograph, soft light"
+    ],
+    "negative": [
+      "platinum",
+      "Art Deco geometry",
+      "modern brilliant cut",
+      "plastic",
+      "costume paste glitter",
+      "chrome"
+    ],
+    "canonical_works": [
+      {
+        "work": "Whitby jet jewellery worn in the mourning for Prince Albert",
+        "maker": "Whitby jet workshops",
+        "year": 1861
+      },
+      {
+        "work": "Snake engagement ring of Queen Victoria",
+        "maker": "Prince Albert",
+        "year": 1839
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Victorian 18ct mourning ring with hair",
+      "kind": "image",
+      "credit": "Charles J. Sharp",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Victorian_18ct_mourning_ring_with_hair.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Victorian_18ct_mourning_ring_with_hair.jpg/960px-Victorian_18ct_mourning_ring_with_hair.jpg"
+    },
+    {
+      "title": "Mourning brooches containing the hair of a deceased relative. Wellcome L0036197",
+      "kind": "image",
+      "credit": "unknown",
+      "licence": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mourning_brooches_containing_the_hair_of_a_deceased_relative._Wellcome_L0036197.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Mourning_brooches_containing_the_hair_of_a_deceased_relative._Wellcome_L0036197.jpg/960px-Mourning_brooches_containing_the_hair_of_a_deceased_relative._Wellcome_L0036197.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "georgian-jewellery"
+    ],
+    "rebelled_against": [],
+    "hybridized_with": [],
+    "echoes": [
+      "victorian-manufacture",
+      "victorian-interior"
+    ]
+  },
+  "emotion": {
+    "target_response": "A private, tender and solemn feeling: the viewer reads love or loss in a small object held close.",
+    "keywords": [
+      "sentimental",
+      "mournful",
+      "tender",
+      "private",
+      "earnest"
+    ],
+    "brand_archetypes": [
+      "caregiver",
+      "lover"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "victorian jewellery",
+      "mourning jewellery",
+      "whitby jet",
+      "hair jewellery",
+      "locket",
+      "cameo brooch",
+      "sentimental jewel",
+      "queen victoria jewels"
+    ],
+    "use_cases": [
+      "costume design for a Victorian drama",
+      "a museum label for a mourning or love token",
+      "a heritage locket for a modern wearer",
+      "an image prompt for a Victorian portrait"
+    ],
+    "avoid_when": [
+      "the brief wants platinum and white stones",
+      "the brief is bright, playful or modern"
+    ],
+    "modifiers": [
+      {
+        "request": "more nature, less grief",
+        "toward": "arts-and-crafts-jewellery",
+        "how": "Drop the jet and the hair, use hand-hammered silver, enamel and pale stones, and keep the hand work."
+      },
+      {
+        "request": "whiter, lighter",
+        "toward": "garland-style-jewellery",
+        "how": "Replace the gold and the jet with platinum and white stones, and keep the oval outline and the pearl."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Mourning jewellery",
+      "url": "https://en.wikipedia.org/wiki/Mourning_jewellery"
+    },
+    {
+      "title": "Wikipedia: Whitby jet",
+      "url": "https://en.wikipedia.org/wiki/Whitby_jet"
+    },
+    {
+      "title": "Wikipedia: Victorian era",
+      "url": "https://en.wikipedia.org/wiki/Victorian_era"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.55,
+      "min": 0.25,
+      "max": 0.9,
+      "note": "A mourning piece is plain black; a love token carries more carving and pearls."
+    },
+    "proportion_scale": {
+      "default": 0.4,
+      "min": 0.25,
+      "max": 0.8
+    },
+    "surface_gloss": {
+      "default": 60,
+      "min": 25,
+      "max": 90
+    },
+    "era_blend": {
+      "default": 0.25,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "yellow-gold",
+      "options": [
+        "yellow-gold",
+        "rose-gold",
+        "silver",
+        "black"
+      ]
+    }
+  }
+}

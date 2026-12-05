@@ -1,0 +1,339 @@
+{
+  
+  "id": "soft-natural-lingerie",
+  "domain": "fashion",
+  "name": "Soft Natural Lingerie",
+  "aliases": [
+    "No-bra look",
+    "Soft-cup bra",
+    "Natural-shape underwear"
+  ],
+  "era_id": "youthquake",
+  "branch": "underwear",
+  "time_period": {
+    "start": 1964,
+    "end": 1979,
+    "label": "1964–1979"
+  },
+  "region": "Los Angeles and New York",
+  "summary": "The soft underwear of the youth years: a sheer, unwired bra with no pad and no seam, stretch bodysuits and tights. They are cut to follow the natural body and to show no line under the dress.",
+  "philosophy": {
+    "core_thesis": "Underwear should follow the body and not shape it: a soft cup, a thin cloth and a skin tone that shows no line.",
+    "design_principles": [
+      "Cut the cup from one piece of sheer stretch cloth, with no pad and no wire.",
+      "Match the cloth to the skin tone, so that the garment shows no line under thin dress.",
+      "Knit the body in nylon tricot or elastane, so that it stretches 50 to 100 per cent and recovers.",
+      "Keep the seams to a minimum: one at the side, one at the centre, and no bone.",
+      "Make the garment light: 40 to 120 g/m² for the cup and the band.",
+      "Fasten with a simple hook at the back or no fastening at all.",
+      "Name the garment for what it is: a soft bra, a bodysuit, a pair of tights."
+    ],
+    "anti_patterns": [
+      "A pointed, stitched cone cup",
+      "Steel or plastic boning",
+      "A thick pad that gives a fixed shape",
+      "A girdle that holds the hip flat",
+      "Heavy coutil or satin"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 1,
+    "structure": 1,
+    "luxury": 2,
+    "technicality": 4,
+    "chromatic_intensity": 2
+  },
+  "silhouette": {
+    "shape": "The natural body line: a soft bust, an open waist and a light, smooth hip.",
+    "line": "A round, soft line with no point and no ridge; the garment follows the body.",
+    "fit": "Light and close; the stretch cloth lies on the skin and moves with it.",
+    "proportion": "Cup depth follows the bust; band 4 to 8 cm; bodysuit rise to the waist; leg to the upper thigh.",
+    "rules": [
+      "Cut the cup from one soft piece with no pad.",
+      "Use a thin elastic band at the lower edge of the cup.",
+      "Keep the neck and the back low, to suit a dress with a plunge or a bare back.",
+      "Cut the bodysuit in one piece with a snap at the crotch.",
+      "Choose a skin tone, or a pale colour, so that the line is hard to see."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "nylon-tricot",
+      "nylon-sheer",
+      "spandex-jersey"
+    ],
+    "secondary": [
+      "machine-lace",
+      "jersey",
+      "powernet",
+      "crepe-de-chine",
+      "muslin",
+      "cambric"
+    ],
+    "avoid": [
+      "coutil",
+      "whalebone",
+      "spring-steel",
+      "brocade",
+      "taffeta"
+    ],
+    "rule": "Use thin, stretch knits of nylon and elastane, with a little lace, and keep out all bone and pad."
+  },
+  "construction": {
+    "methods": [
+      "single-piece soft cup",
+      "tricot knit with stretch in two ways",
+      "narrow elastic band at the lower edge",
+      "flat seams at the side",
+      "snap closure at the crotch of the bodysuit",
+      "tights knitted in one piece"
+    ],
+    "closures": "A single hook at the back, a snap at the crotch of the bodysuit, or no closure on a pull-on garment.",
+    "details": "A narrow lace at the neck, a thin clear strap, a small label, and a smooth band with no bone."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "screen-printed",
+      "embroidered",
+      "synthetic-dyed"
+    ],
+    "pattern": "Plain skin tones and pastels; a small print or a stripe on the tights and the bodysuit.",
+    "gloss": "Matte tricot at 4–10 GU; sheer nylon at 15–30 GU.",
+    "wear": "The elastane loses its stretch after many washes, and the cloth pills at the seam."
+  },
+  "palette": {
+    "strategy": "Skin tones, white and pale pastels for underwear; stronger colour only on tights and bodysuits that show.",
+    "colours": [
+      {
+        "name": "Sand beige",
+        "hex": "#DEC4A5",
+        "role": "skin-tone bra"
+      },
+      {
+        "name": "Soft white",
+        "hex": "#F4F1EA",
+        "role": "cup and band"
+      },
+      {
+        "name": "Pale rose",
+        "hex": "#E7BDB6",
+        "role": "lingerie set"
+      },
+      {
+        "name": "Lilac",
+        "hex": "#C9B7D6",
+        "role": "tights"
+      },
+      {
+        "name": "Mocha",
+        "hex": "#8E6B58",
+        "role": "skin-tone bra"
+      },
+      {
+        "name": "Black",
+        "hex": "#1E1D1F",
+        "role": "bodysuit and tights"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "nylon tricot knitted on a warp machine",
+      "cups cut from one piece",
+      "narrow elastic set by a machine",
+      "seams sewn flat",
+      "dye of the cloth to a range of skin tones"
+    ],
+    "scale": "Made in a factory in many sizes. The first versions came from a fashion designer and a bra maker, and a mass market followed within a few years.",
+    "signs": "A single-piece cup with no seam at the point, no wire and no pad, a thin band, and a plain label."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "brassiere",
+        "form": "Soft-cup bra of sheer nylon tricot, with no wire, no pad and no point seam",
+        "material": "nylon-tricot",
+        "finish": "matte"
+      },
+      {
+        "object": "bodysuit",
+        "form": "One-piece stretch bodysuit with a snap at the crotch",
+        "material": "spandex-jersey",
+        "finish": "matte"
+      },
+      {
+        "object": "stockings",
+        "form": "Sheer tights knitted in one piece",
+        "material": "nylon-sheer",
+        "finish": "screen-printed"
+      },
+      {
+        "object": "slip",
+        "form": "Slip of sheer tricot with a narrow lace at the hem",
+        "material": "machine-lace",
+        "finish": "embroidered"
+      },
+      {
+        "object": "briefs",
+        "form": "Plain brief of nylon tricot",
+        "material": "nylon-tricot",
+        "finish": "synthetic-dyed"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1960s soft bra",
+      "no-bra bra",
+      "sheer nylon tricot",
+      "skin-tone underwear",
+      "wireless soft cup",
+      "flat packshot on a plain ground",
+      "museum garment on a stand",
+      "stretch bodysuit",
+      "tights",
+      "pale pastel",
+      "1970s catalogue photograph"
+    ],
+    "negative": [
+      "bullet cone cup",
+      "steel boning",
+      "padded push-up",
+      "corset",
+      "shapewear",
+      "neon colour"
+    ],
+    "canonical_works": [
+      {
+        "work": "No Bra",
+        "maker": "Rudi Gernreich",
+        "year": 1964
+      },
+      {
+        "work": "No-side bra with a narrow stretch band",
+        "maker": "Rudi Gernreich",
+        "year": 1965
+      },
+      {
+        "work": "Stretch lace bodysuit",
+        "maker": "Bendon",
+        "year": 1970
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Stretch lace bodysuit, 1970s",
+      "kind": "image",
+      "credit": "Auckland Museum, Bendon collection",
+      "licence": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bodysuit_(AM_2000.93.157-1).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Bodysuit_%28AM_2000.93.157-1%29.jpg/960px-Bodysuit_%28AM_2000.93.157-1%29.jpg",
+      "maker": "Bendon",
+      "year": 1970
+    }
+  ],
+  "lineage": {
+    "evolved_from": [],
+    "rebelled_against": [
+      "nylon-foundation-garments"
+    ],
+    "hybridized_with": [
+      "mod-and-mini"
+    ],
+    "echoes": []
+  },
+  "emotion": {
+    "target_response": "A sense of ease and honesty: a natural body line, light cloth and no hidden structure.",
+    "keywords": [
+      "natural",
+      "soft",
+      "light",
+      "honest",
+      "youthful"
+    ],
+    "brand_archetypes": [
+      "innocent",
+      "explorer"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "no-bra bra",
+      "soft cup bra",
+      "wireless bra",
+      "1960s underwear",
+      "skin tone lingerie",
+      "sheer tricot bra",
+      "bodysuit",
+      "natural lingerie"
+    ],
+    "use_cases": [
+      "a 1960s or 1970s costume brief",
+      "a catalogue of soft underwear",
+      "a museum label or object study",
+      "a period-correct fashion image prompt"
+    ],
+    "avoid_when": [
+      "the brief wants a pointed bullet bra",
+      "the brief wants firm shaping",
+      "the brief is a boned corset"
+    ],
+    "modifiers": [
+      {
+        "request": "firmer, shaped",
+        "toward": "nylon-foundation-garments",
+        "how": "Add the circle-stitched cup, the boning and the elastic panel of the 1950s foundation."
+      },
+      {
+        "request": "with the mini dress",
+        "toward": "mod-and-mini",
+        "how": "Keep the soft cup and the skin tone, and pair it with a short, straight dress and tights."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Rudi Gernreich",
+      "url": "https://en.wikipedia.org/wiki/Rudi_Gernreich"
+    },
+    {
+      "title": "Wikipedia: Brassière",
+      "url": "https://en.wikipedia.org/wiki/Brassi%C3%A8re"
+    },
+    {
+      "title": "Wikipedia: Bodysuit",
+      "url": "https://en.wikipedia.org/wiki/Bodysuit"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.05,
+      "min": 0,
+      "max": 0.3,
+      "note": "The style is plain; a little lace or print is the limit."
+    },
+    "proportion_scale": {
+      "default": 0.5,
+      "min": 0.2,
+      "max": 0.8
+    },
+    "surface_gloss": {
+      "default": 8,
+      "min": 3,
+      "max": 30
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none"
+      ]
+    }
+  }
+}

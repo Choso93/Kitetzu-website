@@ -1,0 +1,361 @@
+{
+  
+  "id": "rococo-court-dress",
+  "domain": "fashion",
+  "name": "Rococo court dress",
+  "aliases": [
+    "Robe à la française",
+    "Louis XV court dress",
+    "Watteau-back gown"
+  ],
+  "era_id": "court-and-guild",
+  "branch": "costume",
+  "time_period": {
+    "start": 1720,
+    "end": 1789,
+    "label": "1720–1789"
+  },
+  "region": "Paris and Versailles, France",
+  "summary": "The court dress of Louis XV: a wide-hipped silk gown with Watteau back pleats, lace ruffles and flower brocade, copied at the courts of Europe.",
+  "philosophy": {
+    "core_thesis": "A court gown shows rank by the width of the skirt, the weight of the silk and the hours of hand work in the trim.",
+    "design_principles": [
+      "Hold the skirt out on side hoops 1 m across for day and up to 3 m across for court.",
+      "Boned stays shape the torso into a stiff cone; lace the stays tight so that the back stays straight.",
+      "Cut the back as two box pleats that fall free from the neck to the floor (the Watteau pleat).",
+      "Open the front of the skirt over a petticoat in the same silk or a contrast silk.",
+      "Fill the V of the bodice with a stomacher, and cover it with bows or embroidery.",
+      "End the sleeve at the elbow in two or three tiers of lace ruffles.",
+      "Choose small flower sprays on a pale ground; keep the brocade pattern in scale with the skirt."
+    ],
+    "anti_patterns": [
+      "A straight, narrow skirt with no hoops",
+      "Heavy, dark, plain wool for a court gown",
+      "A high neckline with no lace at the elbow",
+      "Stiff, large, geometric prints",
+      "A waist at the natural line with no point at the front",
+      "Visible machine seams"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 5,
+    "structure": 4,
+    "luxury": 5,
+    "technicality": 1,
+    "chromatic_intensity": 4
+  },
+  "silhouette": {
+    "shape": "A wide oval skirt on side hoops, over a tight, stiff, conical bodice with a point at the front.",
+    "line": "A low square neckline, a V-shaped stomacher and loose pleats that fall from the neck to the floor at the back.",
+    "fit": "Tight and boned at the torso, free at the back where the box pleats hang, and very wide at the hip.",
+    "proportion": "The waist is 55 to 65 cm. Day hoops are about 1 m across. Court hoops are up to 3 m across. The bodice ends in a point below the natural waist.",
+    "rules": [
+      "Lace the stays from the back, and pull the bust up into a flat square neckline.",
+      "Tie the hoops at the waist so that the skirt is wide at the side and flat at the front and back.",
+      "Open the skirt at the front in an inverted V to show the petticoat.",
+      "Trim the edge of the skirt, the sleeve and the neckline with the same ruffle, bow or ruche.",
+      "Let the hem touch the floor for court and clear the ankle for day."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "brocade",
+      "satin",
+      "taffeta",
+      "damask",
+      "velvet"
+    ],
+    "secondary": [
+      "bobbin-lace",
+      "needle-lace",
+      "silk-twill",
+      "glazed-chintz"
+    ],
+    "avoid": [
+      "denim",
+      "jersey",
+      "spandex-jersey",
+      "polar-fleece"
+    ],
+    "rule": "Choose a silk with body and a bright surface: brocade and satin for the gown, taffeta for the petticoat, velvet for the coat."
+  },
+  "construction": {
+    "methods": [
+      "boned stays under the bodice",
+      "side hoops of cane and whalebone",
+      "box pleats stitched at the back neck",
+      "gown pinned to a stomacher",
+      "lace sleeve ruffles sewn in tiers",
+      "trim ruched and gathered by hand"
+    ],
+    "closures": "Pins at the front, hooks and laces at the back of the stays; the stomacher is pinned to the stays.",
+    "details": "Engageantes (lace cuffs) at the elbow, a ruched robings trim down the front, a choker ribbon and a small powdered coiffure to finish."
+  },
+  "surface": {
+    "finishes": [
+      "embroidered",
+      "glazed",
+      "block-printed",
+      "matte"
+    ],
+    "pattern": "Small flower sprays and ribbons woven into the silk on a pale ground; painted or printed chintz for the informal gown.",
+    "gloss": "Satin and taffeta at 40–70 GU; brocade shows a mix of matte ground and bright float.",
+    "wear": "Silk splits at the fold and the pleat; a gown is re-trimmed and re-cut for a new owner, so old pieces show many alterations."
+  },
+  "palette": {
+    "strategy": "Pale ground colours with flower sprays in soft pink, blue and green; gold and silver thread for court.",
+    "colours": [
+      {
+        "name": "Pompadour pink",
+        "hex": "#E8A5B1",
+        "role": "gown"
+      },
+      {
+        "name": "Powder blue",
+        "hex": "#A9C4DE",
+        "role": "petticoat"
+      },
+      {
+        "name": "Ivory silk",
+        "hex": "#F1E8D2",
+        "role": "ground"
+      },
+      {
+        "name": "Sage green",
+        "hex": "#A8B89A",
+        "role": "trim"
+      },
+      {
+        "name": "Lilac",
+        "hex": "#BBA6CF",
+        "role": "gown"
+      },
+      {
+        "name": "Gold thread",
+        "hex": "#C9A24B",
+        "role": "embroidery"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "silk weaving on a Lyon draw loom",
+      "dressmaking by a marchande de modes and a couturière",
+      "pleating and draping on the body",
+      "embroidery and lace work by hand"
+    ],
+    "scale": "Made to order, one gown at a time, by a dressmaker and a trimmer; a court gown took many weeks.",
+    "signs": "Hand-sewn pleats, pinned fronts, silk ruched by hand, and a lining that is cut separate from the gown."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "dress",
+        "form": "Robe à la française with Watteau back pleats",
+        "material": "brocade",
+        "finish": "matte"
+      },
+      {
+        "object": "evening-gown",
+        "form": "Grand habit with a stiff bodice and a long train",
+        "material": "satin",
+        "finish": "embroidered"
+      },
+      {
+        "object": "suit-jacket",
+        "form": "Man's habit à la française with a cut-away front",
+        "material": "velvet",
+        "finish": "embroidered"
+      },
+      {
+        "object": "waistcoat",
+        "form": "Knee-length man's waistcoat with a deep embroidered edge",
+        "material": "satin",
+        "finish": "embroidered"
+      },
+      {
+        "object": "skirt",
+        "form": "Open petticoat of quilted silk",
+        "material": "taffeta",
+        "finish": "glazed"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1750s French court gown",
+      "robe à la française",
+      "Watteau pleats at the back",
+      "wide side hoops",
+      "pale pink silk brocade",
+      "lace sleeve ruffles",
+      "stomacher with silk bows",
+      "powdered hair with ribbons",
+      "Versailles interior",
+      "oil painting, soft light",
+      "floral silk brocade"
+    ],
+    "negative": [
+      "narrow skirt",
+      "modern fabric",
+      "denim",
+      "zip",
+      "short hem",
+      "logo"
+    ],
+    "canonical_works": [
+      {
+        "work": "Pilgrimage to Cythera",
+        "maker": "Antoine Watteau",
+        "year": 1717
+      },
+      {
+        "work": "Madame de Pompadour",
+        "maker": "François Boucher",
+        "year": 1756
+      },
+      {
+        "work": "Marie Antoinette with a Rose",
+        "maker": "Élisabeth Vigée Le Brun",
+        "year": 1783
+      },
+      {
+        "work": "Madame de Pompadour at Her Tambour Frame",
+        "maker": "François-Hubert Drouais",
+        "year": 1763
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Robe à la Française MET CI54.70ab.jpg",
+      "kind": "image",
+      "credit": "The Metropolitan Museum of Art",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Robe_%C3%A0_la_Fran%C3%A7aise_MET_CI54.70ab.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Robe_%C3%A0_la_Fran%C3%A7aise_MET_CI54.70ab.jpg/960px-Robe_%C3%A0_la_Fran%C3%A7aise_MET_CI54.70ab.jpg",
+      "year": 1760
+    },
+    {
+      "title": "Robe à la Française MET DT4364.jpg",
+      "kind": "image",
+      "credit": "The Metropolitan Museum of Art",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Robe_%C3%A0_la_Fran%C3%A7aise_MET_DT4364.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Robe_%C3%A0_la_Fran%C3%A7aise_MET_DT4364.jpg/960px-Robe_%C3%A0_la_Fran%C3%A7aise_MET_DT4364.jpg",
+      "year": 1770
+    },
+    {
+      "title": "Woman’s Robe à la Française, Amsterdam, 1740-1760.jpg",
+      "kind": "image",
+      "credit": "Unknown author",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Woman%E2%80%99s_Robe_%C3%A0_la_Fran%C3%A7aise,_Amsterdam,_1740-1760.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Woman%E2%80%99s_Robe_%C3%A0_la_Fran%C3%A7aise%2C_Amsterdam%2C_1740-1760.jpg/960px-Woman%E2%80%99s_Robe_%C3%A0_la_Fran%C3%A7aise%2C_Amsterdam%2C_1740-1760.jpg",
+      "year": 1750
+    }
+  ],
+  "lineage": {
+    "evolved_from": [],
+    "rebelled_against": [],
+    "hybridized_with": [],
+    "echoes": [
+      "rococo-painting",
+      "georgian-interior"
+    ]
+  },
+  "emotion": {
+    "target_response": "A sense of play and rank: the viewer sees pale silk, lace and flowers, and reads wealth and ease.",
+    "keywords": [
+      "ornate",
+      "playful",
+      "aristocratic",
+      "pastel",
+      "ruffled",
+      "theatrical"
+    ],
+    "brand_archetypes": [
+      "ruler",
+      "lover"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "rococo dress",
+      "robe à la française",
+      "18th century court gown",
+      "Marie Antoinette dress",
+      "Watteau pleat",
+      "Versailles costume",
+      "panniers"
+    ],
+    "use_cases": [
+      "a period costume brief for a film about Louis XV or Louis XVI",
+      "a museum label for an 18th century gown",
+      "a fashion image prompt for a Rococo ball",
+      "a pastel couture mood board"
+    ],
+    "avoid_when": [
+      "the brief is plain or modern dress",
+      "the brief needs comfort and movement",
+      "the brief is a Regency or Empire dress"
+    ],
+    "modifiers": [
+      {
+        "request": "plainer, lighter, whiter",
+        "toward": "empire-line-dress",
+        "how": "Drop the hoops and the stays, lift the waist under the bust, and use white muslin."
+      },
+      {
+        "request": "wider, heavier, Victorian",
+        "toward": "crinoline-and-bustle-dress",
+        "how": "Swap the cane hoops for a steel cage, round the skirt, and use a strong colour."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Robe à la française",
+      "url": "https://en.wikipedia.org/wiki/Robe_%C3%A0_la_fran%C3%A7aise"
+    },
+    {
+      "title": "Wikipedia: 1750–1775 in Western fashion",
+      "url": "https://en.wikipedia.org/wiki/1750%E2%80%931775_in_Western_fashion"
+    },
+    {
+      "title": "Wikipedia: Rococo",
+      "url": "https://en.wikipedia.org/wiki/Rococo"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.8,
+      "min": 0.4,
+      "max": 1,
+      "note": "A day gown is lightly trimmed; a court gown carries lace and embroidery on every edge."
+    },
+    "proportion_scale": {
+      "default": 0.8,
+      "min": 0.5,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 50,
+      "min": 20,
+      "max": 75
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "yellow-gold",
+      "options": [
+        "yellow-gold",
+        "silver",
+        "none"
+      ]
+    }
+  }
+}

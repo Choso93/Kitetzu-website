@@ -1,0 +1,18 @@
+# Ideen-Karte – Kreativphase. Status: raw | explore | shortlist | approved (→ Style) | parked | rejected
+id: IDEA-0001
+title: Reflektierender Kanji-Rückenprint
+status: raw
+created: 2026-12-05
+author: claude-vorschlag        # Startidee aus der Marken-DNA, vom Team zu bewerten
+collection_target: TBD
+blocks: ['tee-oversize', 'hoodie-oversize']
+tags: ['kanji', 'reflective', 'back-print', 'tonal']
+style_refs: ['streetwear', 'ura-harajuku-streetwear']            # IDs aus library/stil-referenzen
+colors: ['onyx', 'reflective-silver']
+description: >-
+  Großes, eigens gezeichnetes Kanji über den ganzen Rücken in Reflexfolie: tagsüber tonal (schwarz auf Onyx), nachts im Scheinwerferlicht sichtbar.
+why_kitetzu: >-
+  Signatur 'reflektierende Prints' + Kanji als Markenzeichen.
+references: []                 # Bilder/Skizzen in diesem Ordner ablegen und hier auflisten
+notes: []
+ip_check: offen                # offen | ok – keine fremden Figuren, Logos, Namen, Szenen

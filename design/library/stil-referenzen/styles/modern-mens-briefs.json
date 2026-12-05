@@ -1,0 +1,325 @@
+{
+  
+  "id": "modern-mens-briefs",
+  "domain": "fashion",
+  "name": "Modern Men's Briefs",
+  "aliases": [
+    "Y-front briefs",
+    "Jockey brief",
+    "Knitted briefs"
+  ],
+  "era_id": "interwar-modern",
+  "branch": "underwear",
+  "time_period": {
+    "start": 1935,
+    "end": 1969,
+    "label": "1935–1969"
+  },
+  "region": "Kenosha, Wisconsin, United States",
+  "summary": "The short, knitted, elastic-waist brief with a Y-shaped overlapping fly that Coopers, Inc. of Kenosha launched in 1935, and that replaced the loose drawers and the union suit.",
+  "philosophy": {
+    "core_thesis": "A man's underwear gives support and freedom of movement. A short knitted brief with a sewn-in waist is better than a loose drawer or a long suit.",
+    "design_principles": [
+      "Knit the body of combed cotton in a close, soft jersey, with a stretch in both directions.",
+      "Cut the leg short and high, with an edge at the upper thigh.",
+      "Sew an elastic waistband into the top edge, 3 to 4 cm wide.",
+      "Sew a Y-shaped seam at the front, so that two layers overlap at the fly.",
+      "Make the front pouch of a double layer of cloth for support.",
+      "Finish each seam flat, with no ridge against the skin.",
+      "Keep the colour to white, grey or a plain tone."
+    ],
+    "anti_patterns": [
+      "A long, loose drawer tied with a string",
+      "A one-piece union suit with long legs",
+      "A woven cloth with no stretch",
+      "A wide-cut boxer with a loose leg",
+      "A printed, patterned or logo waistband"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 1,
+    "structure": 2,
+    "luxury": 1,
+    "technicality": 3,
+    "chromatic_intensity": 1
+  },
+  "silhouette": {
+    "shape": "A short, close brief with a high-cut leg and a flat elastic waist.",
+    "line": "A clean, level waist line and a curved leg line at the upper thigh.",
+    "fit": "Close and supportive; the knit stretches with the body and the waistband holds the brief in place.",
+    "proportion": "Rise 22 to 28 cm; leg opening at the upper thigh; waistband 3 to 4 cm wide.",
+    "rules": [
+      "Cut the front in two layers, with an overlap that forms the Y seam.",
+      "Sew a flat elastic waistband to the top edge.",
+      "Bind the leg openings with a narrow knitted band.",
+      "Keep the back in one piece, with no seam at the centre.",
+      "Print or weave the maker's name on the waistband only."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "jersey",
+      "elastic-webbing",
+      "poplin"
+    ],
+    "secondary": [
+      "flannel",
+      "cambric",
+      "calico"
+    ],
+    "avoid": [
+      "spandex-jersey",
+      "powernet",
+      "satin",
+      "machine-lace",
+      "nylon-tricot"
+    ],
+    "rule": "Knit the body in combed cotton, and set an elastic webbing in the waist; use woven poplin only for the boxer."
+  },
+  "construction": {
+    "methods": [
+      "cotton jersey knitted in the round",
+      "Y-shaped overlap at the fly",
+      "double-layer front pouch",
+      "elastic webbing sewn into the waistband",
+      "flat seams on a machine",
+      "bound leg openings"
+    ],
+    "closures": "No closure: the waistband is elastic, and the Y-shaped fly overlaps and stays shut without a button.",
+    "details": "A maker's name on the waistband, a small label at the back, and a flat seam at the leg."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "mercerised",
+      "sanforised",
+      "napped"
+    ],
+    "pattern": "Plain white in most years; plain grey, navy or black from the 1950s; stripe or check only in a woven boxer.",
+    "gloss": "Jersey at 2–6 GU; mercerised cotton at 8–14 GU.",
+    "wear": "Washed cotton softens and shrinks a little; the waistband elastic loses its grip first."
+  },
+  "palette": {
+    "strategy": "White for the standard brief; a few plain colours from the 1950s, always one tone and no pattern.",
+    "colours": [
+      {
+        "name": "Optic white",
+        "hex": "#F5F3EE",
+        "role": "standard brief"
+      },
+      {
+        "name": "Grey marl",
+        "hex": "#A9A9A5",
+        "role": "cotton jersey"
+      },
+      {
+        "name": "Navy",
+        "hex": "#1F2A44",
+        "role": "1950s colour"
+      },
+      {
+        "name": "Black",
+        "hex": "#1D1D1F",
+        "role": "1950s colour"
+      },
+      {
+        "name": "Sand",
+        "hex": "#CDBB9A",
+        "role": "1960s colour"
+      },
+      {
+        "name": "Waistband black",
+        "hex": "#2A2A2C",
+        "role": "name on the band"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "circular knitting of cotton jersey",
+      "cutting of the body in layers",
+      "overlap seam sewn at the fly",
+      "elastic waistband set by a machine",
+      "pressing and packing in a box"
+    ],
+    "scale": "Made in a knitting mill in large lots; the brief launched in 1935 in a department store and then sold across the country.",
+    "signs": "A Y-shaped seam at the front, an elastic waistband with a name, a double front, and a short, high leg."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "briefs",
+        "form": "Y-front brief of combed cotton jersey with an elastic waistband",
+        "material": "jersey",
+        "finish": "mercerised"
+      },
+      {
+        "object": "briefs",
+        "form": "Plain brief in grey marl cotton with bound legs",
+        "material": "jersey",
+        "finish": "matte"
+      },
+      {
+        "object": "boxer-shorts",
+        "form": "Woven boxer with an elastic waist and a button fly",
+        "material": "poplin",
+        "finish": "sanforised"
+      },
+      {
+        "object": "long-johns",
+        "form": "Union suit of brushed cotton, the older form that the brief replaced",
+        "material": "flannel",
+        "finish": "napped"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1935 knitted brief",
+      "Y-front seam",
+      "combed cotton jersey",
+      "elastic waistband",
+      "white cotton",
+      "flat packshot on a plain ground",
+      "museum garment on a stand",
+      "mid-century menswear",
+      "plain and functional",
+      "period advertisement drawing"
+    ],
+    "negative": [
+      "logo waistband",
+      "boxer print",
+      "silk",
+      "lace",
+      "fashion model",
+      "neon colour"
+    ],
+    "canonical_works": [
+      {
+        "work": "Y-front brief",
+        "maker": "Coopers, Inc.",
+        "year": 1935
+      },
+      {
+        "work": "Promotional statuette for the Y-front brief",
+        "maker": "unknown maker",
+        "year": 1940
+      },
+      {
+        "work": "Union suit",
+        "maker": "American knitting mills",
+        "year": 1900
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Plaster promotional statuette for the Y-front brief, 1940",
+      "kind": "image",
+      "credit": "Museum Rotterdam",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Reclamebeeldje_voor_%E2%80%9CY-front%E2%80%9D_van_een_man_in_ondergoed,_objectnr_85083-A-B.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Reclamebeeldje_voor_%E2%80%9CY-front%E2%80%9D_van_een_man_in_ondergoed%2C_objectnr_85083-A-B.JPG/960px-Reclamebeeldje_voor_%E2%80%9CY-front%E2%80%9D_van_een_man_in_ondergoed%2C_objectnr_85083-A-B.JPG",
+      "year": 1940
+    }
+  ],
+  "lineage": {
+    "evolved_from": [],
+    "rebelled_against": [],
+    "hybridized_with": [],
+    "echoes": [],
+    "root": "The brief begins the men's line of the underwear branch. The older men's drawer and union suit are not styles in the data, and no earlier style of the branch fits."
+  },
+  "emotion": {
+    "target_response": "A sense of comfort and plain good sense: a clean, close garment that supports and does not show.",
+    "keywords": [
+      "plain",
+      "comfortable",
+      "functional",
+      "clean",
+      "modern"
+    ],
+    "brand_archetypes": [
+      "everyman",
+      "caregiver"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "y-front",
+      "briefs",
+      "jockey brief",
+      "mens briefs",
+      "1935 underwear",
+      "cotton brief",
+      "union suit replaced",
+      "knitted brief"
+    ],
+    "use_cases": [
+      "a catalogue of men's basics",
+      "a history of men's underwear",
+      "a flat product shot of cotton basics",
+      "a museum label or object study"
+    ],
+    "avoid_when": [
+      "the brief wants a designer logo waistband",
+      "the brief wants silk or lace",
+      "the brief wants shapewear"
+    ],
+    "modifiers": [
+      {
+        "request": "with a brand name",
+        "toward": "designer-logo-underwear",
+        "how": "Weave a large name into the elastic, and keep the cotton jersey and the plain colour."
+      },
+      {
+        "request": "smoother, firmer",
+        "toward": "shapewear-and-seamless",
+        "how": "Knit the body from nylon and elastane, bond the edges, and lengthen the leg; drop the Y seam."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Jockey International",
+      "url": "https://en.wikipedia.org/wiki/Jockey_International"
+    },
+    {
+      "title": "Wikipedia: Underpants",
+      "url": "https://en.wikipedia.org/wiki/Underpants"
+    },
+    {
+      "title": "Wikipedia: Union suit",
+      "url": "https://en.wikipedia.org/wiki/Union_suit"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0,
+      "min": 0,
+      "max": 0.2,
+      "note": "The brief is plain; only the name on the waistband adds ornament."
+    },
+    "proportion_scale": {
+      "default": 0.4,
+      "min": 0.2,
+      "max": 0.7
+    },
+    "surface_gloss": {
+      "default": 4,
+      "min": 2,
+      "max": 14
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none"
+      ]
+    }
+  }
+}

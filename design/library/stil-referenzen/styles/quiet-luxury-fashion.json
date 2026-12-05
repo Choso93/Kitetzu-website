@@ -1,0 +1,363 @@
+{
+  
+  "id": "quiet-luxury-fashion",
+  "domain": "fashion",
+  "name": "Quiet luxury fashion",
+  "aliases": [
+    "Stealth wealth",
+    "Old money dress",
+    "Logo-free luxury",
+    "Understated luxury"
+  ],
+  "era_id": "contemporary-fashion",
+  "branch": "costume",
+  "time_period": {
+    "start": 2006,
+    "end": null,
+    "label": "2006–present"
+  },
+  "region": "Italy, France and the United States",
+  "summary": "The logo-free, high-cost dress of the 2000s and after. It uses cashmere, loden and fine wool in neutral colours, with perfect cut and hand finish. The price is in the cloth and not in a mark.",
+  "philosophy": {
+    "core_thesis": "Real luxury is quiet. It shows in the touch of the cloth and the fit of the cut, and only a person who knows will see it.",
+    "design_principles": [
+      "Use no logo and no monogram on the outside of the garment.",
+      "Choose cloth of the highest grade: cashmere of 14 to 16 micron, fine wool, loden and silk.",
+      "Keep to neutral colours: camel, oatmeal, navy, grey, ivory and chocolate.",
+      "Cut a relaxed, long and straight line, with a soft shoulder and room in the body.",
+      "Finish by hand: linked knit seams, hand-set buttons and a fine hem.",
+      "Make each garment last 10 years or more, in a classic form.",
+      "Build the outfit from a few pieces that mix in one palette."
+    ],
+    "anti_patterns": [
+      "A large visible logo",
+      "Loud print and bright colour",
+      "Shiny synthetic cloth",
+      "Trend pieces that last a season",
+      "Heavy hardware and ornament",
+      "A tight, flashy cut"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 1,
+    "structure": 3,
+    "luxury": 5,
+    "technicality": 2,
+    "chromatic_intensity": 1
+  },
+  "silhouette": {
+    "shape": "A relaxed, long and soft rectangle: a roomy coat, wide trousers, a fine knit and a loose shirt, in one tone.",
+    "line": "A soft, natural shoulder, a straight body, and a hem at the calf or the ankle.",
+    "fit": "Easy and generous; the cloth drapes on the body with no strain.",
+    "proportion": "Coat to mid-calf; trouser leg 22 to 26 cm at the hem; knit hem at the hip; sleeve length to the wrist bone.",
+    "rules": [
+      "Cut a soft shoulder with no pad.",
+      "Keep the coat long and the trouser wide and straight.",
+      "Wear a fine knit under a coat, in a tone close to it.",
+      "Match the palette of the whole outfit within one family.",
+      "Choose a plain leather shoe or a loafer and a bag with no mark."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "cashmere-knit",
+      "worsted-suiting",
+      "flannel",
+      "loden"
+    ],
+    "secondary": [
+      "linen-cloth",
+      "poplin",
+      "suede",
+      "silk-twill",
+      "calfskin",
+      "crepe-de-chine"
+    ],
+    "avoid": [
+      "denim",
+      "polar-fleece",
+      "spandex-jersey",
+      "jacquard",
+      "brocade",
+      "pvc-leathercloth"
+    ],
+    "rule": "Choose a cloth for its touch and its life: cashmere, fine wool, loden, silk and suede, in plain weave and a soft finish."
+  },
+  "construction": {
+    "methods": [
+      "fully fashioned knitting with linked seams",
+      "hand-set buttons and hand-sewn linings",
+      "bespoke-level pattern and fitting",
+      "undyed or natural-tone cloth",
+      "hand-rolled hems",
+      "fine mother-of-pearl or horn buttons"
+    ],
+    "closures": "Horn, mother-of-pearl or covered buttons, set by hand; hidden hooks and a plain zip.",
+    "details": "A soft collar, a patch pocket cut true to the grain, hand-rolled hems and linked seams in the knit."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "napped",
+      "fulled",
+      "mercerised"
+    ],
+    "pattern": "Plain colour; a fine herringbone, a rib or a cable that is only seen close up.",
+    "gloss": "Wool and cashmere at 1–5 GU; silk at 20–40 GU; suede at 1–3 GU.",
+    "wear": "The style wants a clean, soft and well-kept piece; slight softening with age is welcome."
+  },
+  "palette": {
+    "strategy": "Warm and cool neutrals in one family: camel, oatmeal, ivory, navy, grey and brown, with no accent.",
+    "colours": [
+      {
+        "name": "Camel",
+        "hex": "#B58B5B",
+        "role": "coat"
+      },
+      {
+        "name": "Oatmeal",
+        "hex": "#D9CDB8",
+        "role": "knit"
+      },
+      {
+        "name": "Ivory",
+        "hex": "#F2EDE0",
+        "role": "shirt"
+      },
+      {
+        "name": "Navy",
+        "hex": "#1F2B45",
+        "role": "trouser"
+      },
+      {
+        "name": "Stone grey",
+        "hex": "#A9A59E",
+        "role": "jacket"
+      },
+      {
+        "name": "Chocolate",
+        "hex": "#4A3427",
+        "role": "suede"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "hand finishing in small workshops",
+      "fully fashioned knitting",
+      "bespoke-level tailoring",
+      "natural dyeing in soft tones",
+      "limited runs with a high price"
+    ],
+    "scale": "Small luxury houses and fine workshops, mostly in Italy; made in small runs, with a high cost for each piece.",
+    "signs": "Hand-set buttons, linked knit seams, a soft inside finish and a fine, even hand of the cloth."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "knit-jumper",
+        "form": "Fine cashmere jumper with a plain crew neck",
+        "material": "cashmere-knit",
+        "finish": "matte"
+      },
+      {
+        "object": "overcoat",
+        "form": "Long soft coat in loden with a plain front",
+        "material": "loden",
+        "finish": "fulled"
+      },
+      {
+        "object": "trousers",
+        "form": "Wide pleated trousers in a soft flannel",
+        "material": "flannel",
+        "finish": "napped"
+      },
+      {
+        "object": "shirt",
+        "form": "Loose cotton shirt with a soft collar",
+        "material": "poplin",
+        "finish": "mercerised"
+      },
+      {
+        "object": "suit-jacket",
+        "form": "Soft unlined jacket with a natural shoulder",
+        "material": "worsted-suiting",
+        "finish": "matte"
+      },
+      {
+        "object": "skirt",
+        "form": "Long straight silk skirt with a hidden hook",
+        "material": "crepe-de-chine",
+        "finish": "matte"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "quiet luxury",
+      "no logo",
+      "camel cashmere coat",
+      "oatmeal fine knit",
+      "wide pleated flannel trousers",
+      "soft natural shoulder",
+      "neutral palette",
+      "relaxed long line",
+      "hand-finished",
+      "understated elegance",
+      "studio fashion photograph, soft daylight"
+    ],
+    "negative": [
+      "logo",
+      "monogram",
+      "bright print",
+      "sequins",
+      "shiny synthetic",
+      "denim"
+    ],
+    "canonical_works": [
+      {
+        "work": "Cashmere collection in colour",
+        "maker": "Brunello Cucinelli",
+        "year": 1978
+      },
+      {
+        "work": "First collection of unlabelled tailoring",
+        "maker": "The Row",
+        "year": 2006
+      },
+      {
+        "work": "Minimal collections for Céline",
+        "maker": "Phoebe Philo",
+        "year": 2008
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Cashmere Sweater",
+      "kind": "image",
+      "credit": "Ssblucky7",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cashmere_Sweater.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Cashmere_Sweater.jpg/960px-Cashmere_Sweater.jpg"
+    },
+    {
+      "title": "The Row sweater and scarf at the Met (52716)",
+      "kind": "image",
+      "maker": "The Row",
+      "credit": "Rhododendrites",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Row_sweater_and_scarf_at_the_Met_(52716).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/The_Row_sweater_and_scarf_at_the_Met_%2852716%29.jpg/960px-The_Row_sweater_and_scarf_at_the_Met_%2852716%29.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "minimalist-fashion"
+    ],
+    "rebelled_against": [
+      "logomania"
+    ],
+    "hybridized_with": [
+      "english-bespoke-tailoring"
+    ],
+    "echoes": [
+      "quiet-luxury-interior"
+    ]
+  },
+  "emotion": {
+    "target_response": "A feeling of calm wealth and trust: the viewer senses fine cloth and care, and sees no label.",
+    "keywords": [
+      "understated",
+      "refined",
+      "calm",
+      "discreet",
+      "tactile",
+      "timeless"
+    ],
+    "brand_archetypes": [
+      "ruler",
+      "sage"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "quiet luxury",
+      "stealth wealth",
+      "old money",
+      "logo-free",
+      "cashmere",
+      "understated luxury",
+      "neutral wardrobe",
+      "loro piana style",
+      "capsule wardrobe luxury"
+    ],
+    "use_cases": [
+      "a luxury knitwear or coat line brief",
+      "a fashion image prompt for a calm, rich look",
+      "a styling guide for a wardrobe",
+      "a study note on the turn from logos"
+    ],
+    "avoid_when": [
+      "the brief wants a visible logo or a status mark",
+      "the brief wants a loud, young or trend look",
+      "the brief needs a low-cost synthetic line"
+    ],
+    "modifiers": [
+      {
+        "request": "more plain, more minimal",
+        "toward": "minimalist-fashion",
+        "how": "Narrow the cut, drop the warm tones for black and grey, and use crisp cloth."
+      },
+      {
+        "request": "louder, more status",
+        "toward": "logomania",
+        "how": "Add the monogram and the print, and use bright colour and a bold bag."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Quiet luxury",
+      "url": "https://en.wikipedia.org/wiki/Quiet_luxury"
+    },
+    {
+      "title": "Wikipedia: Brunello Cucinelli",
+      "url": "https://en.wikipedia.org/wiki/Brunello_Cucinelli"
+    },
+    {
+      "title": "Wikipedia: The Row (fashion label)",
+      "url": "https://en.wikipedia.org/wiki/The_Row_(fashion_label)"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.05,
+      "min": 0,
+      "max": 0.3
+    },
+    "proportion_scale": {
+      "default": 0.8,
+      "min": 0.5,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 6,
+      "min": 1,
+      "max": 40
+    },
+    "era_blend": {
+      "default": 0.15,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none",
+        "yellow-gold",
+        "silver"
+      ]
+    }
+  }
+}

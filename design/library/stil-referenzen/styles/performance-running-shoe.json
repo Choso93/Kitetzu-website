@@ -1,0 +1,339 @@
+{
+  
+  "id": "performance-running-shoe",
+  "domain": "fashion",
+  "name": "Performance running shoe",
+  "aliases": [
+    "Jogging shoe",
+    "Waffle trainer",
+    "Cushioned trainer"
+  ],
+  "era_id": "youthquake",
+  "branch": "shoes",
+  "time_period": {
+    "start": 1972,
+    "end": null,
+    "label": "1972–present"
+  },
+  "region": "Eugene, Oregon, United States",
+  "summary": "The shoe made for distance running. It has a light nylon mesh and suede upper, a foam midsole, a waffle or lugged rubber outsole, and a raised, cushioned heel.",
+  "philosophy": {
+    "core_thesis": "A running shoe is a tool. Every part, from the weight to the heel height, is set by the way the foot lands and the number of kilometres it runs.",
+    "design_principles": [
+      "Keep the shoe under 300 g in a men's size 9, and cut weight before decoration.",
+      "Build the upper from nylon mesh with suede reinforcement at the toe and the heel.",
+      "Mould the midsole from EVA foam, 2 to 3 cm thick at the heel and thinner at the forefoot.",
+      "Set the heel 8 to 12 mm higher than the forefoot, and flare it for a heel strike.",
+      "Mould a waffle or lug pattern into the rubber outsole for grip.",
+      "Add a padded collar and tongue for comfort at long distance.",
+      "Add reflective trim and a visible stripe for the road."
+    ],
+    "anti_patterns": [
+      "A flat, thin canvas sole",
+      "A leather upper that does not breathe",
+      "A heavy dress sole",
+      "A decoration that adds weight",
+      "A narrow toe box that squeezes the foot"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 2,
+    "structure": 3,
+    "luxury": 2,
+    "technicality": 5,
+    "chromatic_intensity": 4
+  },
+  "silhouette": {
+    "shape": "A low, wedge-shaped shoe: a flared heel, a rounded toe box and a bold side stripe.",
+    "line": "A line that slopes up from toe to heel, with a swoosh or a stripe along the side.",
+    "fit": "Snug at the heel and the midfoot, roomy in the toe box, with a padded collar.",
+    "proportion": "Heel height 25 to 35 mm; forefoot height 15 to 25 mm; mass under 300 g.",
+    "rules": [
+      "Make the heel wider than the arch.",
+      "Place a stripe or a mark on the side.",
+      "Keep the upper to a few panels.",
+      "Use contrast colour on the heel counter."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "nylon-mesh",
+      "suede",
+      "eva-foam",
+      "vulcanised-rubber"
+    ],
+    "secondary": [
+      "ripstop-nylon",
+      "microfibre-suede",
+      "neoprene",
+      "calfskin"
+    ],
+    "avoid": [
+      "patent-leather",
+      "shell-cordovan",
+      "vegetable-tanned-leather",
+      "satin",
+      "brocade"
+    ],
+    "rule": "Use nylon mesh and thin suede for a light, breathable upper, EVA foam for the cushion and a rubber outsole for grip. Use leather for a heavy training shoe only."
+  },
+  "construction": {
+    "methods": [
+      "cut-and-sew nylon mesh upper",
+      "suede overlays stitched at the toe and the heel",
+      "EVA foam midsole moulded in a press",
+      "waffle outsole moulded in rubber",
+      "padded collar and tongue",
+      "stitched or bonded heel counter"
+    ],
+    "closures": "Flat or round laces through 7 to 8 eyelets, with a padded tongue.",
+    "details": "A side stripe, a flared heel, a waffle sole, a padded collar, a reflective trim and a heel tab."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "screen-printed",
+      "synthetic-dyed"
+    ],
+    "pattern": "Colour blocks and a side stripe in a contrast colour; fine mesh in a single bright colour.",
+    "gloss": "Mesh and suede at 2–10 GU; foam and rubber at 10–30 GU.",
+    "wear": "The shoe loses its cushion after 600 to 800 km; worn midsole foam and a flat tread show the end of its life."
+  },
+  "palette": {
+    "strategy": "Bright colour blocks on a white base, with a contrast stripe and a dark outsole.",
+    "colours": [
+      {
+        "name": "Track white",
+        "hex": "#F1EFE9",
+        "role": "midsole"
+      },
+      {
+        "name": "Signal red",
+        "hex": "#D6212B",
+        "role": "stripe"
+      },
+      {
+        "name": "Royal blue",
+        "hex": "#1F45A5",
+        "role": "stripe"
+      },
+      {
+        "name": "Volt yellow",
+        "hex": "#D7E21F",
+        "role": "upper"
+      },
+      {
+        "name": "Charcoal",
+        "hex": "#38393D",
+        "role": "outsole"
+      },
+      {
+        "name": "Grey mesh",
+        "hex": "#9C9EA3",
+        "role": "upper"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "testing prototypes with runners",
+      "cutting mesh and suede panels",
+      "moulding foam and rubber",
+      "bonding and stitching",
+      "testing for wear in the lab"
+    ],
+    "scale": "From a workshop, with a waffle iron and a handful of pairs, to a global factory output of millions.",
+    "signs": "A light mesh, an even and clean foam midsole, a flared heel and a precise stripe."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "sneaker",
+        "form": "Trainer with a nylon mesh upper and a suede toe",
+        "material": "nylon-mesh",
+        "finish": "matte"
+      },
+      {
+        "object": "sneaker",
+        "form": "Training shoe with a suede upper and a stripe",
+        "material": "suede",
+        "finish": "matte"
+      },
+      {
+        "object": "sneaker",
+        "form": "Racing flat in ripstop nylon with a screen-printed stripe",
+        "material": "ripstop-nylon",
+        "finish": "screen-printed"
+      },
+      {
+        "object": "sneaker",
+        "form": "Cushioned trainer with a thick foam midsole",
+        "material": "eva-foam",
+        "finish": "matte"
+      },
+      {
+        "object": "sneaker",
+        "form": "Training shoe with a microfibre suede overlay",
+        "material": "microfibre-suede",
+        "finish": "synthetic-dyed"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "performance running shoe",
+      "nylon mesh upper",
+      "suede toe overlay",
+      "foam midsole",
+      "waffle rubber outsole",
+      "flared heel",
+      "side stripe",
+      "1970s jogging",
+      "white with red stripe",
+      "product photograph, studio light"
+    ],
+    "negative": [
+      "leather dress shoe",
+      "stiletto heel",
+      "platform",
+      "canvas flat shoe",
+      "glitter",
+      "patent leather"
+    ],
+    "canonical_works": [
+      {
+        "work": "Waffle Racing Flat",
+        "maker": "Bill Bowerman",
+        "year": 1972
+      },
+      {
+        "work": "Cortez running shoe",
+        "maker": "Bill Bowerman",
+        "year": 1972
+      },
+      {
+        "work": "Moon Shoe",
+        "maker": "Bill Bowerman",
+        "year": 1972
+      },
+      {
+        "work": "Tailwind air cushion shoe",
+        "maker": "Nike (Blue Ribbon Sports)",
+        "year": 1978
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Nike Cortez",
+      "kind": "image",
+      "credit": "LeDroider",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nike_Cortez.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Nike_Cortez.jpg/960px-Nike_Cortez.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "canvas-court-sneaker"
+    ],
+    "rebelled_against": [],
+    "hybridized_with": [
+      "nordic-functional-outdoor"
+    ],
+    "echoes": []
+  },
+  "emotion": {
+    "target_response": "A feeling of effort and lightness: a shoe that stands for fitness, speed and work with the body.",
+    "keywords": [
+      "light",
+      "athletic",
+      "functional",
+      "energetic",
+      "technical"
+    ],
+    "brand_archetypes": [
+      "hero",
+      "explorer"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "running shoe",
+      "jogging shoe",
+      "trainer",
+      "waffle sole",
+      "nylon mesh sneaker",
+      "marathon shoe",
+      "cushioned midsole"
+    ],
+    "use_cases": [
+      "a sports or fitness product brief",
+      "a 1970s jogging costume",
+      "a technical footwear image prompt",
+      "a note on the history of cushioning"
+    ],
+    "avoid_when": [
+      "the brief wants a dress shoe",
+      "the brief wants a canvas retro shoe",
+      "the brief wants a heel"
+    ],
+    "modifiers": [
+      {
+        "request": "more street, collectable",
+        "toward": "sneaker-culture",
+        "how": "Move to leather panels, add a bold colour block and a heavy brand mark, and raise the sole."
+      },
+      {
+        "request": "more retro, plainer",
+        "toward": "canvas-court-sneaker",
+        "how": "Replace the mesh with canvas and the foam with a flat rubber sole."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Running shoe",
+      "url": "https://en.wikipedia.org/wiki/Running_shoe"
+    },
+    {
+      "title": "Wikipedia: Bill Bowerman",
+      "url": "https://en.wikipedia.org/wiki/Bill_Bowerman"
+    },
+    {
+      "title": "Wikipedia: Nike Cortez",
+      "url": "https://en.wikipedia.org/wiki/Nike_Cortez"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.2,
+      "min": 0,
+      "max": 0.5,
+      "note": "Ornament is a stripe, a colour block and a reflective trim."
+    },
+    "proportion_scale": {
+      "default": 0.7,
+      "min": 0.5,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 15,
+      "min": 2,
+      "max": 40
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none",
+        "silver",
+        "black"
+      ]
+    }
+  }
+}

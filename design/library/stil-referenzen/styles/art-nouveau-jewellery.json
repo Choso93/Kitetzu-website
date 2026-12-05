@@ -1,0 +1,373 @@
+{
+  
+  "id": "art-nouveau-jewellery",
+  "domain": "fashion",
+  "name": "Art Nouveau Jewellery",
+  "aliases": [
+    "Jugendstil jewellery",
+    "Lalique-style jewels",
+    "Plique-a-jour jewellery"
+  ],
+  "era_id": "victorian-dress",
+  "branch": "jewellery",
+  "time_period": {
+    "start": 1895,
+    "end": 1914,
+    "label": "1895–1914"
+  },
+  "region": "Paris, Brussels and Munich",
+  "summary": "Jewels of the whiplash line. They show women, insects, orchids and dragonflies in enamel, glass, horn and opal. The design counts for more than the price of the stones.",
+  "philosophy": {
+    "core_thesis": "A jewel is a work of art: the design, the enamel and the line count for more than the value of the diamonds.",
+    "design_principles": [
+      "Draw the piece in one flowing, asymmetrical line that comes from a stem, a wave or a lock of hair.",
+      "Choose a subject from nature or from a woman's body: a dragonfly, an orchid, a poppy, a swan, a head with loose hair.",
+      "Use enamel in many thin layers, and use plique-a-jour with no back plate, so that light passes through the colour.",
+      "Mix precious and cheap materials by their look: horn, glass and opal beside gold and diamonds.",
+      "Keep diamonds small and use them as a point of light, not as the main form.",
+      "Set a large opal, a moonstone or a piece of carved glass at the centre of the piece.",
+      "Make each piece a unique work and sign it on the front or the back.",
+      "Hang a pendant on a fine chain so that the piece moves with the body."
+    ],
+    "anti_patterns": [
+      "Rows of equal stones in a symmetrical frame",
+      "Closed foil-backed paste",
+      "Heavy black mourning jet",
+      "Straight geometric lines of the 1920s",
+      "Large bright diamonds as the main form",
+      "Cold white platinum open work"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 5,
+    "structure": 2,
+    "luxury": 4,
+    "technicality": 4,
+    "chromatic_intensity": 4
+  },
+  "silhouette": {
+    "shape": "A large, flowing piece: a dragonfly corsage ornament, a pendant with a woman's head, or a hair comb with a spray of leaves.",
+    "line": "A whiplash curve, asymmetrical and organic, with long stems and wings and no straight edge.",
+    "fit": "Pinned at the corsage, hung on a long chain, or set in the hair as a comb.",
+    "proportion": "A corsage ornament is 8 to 15 cm wide; a pendant is 5 to 9 cm tall; a comb is 10 to 15 cm tall.",
+    "rules": [
+      "Let one curved line run through the whole piece.",
+      "Fit a plique-a-jour panel in each wing or leaf, inside a thin gold wire frame.",
+      "Carve a horn comb with a leaf or an insect in relief.",
+      "Set one large opal or a glass cabochon at the centre."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "vitreous-enamel",
+      "yellow-gold",
+      "horn",
+      "coloured-gemstone",
+      "diamond"
+    ],
+    "secondary": [
+      "natural-pearl",
+      "sterling-silver",
+      "tortoiseshell",
+      "rose-gold",
+      "velvet"
+    ],
+    "avoid": [
+      "platinum",
+      "bakelite",
+      "cultured-pearl",
+      "stainless-steel",
+      "acrylic-glass",
+      "jet"
+    ],
+    "rule": "Choose a material for its look, not its price: enamel, horn and opal beside small diamonds in gold."
+  },
+  "construction": {
+    "methods": [
+      "plique-a-jour enamel in a gold wire cell",
+      "layers of translucent enamel on gold",
+      "carved horn with a gold mount",
+      "small diamonds set as points of light",
+      "hand engraving and chasing of the gold",
+      "a single carved glass or opal as the centre stone"
+    ],
+    "closures": "A pin with a safety catch on a brooch; a wire loop and a chain on a pendant; teeth on a comb.",
+    "details": "A woman's head, an insect with open wings, a spray of orchid or poppy, a long drop at the base and a signed back."
+  },
+  "surface": {
+    "finishes": [
+      "plique-a-jour",
+      "enamelled",
+      "carved",
+      "engraved",
+      "cabochon",
+      "faceted"
+    ],
+    "pattern": "Flowing stems, wings and hair; no repeat and no straight border.",
+    "gloss": "High on enamel and gold, 70 to 95 GU; horn and opal give a soft, deep glow.",
+    "wear": "Plique-a-jour enamel is thin and breaks if knocked; horn dries and cracks if kept in heat."
+  },
+  "palette": {
+    "strategy": "Soft greens, blues and pinks in translucent enamel, set against yellow gold and the milky fire of opal.",
+    "colours": [
+      {
+        "name": "Translucent green",
+        "hex": "#6E9F86",
+        "role": "plique-a-jour"
+      },
+      {
+        "name": "Dragonfly blue",
+        "hex": "#3E6FA3",
+        "role": "enamel"
+      },
+      {
+        "name": "Old gold",
+        "hex": "#B98B2E",
+        "role": "mount"
+      },
+      {
+        "name": "Opal milk",
+        "hex": "#D9D6E2",
+        "role": "centre stone"
+      },
+      {
+        "name": "Horn amber",
+        "hex": "#A66A3A",
+        "role": "carved horn"
+      },
+      {
+        "name": "Poppy pink",
+        "hex": "#C97A8B",
+        "role": "enamel"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "enamel firing in many layers",
+      "plique-a-jour on a removable backing",
+      "carving of horn",
+      "hand engraving",
+      "glass moulding and carving"
+    ],
+    "scale": "Unique pieces for rich patrons by a few Paris and Brussels workshops; many cheaper copies in silver and glass.",
+    "signs": "A signed back, thin translucent enamel, an asymmetrical form and a mix of horn, glass and gold."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "brooch",
+        "form": "Dragonfly corsage ornament with plique-a-jour wings",
+        "material": "yellow-gold",
+        "finish": "plique-a-jour"
+      },
+      {
+        "object": "pendant",
+        "form": "Pendant of a woman's head with loose hair and a pearl drop",
+        "material": "yellow-gold",
+        "finish": "enamelled"
+      },
+      {
+        "object": "pendant",
+        "form": "Opal and enamel pendant on a fine chain",
+        "material": "coloured-gemstone",
+        "finish": "cabochon"
+      },
+      {
+        "object": "tiara",
+        "form": "Horn comb with a spray of leaves",
+        "material": "horn",
+        "finish": "carved"
+      },
+      {
+        "object": "ring",
+        "form": "Gold ring with an orchid in enamel and a small diamond",
+        "material": "yellow-gold",
+        "finish": "engraved"
+      },
+      {
+        "object": "necklace",
+        "form": "Enamel poppy necklace in gold",
+        "material": "vitreous-enamel",
+        "finish": "polished"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "Art Nouveau jewellery",
+      "dragonfly corsage ornament",
+      "plique-a-jour enamel wings",
+      "woman's head with flowing hair pendant",
+      "carved horn comb",
+      "opal centre stone",
+      "whiplash curve",
+      "orchid and poppy motifs",
+      "asymmetrical flowing line",
+      "translucent green and blue enamel",
+      "museum catalogue photograph, soft light"
+    ],
+    "negative": [
+      "symmetrical rows of stones",
+      "platinum",
+      "Art Deco geometry",
+      "foil-backed paste",
+      "black jet",
+      "plastic"
+    ],
+    "canonical_works": [
+      {
+        "work": "Dragonfly woman corsage ornament",
+        "maker": "René Lalique",
+        "year": 1898
+      },
+      {
+        "work": "Peacock breast ornament",
+        "maker": "René Lalique",
+        "year": 1900
+      },
+      {
+        "work": "Serpent bracelet and ring for Sarah Bernhardt",
+        "maker": "Georges Fouquet",
+        "year": 1899
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Pendant MET 7384",
+      "kind": "image",
+      "maker": "René Lalique",
+      "credit": "René Lalique",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Pendant_MET_7384.jpg",
+      "file": "https://upload.wikimedia.org/wikipedia/commons/8/82/Pendant_MET_7384.jpg"
+    },
+    {
+      "title": "Philippe Wolfers for Wolfers Frères - Swan pendant - 1901 - KMKG",
+      "kind": "image",
+      "maker": "Philippe Wolfers",
+      "year": 1901,
+      "credit": "Sandra Fauconnier",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Philippe_Wolfers_for_Wolfers_Fr%C3%A8res_-_Swan_pendant_-_1901_-_KMKG.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Philippe_Wolfers_for_Wolfers_Fr%C3%A8res_-_Swan_pendant_-_1901_-_KMKG.jpg/960px-Philippe_Wolfers_for_Wolfers_Fr%C3%A8res_-_Swan_pendant_-_1901_-_KMKG.jpg"
+    },
+    {
+      "title": "Elizabeth Bonté Art Nouveau horn necklace",
+      "kind": "image",
+      "credit": "Charles J. Sharp",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Bont%C3%A9_Art_Nouveau_horn_necklace.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Elizabeth_Bont%C3%A9_Art_Nouveau_horn_necklace.jpg/960px-Elizabeth_Bont%C3%A9_Art_Nouveau_horn_necklace.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "arts-and-crafts-jewellery"
+    ],
+    "rebelled_against": [
+      "victorian-sentimental-jewellery"
+    ],
+    "hybridized_with": [],
+    "echoes": [
+      "art-nouveau-object",
+      "art-nouveau-interior"
+    ]
+  },
+  "emotion": {
+    "target_response": "A dreamlike, sensual feeling: the viewer sees a living creature caught in glass and gold.",
+    "keywords": [
+      "organic",
+      "sensual",
+      "dreamlike",
+      "fluid",
+      "artistic"
+    ],
+    "brand_archetypes": [
+      "lover",
+      "magician",
+      "creator"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "art nouveau jewellery",
+      "lalique jewellery",
+      "plique-a-jour",
+      "dragonfly brooch",
+      "whiplash line jewel",
+      "jugendstil jewellery",
+      "horn comb",
+      "corsage ornament"
+    ],
+    "use_cases": [
+      "a museum label for a Lalique-style piece",
+      "costume design for a belle epoque drama",
+      "a one-of-a-kind art jewel brief",
+      "an image prompt for a fin de siecle jewel"
+    ],
+    "avoid_when": [
+      "the brief wants strict symmetry or a geometric line",
+      "the brief wants platinum and a white, cold look"
+    ],
+    "modifiers": [
+      {
+        "request": "more geometric",
+        "toward": "art-deco-jewellery",
+        "how": "Straighten each curve into a line and an angle, replace enamel with white stones and black onyx, and keep the fine work."
+      },
+      {
+        "request": "more hand-made, less dreamlike",
+        "toward": "arts-and-crafts-jewellery",
+        "how": "Replace plique-a-jour with hammered silver, remove the woman and the insect, and use cabochon stones."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Art Nouveau",
+      "url": "https://en.wikipedia.org/wiki/Art_Nouveau"
+    },
+    {
+      "title": "Wikipedia: René Lalique",
+      "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Lalique"
+    },
+    {
+      "title": "Wikipedia: Plique-à-jour",
+      "url": "https://en.wikipedia.org/wiki/Plique-%C3%A0-jour"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.8,
+      "min": 0.5,
+      "max": 1,
+      "note": "The whiplash line carries the ornament; a pure line piece sits at the low end."
+    },
+    "proportion_scale": {
+      "default": 0.6,
+      "min": 0.3,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 80,
+      "min": 40,
+      "max": 95
+    },
+    "era_blend": {
+      "default": 0.3,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "yellow-gold",
+      "options": [
+        "yellow-gold",
+        "rose-gold",
+        "silver",
+        "none"
+      ]
+    }
+  }
+}

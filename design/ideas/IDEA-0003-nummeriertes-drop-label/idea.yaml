@@ -1,0 +1,18 @@
+# Ideen-Karte – Kreativphase. Status: raw | explore | shortlist | approved (→ Style) | parked | rejected
+id: IDEA-0003
+title: Nummeriertes Drop-Label am Ärmel
+status: raw
+created: 2026-12-05
+author: claude-vorschlag        # Startidee aus der Marken-DNA, vom Team zu bewerten
+collection_target: TBD
+blocks: ['tee-oversize', 'hoodie-oversize', 'windbreaker-oversize']
+tags: ['label', 'limited', 'numbering']
+style_refs: ['sneaker-culture', 'streetwear']            # IDs aus library/stil-referenzen
+colors: ['onyx', 'kitetzu-red']
+description: >-
+  Gewebtes Label am linken Ärmelsaum mit Drop-Kanji und Stücknummer (z. B. 壱 · 037/200). Macht die Limitierung am Teil sichtbar.
+why_kitetzu: >-
+  Knappheit ('Kein Restock') als Detail, das Käufer zeigen.
+references: []                 # Bilder/Skizzen in diesem Ordner ablegen und hier auflisten
+notes: []
+ip_check: offen                # offen | ok – keine fremden Figuren, Logos, Namen, Szenen

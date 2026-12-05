@@ -1,0 +1,10 @@
+id: DROP-1
+name: DROP 1 — Hoodie
+kanji: 壱
+status: production
+launch: 2026-12-14T20:00    # laut Drop-Zone der Website
+limit_total: TBD
+restock: false
+styles: [KTZ-D01-HD01]
+story_de: "Die nächste Klinge wird geschmiedet. Sei bereit, bevor sie fällt."
+quelle: Website (theme/templates/index.json, Drop-Zone)

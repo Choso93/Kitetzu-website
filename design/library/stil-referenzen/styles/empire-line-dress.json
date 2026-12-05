@@ -1,0 +1,334 @@
+{
+  
+  "id": "empire-line-dress",
+  "domain": "fashion",
+  "name": "Empire line dress",
+  "aliases": [
+    "Empire waist",
+    "Regency dress",
+    "Directoire dress",
+    "Neoclassical dress"
+  ],
+  "era_id": "revolution-and-regency",
+  "branch": "costume",
+  "time_period": {
+    "start": 1795,
+    "end": 1820,
+    "label": "1795–1820"
+  },
+  "region": "Paris, France, and London, England",
+  "summary": "The high-waisted dress after the French Revolution: a light, straight muslin gown that falls from a seam under the bust, like Greek dress.",
+  "philosophy": {
+    "core_thesis": "After the Revolution, a dress drops the hoop and the stays and shows a light, straight line from a waist under the bust.",
+    "design_principles": [
+      "Set the waist seam directly under the bust, about 10 cm above the natural waist.",
+      "Cut the skirt straight or slightly gored, and let it fall to the ankle in soft folds.",
+      "Make the day dress in white or pale muslin of 30 to 90 g per square metre.",
+      "Keep the neckline low and square or round, and the sleeve short and puffed.",
+      "Draw the bodice in with a cord or a ribbon under the bust.",
+      "Border the hem with a band of white embroidery, 15 to 30 cm deep.",
+      "Add a spencer jacket or a shawl for warmth; do not add a layer of petticoats."
+    ],
+    "anti_patterns": [
+      "Wide side hoops and a stiff cone bodice",
+      "A waist at the natural line",
+      "Heavy brocade with large flowers",
+      "Dark, saturated, strong colour for a day dress",
+      "A full train for a day dress",
+      "Boned stays that show a rigid line"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 3,
+    "structure": 2,
+    "luxury": 4,
+    "technicality": 1,
+    "chromatic_intensity": 2
+  },
+  "silhouette": {
+    "shape": "A tall, narrow column: a short bodice, a waist just under the bust and a straight skirt to the ankle.",
+    "line": "A low neckline, a short puffed sleeve and an unbroken vertical fall of cloth from the bust to the hem.",
+    "fit": "Close at the bust where the seam sits, then free; the skirt hangs from the seam and shows the leg.",
+    "proportion": "Bodice about 15 cm long from shoulder seam to waist seam; skirt about 4 to 5 times the bodice; hem at the ankle.",
+    "rules": [
+      "Place the waist seam under the bust, and draw it in with a cord.",
+      "Cut the skirt in straight panels so that it falls in vertical folds.",
+      "Keep the colour pale and the cloth fine; one layer is enough in a warm room.",
+      "Wear a short spencer jacket or a long shawl over the dress, not a cage or a hoop.",
+      "Border the hem and the neckline with a band of white or gold embroidery."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "muslin",
+      "cambric",
+      "satin",
+      "silk-twill"
+    ],
+    "secondary": [
+      "tulle",
+      "bobbin-lace",
+      "velvet",
+      "linen-cloth",
+      "taffeta"
+    ],
+    "avoid": [
+      "brocade",
+      "damask",
+      "jersey",
+      "denim",
+      "polar-fleece"
+    ],
+    "rule": "Choose a fine, light cloth that drapes: white muslin and cambric for day, satin and net for evening, velvet or twill outside."
+  },
+  "construction": {
+    "methods": [
+      "waist seam under the bust",
+      "drawstring at the neck and the waist",
+      "straight panels gathered at the back",
+      "short stays or a front-laced bodice",
+      "hem band worked in white embroidery"
+    ],
+    "closures": "Ties and drawstrings at the back; later buttons or hooks at the back of the bodice.",
+    "details": "Puff sleeves, a low neckline, a sash under the bust, a spencer jacket or a cashmere shawl, and a small turban or bonnet."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "embroidered",
+      "block-printed"
+    ],
+    "pattern": "White on white: sprigs and borders in tambour work on the muslin; evening dress in plain satin with a silver or gold trim.",
+    "gloss": "Muslin at 2–5 GU; satin evening dress at 40–60 GU.",
+    "wear": "Fine muslin tears and yellows; a dress is washed and re-starched, and fine pieces show mends."
+  },
+  "palette": {
+    "strategy": "White and ivory for day; pale pastels and a single bold accent for evening.",
+    "colours": [
+      {
+        "name": "Muslin white",
+        "hex": "#F4F0E6",
+        "role": "day dress"
+      },
+      {
+        "name": "Ivory",
+        "hex": "#EDE3C8",
+        "role": "day dress"
+      },
+      {
+        "name": "Pale primrose",
+        "hex": "#EBDD9B",
+        "role": "evening"
+      },
+      {
+        "name": "Empire green",
+        "hex": "#5E7A55",
+        "role": "spencer"
+      },
+      {
+        "name": "Dusty rose",
+        "hex": "#D9A7A0",
+        "role": "evening"
+      },
+      {
+        "name": "Silver thread",
+        "hex": "#BFC1C4",
+        "role": "embroidery"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "cutting straight panels from flat cloth",
+      "gathering at the neck and the waist",
+      "tambour embroidery of the hem band",
+      "starching and pressing of fine muslin"
+    ],
+    "scale": "Made by a dressmaker to order, or at home from a plate in a fashion journal; plain dresses are quick to make.",
+    "signs": "A seam under the bust, drawstring ties, a deep white hem border, and cloth that falls in soft vertical folds."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "dress",
+        "form": "White muslin day dress with a waist seam under the bust",
+        "material": "muslin",
+        "finish": "embroidered"
+      },
+      {
+        "object": "evening-gown",
+        "form": "Satin gown with a short sleeve and a net overskirt",
+        "material": "satin",
+        "finish": "embroidered"
+      },
+      {
+        "object": "overcoat",
+        "form": "Pelisse of silk twill, closed down the front",
+        "material": "silk-twill",
+        "finish": "matte"
+      },
+      {
+        "object": "suit-jacket",
+        "form": "Short spencer jacket worn over the dress",
+        "material": "velvet",
+        "finish": "matte"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1805 Regency dress",
+      "empire waist under the bust",
+      "white muslin gown",
+      "straight column skirt",
+      "short puffed sleeves",
+      "embroidered hem border",
+      "cashmere shawl",
+      "Greek revival interior",
+      "neoclassical portrait, soft daylight",
+      "ankle-length white dress"
+    ],
+    "negative": [
+      "hoop skirt",
+      "stiff bodice",
+      "corset waist",
+      "heavy brocade",
+      "mini skirt",
+      "logo"
+    ],
+    "canonical_works": [
+      {
+        "work": "Madame Récamier",
+        "maker": "Jacques-Louis David",
+        "year": 1800
+      },
+      {
+        "work": "Portrait of Joséphine",
+        "maker": "François Gérard",
+        "year": 1801
+      },
+      {
+        "work": "Coronation of Napoleon",
+        "maker": "Jacques-Louis David",
+        "year": 1807
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "1805-Lawrence-Marchioness-of-Ely-AnnaMariaDashwood.jpg",
+      "kind": "image",
+      "credit": "Thomas Lawrence",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:1805-Lawrence-Marchioness-of-Ely-AnnaMariaDashwood.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/1805-Lawrence-Marchioness-of-Ely-AnnaMariaDashwood.jpg/960px-1805-Lawrence-Marchioness-of-Ely-AnnaMariaDashwood.jpg",
+      "maker": "Thomas Lawrence",
+      "year": 1805
+    }
+  ],
+  "lineage": {
+    "evolved_from": [],
+    "rebelled_against": [
+      "rococo-court-dress"
+    ],
+    "hybridized_with": [],
+    "echoes": [
+      "neoclassical-architecture",
+      "georgian-neoclassical-manufacture"
+    ]
+  },
+  "emotion": {
+    "target_response": "A sense of lightness and clarity: the viewer sees white cloth, a high waist and a calm, classical line.",
+    "keywords": [
+      "light",
+      "classical",
+      "pale",
+      "simple",
+      "graceful",
+      "airy"
+    ],
+    "brand_archetypes": [
+      "innocent",
+      "sage"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "empire waist",
+      "regency dress",
+      "empire line",
+      "Jane Austen dress",
+      "neoclassical dress",
+      "muslin gown",
+      "directoire"
+    ],
+    "use_cases": [
+      "a period costume brief for a Regency film or play",
+      "a bridal dress with a high waist",
+      "a fashion image prompt for a 1810 ball",
+      "a museum label for an early 19th century gown"
+    ],
+    "avoid_when": [
+      "the brief wants a fitted waist and a full skirt",
+      "the brief is Victorian or Edwardian dress",
+      "the brief needs rich, heavy silk"
+    ],
+    "modifiers": [
+      {
+        "request": "more ornate, court-like",
+        "toward": "rococo-court-dress",
+        "how": "Add hoops and stays, lower the waist, and switch from white muslin to flower brocade."
+      },
+      {
+        "request": "later, fuller skirt",
+        "toward": "crinoline-and-bustle-dress",
+        "how": "Move the waist down, widen the skirt on a cage, and add a coloured silk."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Empire silhouette",
+      "url": "https://en.wikipedia.org/wiki/Empire_silhouette"
+    },
+    {
+      "title": "Wikipedia: Regency fashion",
+      "url": "https://en.wikipedia.org/wiki/Regency_fashion"
+    },
+    {
+      "title": "Wikipedia: 1795–1820 in Western fashion",
+      "url": "https://en.wikipedia.org/wiki/1795%E2%80%931820_in_Western_fashion"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.3,
+      "min": 0.1,
+      "max": 0.7,
+      "note": "A day dress carries white embroidery at the hem only; an evening gown may carry metal thread."
+    },
+    "proportion_scale": {
+      "default": 0.6,
+      "min": 0.3,
+      "max": 0.9
+    },
+    "surface_gloss": {
+      "default": 5,
+      "min": 2,
+      "max": 55
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none",
+        "silver",
+        "yellow-gold"
+      ]
+    }
+  }
+}

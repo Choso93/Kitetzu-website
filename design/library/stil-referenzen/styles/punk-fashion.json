@@ -1,0 +1,363 @@
+{
+  
+  "id": "punk-fashion",
+  "domain": "fashion",
+  "name": "Punk fashion",
+  "aliases": [
+    "Punk dress",
+    "Bondage look",
+    "Seditionaries look",
+    "UK punk"
+  ],
+  "era_id": "youthquake",
+  "branch": "costume",
+  "time_period": {
+    "start": 1976,
+    "end": 1984,
+    "label": "1976–1984"
+  },
+  "region": "London, England",
+  "summary": "The dress of the London punk scene from 1976. It has ripped and pinned T-shirts, tartan bondage trousers, studded leather jackets, rubber and PVC, and safety pins as ornament.",
+  "philosophy": {
+    "core_thesis": "Dress is a protest that the wearer makes by hand: the garment is torn, pinned and written on, and it shocks on purpose.",
+    "design_principles": [
+      "Tear, slash or cut open the cloth, and pin or lace the opening shut with a safety pin or a cord.",
+      "Print a slogan or an image on a plain cotton T-shirt by screen print, in one or two flat colours.",
+      "Cut the trouser narrow, to 16 to 18 cm at the hem, and join the legs with a bondage strap.",
+      "Use black leather, tartan, PVC and rubber as the main cloths.",
+      "Fix 20 or more metal studs or spikes along the collar and the shoulder of a leather jacket.",
+      "Hold the look with chains, zips, safety pins and dog collars.",
+      "Make or modify the piece yourself, and keep each stitch and tear visible."
+    ],
+    "anti_patterns": [
+      "Smooth couture finish",
+      "Soft floral prints and flowing cloth",
+      "Clean, new and matched sets",
+      "Pastel and gentle colour",
+      "Padded corporate tailoring",
+      "Expensive, polished ornament"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 3,
+    "structure": 3,
+    "luxury": 1,
+    "technicality": 2,
+    "chromatic_intensity": 4
+  },
+  "silhouette": {
+    "shape": "A narrow, hard column: tight trousers or a short skirt, a cropped jacket and heavy boots, with chains and straps added.",
+    "line": "A narrow shoulder, a short jacket at the hip, and a trouser leg that is slim to the ankle.",
+    "fit": "Close to the body in the leg, with the top left torn, loose or cropped.",
+    "proportion": "Trouser hem 16 to 18 cm; jacket length to the hip; boot shaft 20 cm; safety pins 3 to 5 cm along the tear.",
+    "rules": [
+      "Keep the leg narrow and the boot heavy.",
+      "Crop the jacket at the hip and stud the shoulder.",
+      "Tear the top at the neck or the hem, then pin it.",
+      "Pair tartan with black leather.",
+      "Hang a chain from the belt loop to the pocket."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "tartan",
+      "chrome-tanned-leather",
+      "denim",
+      "jersey"
+    ],
+    "secondary": [
+      "pvc-leathercloth",
+      "vulcanised-rubber",
+      "canvas",
+      "stainless-steel"
+    ],
+    "avoid": [
+      "chiffon",
+      "taffeta",
+      "satin",
+      "brocade",
+      "worsted-suiting"
+    ],
+    "rule": "Choose a hard, cheap or shocking cloth: black leather, tartan, plain cotton jersey, PVC and rubber, with steel studs and pins."
+  },
+  "construction": {
+    "methods": [
+      "slashing and tearing the cloth",
+      "safety-pin closing of tears",
+      "bondage straps and zips sewn across the leg",
+      "studs and spikes fixed to the leather",
+      "screen-printed slogans on cotton",
+      "customising by hand"
+    ],
+    "closures": "Zips, safety pins, buckles and straps; a leather jacket closes with a diagonal zip.",
+    "details": "A cropped biker jacket with studs, bondage straps between the knees, a chain at the hip, a tartan kilt and a dog collar."
+  },
+  "surface": {
+    "finishes": [
+      "distressed",
+      "screen-printed",
+      "studded",
+      "patent-lacquered",
+      "matte"
+    ],
+    "pattern": "Tartan check, hand-painted or screen-printed slogans, and ripped and pinned areas.",
+    "gloss": "Leather at 15–30 GU; PVC at 60–90 GU; cotton and tartan at 2–5 GU.",
+    "wear": "The style wants wear and damage: a torn hem, a faded print and a scuffed leather."
+  },
+  "palette": {
+    "strategy": "Black as the base, with red tartan and one hard accent: hot pink or acid yellow.",
+    "colours": [
+      {
+        "name": "Black",
+        "hex": "#141414",
+        "role": "leather and trouser"
+      },
+      {
+        "name": "Tartan red",
+        "hex": "#A5161D",
+        "role": "kilt and trouser"
+      },
+      {
+        "name": "Hot pink",
+        "hex": "#E6007E",
+        "role": "accent"
+      },
+      {
+        "name": "Safety-pin steel",
+        "hex": "#B8BDC2",
+        "role": "pins and studs"
+      },
+      {
+        "name": "Bleach white",
+        "hex": "#EFEFEA",
+        "role": "T-shirt"
+      },
+      {
+        "name": "Acid yellow",
+        "hex": "#E7E122",
+        "role": "accent"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "tearing and pinning by hand",
+      "screen printing of T-shirts",
+      "stud fixing on leather",
+      "boutique cut-and-sew in small runs",
+      "customising by the wearer"
+    ],
+    "scale": "A boutique in King's Road and the wearer's own hand; a few small runs, then a mass of cheap copies from 1977.",
+    "signs": "Hand-fixed studs and pins, torn edges, uneven print and a patched or mended hem."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "leather-jacket",
+        "form": "Cropped biker jacket with a diagonal zip and studs",
+        "material": "chrome-tanned-leather",
+        "finish": "studded"
+      },
+      {
+        "object": "t-shirt",
+        "form": "Cotton T-shirt with a slogan and a tear at the neck",
+        "material": "jersey",
+        "finish": "screen-printed"
+      },
+      {
+        "object": "trousers",
+        "form": "Narrow tartan trousers with a bondage strap",
+        "material": "tartan",
+        "finish": "matte"
+      },
+      {
+        "object": "jeans",
+        "form": "Narrow jeans with rips and pins",
+        "material": "denim",
+        "finish": "distressed"
+      },
+      {
+        "object": "skirt",
+        "form": "Short tight PVC skirt with a zip",
+        "material": "pvc-leathercloth",
+        "finish": "patent-lacquered"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1977 London punk fashion",
+      "ripped T-shirt with safety pins",
+      "studded black leather biker jacket",
+      "red tartan bondage trousers",
+      "slogan screen print",
+      "chains and zips",
+      "heavy black boots",
+      "PVC skirt",
+      "torn and pinned",
+      "hard flash photograph",
+      "gritty street"
+    ],
+    "negative": [
+      "silk",
+      "pastel",
+      "floral",
+      "couture finish",
+      "luxury logo",
+      "clean pressed suit"
+    ],
+    "canonical_works": [
+      {
+        "work": "Destroy shirt",
+        "maker": "Vivienne Westwood and Malcolm McLaren",
+        "year": 1977
+      },
+      {
+        "work": "Bondage trousers",
+        "maker": "Vivienne Westwood and Malcolm McLaren",
+        "year": 1976
+      },
+      {
+        "work": "God Save the Queen T-shirt",
+        "maker": "Vivienne Westwood, Malcolm McLaren and Jamie Reid",
+        "year": 1977
+      },
+      {
+        "work": "Seditionaries collection",
+        "maker": "Vivienne Westwood and Malcolm McLaren",
+        "year": 1977
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Bondage suit Vivienne westwood in Bruce of Kinneard tartan",
+      "kind": "image",
+      "maker": "Vivienne Westwood",
+      "credit": "Mx Lucy",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bondage_suit_Vivienne_westwood_in_Bruce_of_Kinneard_tartan.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Bondage_suit_Vivienne_westwood_in_Bruce_of_Kinneard_tartan.jpg/960px-Bondage_suit_Vivienne_westwood_in_Bruce_of_Kinneard_tartan.jpg"
+    },
+    {
+      "title": "Sex Pistols in Paradiso",
+      "kind": "image",
+      "credit": "Photograph: Koen Suyk. In: Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Ned",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sex_Pistols_in_Paradiso.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sex_Pistols_in_Paradiso.jpg/960px-Sex_Pistols_in_Paradiso.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [],
+    "rebelled_against": [
+      "hippie-bohemian-dress",
+      "mod-and-mini"
+    ],
+    "hybridized_with": [
+      "english-bespoke-tailoring"
+    ],
+    "echoes": [
+      "punk-zine",
+      "xerox-zine"
+    ]
+  },
+  "emotion": {
+    "target_response": "A jolt of anger and speed: the viewer sees a hard, damaged and defiant look that wants to be noticed.",
+    "keywords": [
+      "defiant",
+      "raw",
+      "aggressive",
+      "rebellious",
+      "diy",
+      "loud"
+    ],
+    "brand_archetypes": [
+      "outlaw",
+      "jester"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "punk fashion",
+      "1970s punk",
+      "bondage trousers",
+      "safety pin",
+      "studded leather jacket",
+      "tartan punk",
+      "seditionaries",
+      "diy fashion",
+      "ripped t-shirt"
+    ],
+    "use_cases": [
+      "a costume brief for a 1970s punk film",
+      "a punk-inspired fashion image prompt",
+      "a stage costume for a rock show",
+      "a study note on subculture dress"
+    ],
+    "avoid_when": [
+      "the brief wants a refined, formal or luxury look",
+      "the brief wants a soft, romantic or natural dress",
+      "the brief needs a corporate uniform"
+    ],
+    "modifiers": [
+      {
+        "request": "more tailored",
+        "toward": "english-bespoke-tailoring",
+        "how": "Keep the tartan and the narrow cut, cut it clean in wool, and drop the tears and the pins."
+      },
+      {
+        "request": "more street, less anger",
+        "toward": "streetwear",
+        "how": "Keep the screen print and denim, drop the chains and the studs, and wear a hoodie."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Punk fashion",
+      "url": "https://en.wikipedia.org/wiki/Punk_fashion"
+    },
+    {
+      "title": "Wikipedia: Vivienne Westwood",
+      "url": "https://en.wikipedia.org/wiki/Vivienne_Westwood"
+    },
+    {
+      "title": "Wikipedia: Bondage trousers",
+      "url": "https://en.wikipedia.org/wiki/Bondage_trousers"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.5,
+      "min": 0.1,
+      "max": 0.9
+    },
+    "proportion_scale": {
+      "default": 0.6,
+      "min": 0.3,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 25,
+      "min": 2,
+      "max": 90
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "steel",
+      "options": [
+        "steel",
+        "silver",
+        "chrome",
+        "black",
+        "brass",
+        "none"
+      ]
+    }
+  }
+}

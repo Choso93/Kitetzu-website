@@ -1,0 +1,354 @@
+{
+  
+  "id": "malletier-luggage",
+  "domain": "fashion",
+  "name": "Malletier luggage",
+  "aliases": [
+    "Trunk-maker's luggage",
+    "Flat-topped travel trunk"
+  ],
+  "era_id": "victorian-dress",
+  "branch": "accessories",
+  "time_period": {
+    "start": 1854,
+    "end": 1939,
+    "label": "1854–1939"
+  },
+  "region": "Paris, France",
+  "summary": "The travel trunks of the French malletier. A light wooden frame carries coated canvas or leather, bound with brass and fitted to its use. The flat lid stacks in a ship's hold or on a train.",
+  "philosophy": {
+    "core_thesis": "A trunk is a small room that a traveller trusts, and each part of it serves a use.",
+    "design_principles": [
+      "Make the lid flat, so that trunks stack 3 high in a hold or a luggage van.",
+      "Build the frame of poplar wood, 8 to 12 mm thick, light and strong.",
+      "Cover the frame in canvas coated with grey lacquer, so that it sheds rain.",
+      "Bind the edges and corners with brass and secure them with 4 to 6 mm nails.",
+      "Fit a tumbler lock and two or four latches in brass.",
+      "Fit the inside to the use: a wardrobe trunk with rails, a bed trunk, a hat trunk, a tray for linen.",
+      "Line the inside with striped linen cloth, and add initials by hand.",
+      "Repeat a stripe, a check or a monogram on the canvas, so that a porter knows the trunk at a glance."
+    ],
+    "anti_patterns": [
+      "A soft bag with a zip",
+      "Moulded plastic shells",
+      "A round, domed lid that cannot stack",
+      "Chrome hardware",
+      "Bright nylon covers"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 3,
+    "structure": 5,
+    "luxury": 5,
+    "technicality": 3,
+    "chromatic_intensity": 2
+  },
+  "silhouette": {
+    "shape": "A rigid box with a flat lid, square corners and a small handle at each end.",
+    "line": "A straight edge bound in brass, with the lid line at about one third of the height.",
+    "fit": "The trunk is not carried far: porters lift it by its side handles, and it travels flat on a cart or a ship's floor.",
+    "proportion": "Steamer trunk about 90 cm long, 50 cm wide and 35 cm high; wardrobe trunk up to 110 cm high.",
+    "rules": [
+      "Keep the top flat and the corners square, so that trunks stack.",
+      "Cover each corner and each edge in brass or in leather binding.",
+      "Divide the inside into trays, so that the owner packs without a heap.",
+      "Pad the lid and the base with canvas and a wooden slat frame to protect the content."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "canvas",
+      "vegetable-tanned-leather",
+      "brass",
+      "calfskin"
+    ],
+    "secondary": [
+      "linen-cloth",
+      "pressed-steel",
+      "sterling-silver",
+      "tortoiseshell",
+      "damask"
+    ],
+    "avoid": [
+      "abs-plastic",
+      "ballistic-nylon",
+      "ripstop-nylon",
+      "eva-foam"
+    ],
+    "rule": "Cover the frame in coated canvas or vegetable-tanned leather, bind it in brass, and line it with striped linen."
+  },
+  "construction": {
+    "methods": [
+      "poplar wood frame",
+      "canvas stretched and nailed on the frame",
+      "brass corners, edges and studs",
+      "tumbler lock fitted by hand",
+      "leather handles sewn on",
+      "fitted tray and lining"
+    ],
+    "closures": "A brass tumbler lock at the centre of the front, with two or four brass latches.",
+    "details": "Hand-painted initials, an owner's stripe on the edge, wooden slats on the lid, and a maker's label inside the lid."
+  },
+  "surface": {
+    "finishes": [
+      "coated",
+      "burnished",
+      "polished",
+      "gilded",
+      "matte",
+      "embroidered"
+    ],
+    "pattern": "Plain grey canvas in 1854; stripes from 1872; a check from 1888; a repeat monogram from 1896.",
+    "gloss": "Coated canvas at 10–20 GU; burnished leather at 20–35 GU; polished brass at 70–90 GU.",
+    "wear": "The style wants wear: canvas dims, leather darkens, brass dulls and the labels of ships and hotels pile up."
+  },
+  "palette": {
+    "strategy": "A neutral canvas ground with leather in a warm tone and brass at the edges; the stripe or the monogram is the only pattern.",
+    "colours": [
+      {
+        "name": "Trianon grey",
+        "hex": "#8D8C86",
+        "role": "coated canvas, 1854"
+      },
+      {
+        "name": "Cognac leather",
+        "hex": "#8A4B2A",
+        "role": "binding and handles"
+      },
+      {
+        "name": "Tan canvas",
+        "hex": "#C8A26B",
+        "role": "check and monogram ground"
+      },
+      {
+        "name": "Brass",
+        "hex": "#B08D3C",
+        "role": "hardware"
+      },
+      {
+        "name": "Ticking red",
+        "hex": "#B5342C",
+        "role": "stripe, 1872"
+      },
+      {
+        "name": "Linen lining",
+        "hex": "#D8CDB4",
+        "role": "inside"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "wood frame building",
+      "canvas coating",
+      "brass hardware riveting",
+      "hand fitting of trays",
+      "hand-painted initials"
+    ],
+    "scale": "A workshop made each trunk to the order of the traveller, with the fit of its inside set for a use. The Asnières workshop opened in 1859.",
+    "signs": "Nail heads in neat rows, a hand-fitted lock and a tray that fits the box to the millimetre."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "trunk",
+        "form": "Flat-topped trunk in grey coated canvas with wooden slats",
+        "material": "canvas",
+        "finish": "coated"
+      },
+      {
+        "object": "trunk",
+        "form": "Leather steamer trunk bound in brass",
+        "material": "vegetable-tanned-leather",
+        "finish": "burnished"
+      },
+      {
+        "object": "handbag",
+        "form": "Travel bag in calfskin with a brass lock",
+        "material": "calfskin",
+        "finish": "burnished"
+      },
+      {
+        "object": "trunk",
+        "form": "Brass hardware set: corners, tumbler lock and latches",
+        "material": "brass",
+        "finish": "polished"
+      },
+      {
+        "object": "wallet",
+        "form": "Travel wallet in calfskin with a lined interior",
+        "material": "calfskin",
+        "finish": "matte"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "19th century malletier trunk",
+      "flat-topped travel trunk",
+      "coated canvas",
+      "brass corners and tumbler lock",
+      "striped linen lining",
+      "steamer trunk",
+      "cognac leather binding",
+      "hand-painted initials",
+      "travel labels on a trunk",
+      "museum photograph, soft light"
+    ],
+    "negative": [
+      "hard plastic suitcase",
+      "zip and wheels",
+      "chrome",
+      "nylon duffel",
+      "logo print on every surface"
+    ],
+    "canonical_works": [
+      {
+        "work": "Flat-topped Trianon canvas trunk",
+        "maker": "Louis Vuitton",
+        "year": 1854
+      },
+      {
+        "work": "Wardrobe trunk",
+        "maker": "Louis Vuitton",
+        "year": 1875
+      },
+      {
+        "work": "Damier canvas",
+        "maker": "Louis Vuitton",
+        "year": 1888
+      },
+      {
+        "work": "Monogram canvas",
+        "maker": "Georges Vuitton",
+        "year": 1896
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "LV Steamer Trunk.jpg",
+      "kind": "image",
+      "credit": "Louisvuittontrunks",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:LV_Steamer_Trunk.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/LV_Steamer_Trunk.jpg/960px-LV_Steamer_Trunk.jpg"
+    },
+    {
+      "title": "Catalogue-malle-lit 1892.jpg",
+      "kind": "image",
+      "credit": "Unknown authorUnknown author",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Catalogue-malle-lit_1892.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Catalogue-malle-lit_1892.jpg/960px-Catalogue-malle-lit_1892.jpg"
+    },
+    {
+      "title": "Malle Vuitton-1923.jpg",
+      "kind": "image",
+      "credit": "unknown (no credits)",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Malle_Vuitton-1923.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Malle_Vuitton-1923.jpg/960px-Malle_Vuitton-1923.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [],
+    "rebelled_against": [],
+    "hybridized_with": [],
+    "echoes": [
+      "victorian-manufacture",
+      "victorian-trademark"
+    ]
+  },
+  "emotion": {
+    "target_response": "A sense of trust and of travel at a grand scale: the trunk looks as if it will outlive the journey.",
+    "keywords": [
+      "sturdy",
+      "refined",
+      "travelled",
+      "crafted",
+      "enduring"
+    ],
+    "brand_archetypes": [
+      "explorer",
+      "ruler"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "trunk",
+      "malletier",
+      "steamer trunk",
+      "coated canvas luggage",
+      "travel trunk",
+      "vintage luggage",
+      "wardrobe trunk",
+      "brass corners"
+    ],
+    "use_cases": [
+      "a costume prop for a period film",
+      "a luggage design brief with a heritage look",
+      "a museum label for a travel trunk",
+      "a travel shop window"
+    ],
+    "avoid_when": [
+      "the brief is soft, light or wheeled luggage",
+      "the brief wants a bright, young bag"
+    ],
+    "modifiers": [
+      {
+        "request": "a handbag, not a trunk",
+        "toward": "logomania",
+        "how": "Shrink the trunk to a tote, keep the coated canvas and repeat the monogram across the whole surface."
+      },
+      {
+        "request": "lighter, for a lady",
+        "toward": "ladylike-handbag",
+        "how": "Replace the canvas with calfskin, keep the brass lock and add a short top handle."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Louis Vuitton",
+      "url": "https://en.wikipedia.org/wiki/Louis_Vuitton_(brand)"
+    },
+    {
+      "title": "Wikipedia: Trunk (luggage)",
+      "url": "https://en.wikipedia.org/wiki/Trunk_(luggage)"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.3,
+      "min": 0.1,
+      "max": 0.7,
+      "note": "A plain grey trunk is the base; stripes and a monogram add pattern."
+    },
+    "proportion_scale": {
+      "default": 0.6,
+      "min": 0.3,
+      "max": 1.0
+    },
+    "surface_gloss": {
+      "default": 20,
+      "min": 5,
+      "max": 90
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "brass",
+      "options": [
+        "brass",
+        "yellow-gold",
+        "steel",
+        "silver",
+        "none"
+      ]
+    }
+  }
+}

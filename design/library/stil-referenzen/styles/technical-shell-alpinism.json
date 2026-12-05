@@ -1,0 +1,344 @@
+{
+  
+  "id": "technical-shell-alpinism",
+  "domain": "fashion",
+  "name": "Technical shell alpinism",
+  "aliases": [
+    "Hardshell alpine wear",
+    "Membrane shell",
+    "Gore-Tex era alpine kit"
+  ],
+  "era_id": "youthquake",
+  "branch": "outdoor",
+  "time_period": {
+    "start": 1976,
+    "end": null,
+    "label": "1976–now"
+  },
+  "region": "United States, the Alps and the Himalaya",
+  "summary": "The alpine kit built around a waterproof, breathable membrane shell with taped seams, over a fleece mid layer. A synthetic base, made for speed and low weight.",
+  "philosophy": {
+    "core_thesis": "A shell must stop rain and let sweat out. A membrane with pores that block water and pass vapour, seams that are sealed, and a cut that moves with the climber.",
+    "design_principles": [
+      "Laminate a membrane with pores of about 0.2 micron between two nylon layers.",
+      "Tape every seam with a heat-sealed strip, so that water cannot pass the needle holes.",
+      "Weigh a full hard shell at 400 to 600 g, and a light shell at 250 g or less.",
+      "Cut the hood to fit over a helmet and move with the head.",
+      "Add a water-resistant zip with a storm flap on the front and a vent zip under the arm.",
+      "Cut the arm with an articulated elbow and a long back, so that the hem stays down when the arm is up.",
+      "Wear a base layer, a fleece and the shell, and no cotton."
+    ],
+    "anti_patterns": [
+      "Cotton next to the skin that holds sweat",
+      "Seams without tape that leak",
+      "A heavy, stiff shell that blocks the arm",
+      "A hood too small for a helmet",
+      "A shell with no vent for body heat"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 1,
+    "structure": 3,
+    "luxury": 3,
+    "technicality": 5,
+    "chromatic_intensity": 5
+  },
+  "silhouette": {
+    "shape": "A close, articulated hooded shell with a long back, sealed zips and a snug cuff, worn over a fleece.",
+    "line": "A sculpted shoulder and arm that follow a reach, and a longer back hem that drops below the seat.",
+    "fit": "Trim, with room for a mid layer and a harness; the articulation lets the arm rise without a lift of the hem.",
+    "proportion": "Jacket to the hip, longer at the back; roughly 1 to 1.2 chest to hip over the layers.",
+    "rules": [
+      "Make the hood adjustable at three points, to fit a helmet.",
+      "Tape each seam and seal each zip against rain.",
+      "Add a pit zip for vents and a chest pocket above the harness line.",
+      "Cut the hem long at the back, with a drawcord at each side.",
+      "Fit a stiff peak to the hood for rain and snow."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "eptfe-laminate",
+      "ripstop-nylon",
+      "polar-fleece"
+    ],
+    "secondary": [
+      "ballistic-nylon",
+      "synthetic-insulation",
+      "goose-down",
+      "aluminium",
+      "eva-foam"
+    ],
+    "avoid": [
+      "tweed",
+      "waxed-cotton",
+      "velvet",
+      "satin",
+      "denim",
+      "harris-tweed"
+    ],
+    "rule": "Choose a laminated membrane shell of nylon, a fleece for the mid layer and ripstop for the light parts, and use no cotton. The whole kit must dry fast."
+  },
+  "construction": {
+    "methods": [
+      "three-layer laminate of face, membrane and liner",
+      "heat-taped seams",
+      "articulated elbow and sleeve",
+      "adjustable helmet hood with a peak",
+      "sealed zips with a storm flap",
+      "pit zips for vents"
+    ],
+    "closures": "A water-resistant coil zip with a storm flap, a hook-and-loop cuff and a drawcord at the hem and the hood.",
+    "details": "A helmet hood with a peak, a chest pocket above the harness, pit zips, a long back hem and a taped seam at each join."
+  },
+  "surface": {
+    "finishes": [
+      "seam-taped",
+      "water-repellent",
+      "matte",
+      "napped",
+      "synthetic-dyed"
+    ],
+    "pattern": "Colour blocks on the shoulder and the hood; no print.",
+    "gloss": "The face fabric at 10–30 GU; fleece at 1–3 GU.",
+    "wear": "The water-repellent finish fades at the shoulder and the cuff; the wearer washes and heats the shell to bring it back."
+  },
+  "palette": {
+    "strategy": "Bright primary shells for rescue and for photographs, over dark fleece and base layers.",
+    "colours": [
+      {
+        "name": "Summit red",
+        "hex": "#C8261E",
+        "role": "shell"
+      },
+      {
+        "name": "Cobalt blue",
+        "hex": "#1B4FA0",
+        "role": "shell"
+      },
+      {
+        "name": "Alpine yellow",
+        "hex": "#F0C21A",
+        "role": "shell"
+      },
+      {
+        "name": "Slate",
+        "hex": "#3B4048",
+        "role": "fleece"
+      },
+      {
+        "name": "Black",
+        "hex": "#141416",
+        "role": "trouser"
+      },
+      {
+        "name": "Snow white",
+        "hex": "#F0F2F2",
+        "role": "accent"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "lamination of the membrane to the face cloth",
+      "pattern cutting with articulation",
+      "sewing of the seams",
+      "heat-taping of the seams",
+      "tests in a rain tower"
+    ],
+    "scale": "Made in factories to a tested spec; each shell goes through a rain test and a seam check.",
+    "signs": "A taped seam, a helmet hood with a peak, a pit zip, a long back hem and a sealed coil zip."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "shell-jacket",
+        "form": "Three-layer hardshell with a helmet hood and taped seams",
+        "material": "eptfe-laminate",
+        "finish": "seam-taped"
+      },
+      {
+        "object": "fleece-jacket",
+        "form": "Mid-layer fleece jacket with a high collar",
+        "material": "polar-fleece",
+        "finish": "napped"
+      },
+      {
+        "object": "anorak",
+        "form": "Light pullover shell for the approach",
+        "material": "ripstop-nylon",
+        "finish": "water-repellent"
+      },
+      {
+        "object": "down-jacket",
+        "form": "Belay jacket with a hood and a ripstop shell",
+        "material": "ripstop-nylon",
+        "finish": "quilted"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1980s alpine shell",
+      "waterproof breathable jacket",
+      "taped seams",
+      "helmet hood with a peak",
+      "pit zips",
+      "articulated sleeve",
+      "fleece mid layer",
+      "red shell on a glacier",
+      "hard blue-white light",
+      "expedition photograph"
+    ],
+    "negative": [
+      "cotton",
+      "tweed",
+      "fur",
+      "logo clutter",
+      "skinny fit",
+      "formal wear",
+      "denim"
+    ],
+    "canonical_works": [
+      {
+        "work": "First Gore-Tex laminated shell garments",
+        "maker": "W. L. Gore and Associates",
+        "year": 1976
+      },
+      {
+        "work": "Polartec fleece",
+        "maker": "Malden Mills",
+        "year": 1981
+      },
+      {
+        "work": "Synchilla fleece jacket",
+        "maker": "Patagonia",
+        "year": 1985
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Water drops on a shell jacket with taped seam",
+      "kind": "image",
+      "credit": "Wikimedia Commons contributors",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Water_repellent_shell_layer_jacket.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Water_repellent_shell_layer_jacket.jpg/960px-Water_repellent_shell_layer_jacket.jpg"
+    },
+    {
+      "title": "Waterproof breathable membrane garments",
+      "kind": "image",
+      "credit": "Wikimedia Commons contributors",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:GORE-TEX_produits.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/GORE-TEX_produits.JPG/960px-GORE-TEX_produits.JPG"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "nordic-functional-outdoor"
+    ],
+    "rebelled_against": [
+      "country-sporting-tweed"
+    ],
+    "hybridized_with": [],
+    "echoes": [
+      "high-tech-architecture"
+    ]
+  },
+  "emotion": {
+    "target_response": "A sense of speed, precision and control over the weather: the wearer looks ready for hard use.",
+    "keywords": [
+      "precise",
+      "engineered",
+      "fast",
+      "protective",
+      "bright"
+    ],
+    "brand_archetypes": [
+      "explorer",
+      "hero"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "gore-tex",
+      "hardshell",
+      "waterproof breathable jacket",
+      "alpine shell",
+      "taped seams",
+      "technical outerwear",
+      "helmet hood"
+    ],
+    "use_cases": [
+      "a product brief for a hardshell jacket",
+      "an image prompt for an alpine scene",
+      "a costume brief for a 1980s climbing film",
+      "a study note on membrane cloth"
+    ],
+    "avoid_when": [
+      "the brief is a heritage, waxed jacket",
+      "the brief is formal dress",
+      "the brief is warm, soft wool dress"
+    ],
+    "modifiers": [
+      {
+        "request": "blacker, for the city",
+        "toward": "techwear",
+        "how": "Dye the shell black, add more pockets and straps, and cut a wider, clean line."
+      },
+      {
+        "request": "softer, for walks",
+        "toward": "gorpcore",
+        "how": "Swap the helmet hood for a plain one, add a fleece and bright colour blocks."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Gore-Tex",
+      "url": "https://en.wikipedia.org/wiki/Gore-Tex"
+    },
+    {
+      "title": "Wikipedia: W. L. Gore and Associates",
+      "url": "https://en.wikipedia.org/wiki/W._L._Gore_and_Associates"
+    },
+    {
+      "title": "Wikipedia: Waterproof fabric",
+      "url": "https://en.wikipedia.org/wiki/Waterproof_fabric"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.05,
+      "min": 0,
+      "max": 0.3,
+      "note": "Colour blocks on the shoulder and the hood; the shell carries no other ornament."
+    },
+    "proportion_scale": {
+      "default": 0.7,
+      "min": 0.4,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 25,
+      "min": 5,
+      "max": 70
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "black",
+      "options": [
+        "black",
+        "silver",
+        "steel",
+        "none"
+      ]
+    }
+  }
+}

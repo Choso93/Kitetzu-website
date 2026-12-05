@@ -1,0 +1,348 @@
+{
+  
+  "id": "bandeau-brassiere",
+  "domain": "fashion",
+  "name": "Bandeau Brassiere",
+  "aliases": [
+    "Backless brassière",
+    "Flapper bandeau",
+    "Early brassiere"
+  ],
+  "era_id": "belle-epoque-and-war",
+  "branch": "underwear",
+  "time_period": {
+    "start": 1914,
+    "end": 1929,
+    "label": "1914–1929"
+  },
+  "region": "New York and Paris",
+  "summary": "The first modern brassiere: a light, unboned band or two cups of silk, cotton and lace, tied at the back. It replaced the corset above the waist and then flattened the bust for the 1920s dress.",
+  "philosophy": {
+    "core_thesis": "The body needs a light band, not a cage: a soft brassiere carries the bust and leaves the waist free for the new, loose dress.",
+    "design_principles": [
+      "Make the brassiere of two small panels joined at the centre front by a short strip.",
+      "Leave out all bone and steel; hold the shape with the cut and with a tape.",
+      "Tie or hook the band at the back, and set it low enough to leave the back bare.",
+      "Cut the band 12 to 20 cm deep, so that it covers the bust and no more.",
+      "Make the body in fine cotton, silk or crêpe de Chine, and trim the edge with lace.",
+      "Fasten the straps with narrow ribbon, tied at the shoulder.",
+      "From 1920, cut the band flat to press the bust level with the chest."
+    ],
+    "anti_patterns": [
+      "A long boned corset with a busk",
+      "Cups of nylon or elastic stretch cloth",
+      "A wired, padded cup of the later twentieth century",
+      "A high, pointed bust",
+      "Heavy cotton coutil"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 2,
+    "structure": 2,
+    "luxury": 3,
+    "technicality": 2,
+    "chromatic_intensity": 2
+  },
+  "silhouette": {
+    "shape": "A short, flat band across the chest, with narrow straps, over a plain, straight torso.",
+    "line": "A level line across the chest; there is no waist and no bust point.",
+    "fit": "Light and close at the chest; the tape at the back is adjustable.",
+    "proportion": "Band 12 to 20 cm deep; straps 1 to 2 cm wide; centre front 4 to 8 cm.",
+    "rules": [
+      "Cut two panels, and join them at the centre front with a short seam.",
+      "Add an elastic or a plain tape at the back and tie it at the side.",
+      "Edge the top and the bottom with a narrow lace or a bias strip.",
+      "Keep the back low, to fit the dress with a bare back.",
+      "Wear it with a chemise or a loose slip, and no corset."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "cambric",
+      "crepe-de-chine",
+      "satin"
+    ],
+    "secondary": [
+      "machine-lace",
+      "elastic-webbing",
+      "muslin",
+      "silk-twill",
+      "jersey",
+      "poplin",
+      "frame-knit-hosiery"
+    ],
+    "avoid": [
+      "spandex-jersey",
+      "powernet",
+      "nylon-tricot",
+      "spring-steel",
+      "whalebone"
+    ],
+    "rule": "Use light, soft cloth of cotton and silk, trim it with lace, and keep it free of bone and steel."
+  },
+  "construction": {
+    "methods": [
+      "two panels cut from a rectangle",
+      "centre front seam",
+      "narrow tape at the back",
+      "bias-cut strip edges",
+      "ribbon straps tied at the shoulder",
+      "lace trim at the top"
+    ],
+    "closures": "A tie or a hook at the back, and ribbon straps; later versions use a small metal hook and eye.",
+    "details": "A narrow lace at the top edge, a small ribbon rose at the centre, and elastic at the back in the late 1920s."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "glazed",
+      "embroidered",
+      "mercerised"
+    ],
+    "pattern": "Plain white, ivory or blush; for evening, lace or small embroidery along the edge.",
+    "gloss": "Cotton and crêpe de Chine at 3–10 GU; satin at 30–55 GU.",
+    "wear": "A washed brassiere softens and loses its colour; the tape at the back stretches first."
+  },
+  "palette": {
+    "strategy": "White, ivory and blush pink, with a few pale tints; the garment stays under the dress and shows no colour.",
+    "colours": [
+      {
+        "name": "Ivory",
+        "hex": "#F0E8D8",
+        "role": "cotton and silk"
+      },
+      {
+        "name": "Blush pink",
+        "hex": "#EBC8C4",
+        "role": "silk and crêpe de Chine"
+      },
+      {
+        "name": "Peach",
+        "hex": "#F1CFB5",
+        "role": "satin"
+      },
+      {
+        "name": "Pale lilac",
+        "hex": "#D5C6DA",
+        "role": "evening brassiere"
+      },
+      {
+        "name": "Ecru lace",
+        "hex": "#E4D8C0",
+        "role": "trim"
+      },
+      {
+        "name": "Black",
+        "hex": "#222124",
+        "role": "evening lace"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "paper pattern cut in few sizes",
+      "panels sewn on a machine",
+      "bias strips cut and sewn at the edge",
+      "lace sewn on by hand",
+      "tape and ribbon fitted at the back"
+    ],
+    "scale": "Made at home from two handkerchiefs and a ribbon. Sold in shops from the 1910s. Made in a factory in standard cup sizes from the 1920s.",
+    "signs": "A short band with no bone, a seam at the centre front, a tape at the back, and a narrow lace at the edge."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "brassiere",
+        "form": "Backless brassiere of two handkerchiefs joined with ribbon",
+        "material": "cambric",
+        "finish": "matte"
+      },
+      {
+        "object": "brassiere",
+        "form": "Flat bandeau of crêpe de Chine with a lace edge",
+        "material": "crepe-de-chine",
+        "finish": "matte"
+      },
+      {
+        "object": "brassiere",
+        "form": "Evening brassiere of satin with a lace top",
+        "material": "satin",
+        "finish": "embroidered"
+      },
+      {
+        "object": "slip",
+        "form": "Step-in chemise of crêpe de Chine",
+        "material": "crepe-de-chine",
+        "finish": "mercerised"
+      },
+      {
+        "object": "stockings",
+        "form": "Knitted silk stockings rolled at the knee",
+        "material": "frame-knit-hosiery",
+        "finish": "matte"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1920s bandeau",
+      "backless brassiere",
+      "silk and lace",
+      "soft unboned band",
+      "handkerchief brassiere",
+      "flapper underwear",
+      "museum garment on a stand",
+      "crêpe de Chine",
+      "ribbon straps",
+      "blush pink",
+      "period illustration"
+    ],
+    "negative": [
+      "wired padded bra",
+      "nylon",
+      "stretch",
+      "corset with busk",
+      "modern lingerie",
+      "neon colour"
+    ],
+    "canonical_works": [
+      {
+        "work": "Backless brassiere, patent 1,115,674",
+        "maker": "Mary Phelps Jacob",
+        "year": 1914
+      },
+      {
+        "work": "Corselet-gorge",
+        "maker": "Herminie Cadolle",
+        "year": 1889
+      },
+      {
+        "work": "Maidenform brassiere",
+        "maker": "Ida Rosenthal and Enid Bissett",
+        "year": 1922
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Bandeau brassière in cotton brocade and lace, 1920s to 1930s",
+      "kind": "image",
+      "credit": "Auckland Museum, Bendon and Berlei collection",
+      "licence": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bandeau_bra_(AM_2000.93.155-1).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bandeau_bra_%28AM_2000.93.155-1%29.jpg/960px-Bandeau_bra_%28AM_2000.93.155-1%29.jpg",
+      "maker": "Berlei"
+    },
+    {
+      "title": "Black satin bandeau brassière, 1920s",
+      "kind": "image",
+      "credit": "Auckland Museum, Bendon and Berlei collection",
+      "licence": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Brassiere_(AM_2000.93.126-7).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Brassiere_%28AM_2000.93.126-7%29.jpg/960px-Brassiere_%28AM_2000.93.126-7%29.jpg",
+      "maker": "Berlei",
+      "year": 1925
+    }
+  ],
+  "lineage": {
+    "evolved_from": [],
+    "rebelled_against": [
+      "straight-front-corset"
+    ],
+    "hybridized_with": [],
+    "echoes": []
+  },
+  "emotion": {
+    "target_response": "A sense of ease and freedom: a light body, a flat line and no cage under the dress.",
+    "keywords": [
+      "light",
+      "free",
+      "modern",
+      "simple",
+      "soft"
+    ],
+    "brand_archetypes": [
+      "explorer",
+      "innocent"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "bandeau",
+      "bandeau brassiere",
+      "1920s brassiere",
+      "backless brassiere",
+      "flapper underwear",
+      "early bra",
+      "handkerchief bra",
+      "1914 patent bra"
+    ],
+    "use_cases": [
+      "a 1920s costume brief",
+      "a museum label or object study",
+      "a history of the brassiere",
+      "a period-correct fashion image prompt"
+    ],
+    "avoid_when": [
+      "the brief wants a pointed, wired 1950s bra",
+      "the brief wants a boned corset",
+      "the brief is modern lingerie"
+    ],
+    "modifiers": [
+      {
+        "request": "firmer, with a waist",
+        "toward": "straight-front-corset",
+        "how": "Add a long busk, spring-steel bones and a laced back; keep the low bust line."
+      },
+      {
+        "request": "with the flapper dress",
+        "toward": "garconne-flapper-dress",
+        "how": "Flatten the bust with the band, and drop the waist to the hip line."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Brassière",
+      "url": "https://en.wikipedia.org/wiki/Brassi%C3%A8re"
+    },
+    {
+      "title": "Wikipedia: Caresse Crosby",
+      "url": "https://en.wikipedia.org/wiki/Caresse_Crosby"
+    },
+    {
+      "title": "Wikipedia: Maidenform",
+      "url": "https://en.wikipedia.org/wiki/Maidenform"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.2,
+      "min": 0,
+      "max": 0.6,
+      "note": "Day bandeaux are plain; evening ones carry lace."
+    },
+    "proportion_scale": {
+      "default": 0.5,
+      "min": 0.2,
+      "max": 0.8
+    },
+    "surface_gloss": {
+      "default": 8,
+      "min": 3,
+      "max": 55
+    },
+    "era_blend": {
+      "default": 0.15,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none",
+        "silver"
+      ]
+    }
+  }
+}

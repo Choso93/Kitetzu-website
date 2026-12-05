@@ -1,0 +1,379 @@
+{
+  
+  "id": "art-deco-jewellery",
+  "domain": "fashion",
+  "name": "Art Deco Jewellery",
+  "aliases": [
+    "Jazz Age jewellery",
+    "Moderne jewellery",
+    "Tutti Frutti jewellery"
+  ],
+  "era_id": "interwar-modern",
+  "branch": "jewellery",
+  "time_period": {
+    "start": 1925,
+    "end": 1939,
+    "label": "1925–1939"
+  },
+  "region": "Paris and New York",
+  "summary": "Hard, bright geometry in platinum. The stones are diamonds in baguette and square cuts, black onyx, rock crystal and carved coloured stones, set in strips, fans and sunbursts. It was shown at Paris in 1925.",
+  "philosophy": {
+    "core_thesis": "A jewel is a machine-age design: a hard, flat pattern of line, angle and contrast in white metal and stones.",
+    "design_principles": [
+      "Build the design from straight lines, circles and angles, in a symmetrical pattern.",
+      "Contrast white and black: diamonds and platinum beside black onyx or black enamel.",
+      "Cut stones in sharp shapes: baguette, square, triangle and calibre, and set them flat in rows.",
+      "Use platinum or white gold for the frame, with the claws hidden and the lines as thin as a thread.",
+      "Add one strong colour in a carved stone: emerald, ruby or sapphire carved as a leaf, a fruit or a flower (the Tutti Frutti style).",
+      "Take forms from the machine, from Egypt, from India and from Cubism: a fan, a sunburst, a stepped skyline.",
+      "Make the piece as a strip, a clip or a bracelet that moves, with a flat front and a hinge.",
+      "Set stones with no visible metal, in the mystery setting, so that the stones look like one surface."
+    ],
+    "anti_patterns": [
+      "Flowing whiplash curves",
+      "Soft pastel enamel and wire tendrils",
+      "Hammered, hand-marked silver",
+      "Foil-backed paste",
+      "Heavy yellow gold bulk",
+      "Pearl-and-bow lace of 1905"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 3,
+    "structure": 5,
+    "luxury": 5,
+    "technicality": 5,
+    "chromatic_intensity": 4
+  },
+  "silhouette": {
+    "shape": "A flat, geometric jewel: a strap bracelet, a double clip brooch, a long drop earring or a ring with a large central stone.",
+    "line": "Straight and symmetrical, in steps, fans and circles, with sharp corners.",
+    "fit": "A strap bracelet lies flat on the wrist, a clip sits on the dress at the hip, a long earring hangs below the bobbed hair.",
+    "proportion": "A strap bracelet is 2 to 4 cm wide. A double clip is 6 to 8 cm wide. A long drop earring is 5 to 8 cm long.",
+    "rules": [
+      "Set baguette diamonds in rows of three, five or seven, with a black onyx band between them.",
+      "Fit a strap bracelet from many flat links that lie close to the wrist.",
+      "Wear a long earring with a geometric drop over a bobbed haircut.",
+      "Pin a double clip at the hip or the lapel, and join the two halves as a brooch."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "platinum",
+      "diamond",
+      "onyx",
+      "coloured-gemstone",
+      "white-gold",
+      "vitreous-enamel"
+    ],
+    "secondary": [
+      "rock-crystal",
+      "natural-pearl",
+      "cultured-pearl",
+      "synthetic-sapphire",
+      "yellow-gold",
+      "bakelite",
+      "chrome-plate"
+    ],
+    "avoid": [
+      "horn",
+      "copper",
+      "cut-steel",
+      "human-hair",
+      "pinchbeck",
+      "jet"
+    ],
+    "rule": "Use platinum for the frame, and set white stones against black onyx or black enamel, with one carved colour as an accent."
+  },
+  "construction": {
+    "methods": [
+      "platinum frame with hidden claws",
+      "baguette and calibre cut stones in rows",
+      "mystery setting with no visible metal",
+      "pierced and milgrained geometric work",
+      "black onyx and enamel bands",
+      "carved emerald, ruby and sapphire leaves"
+    ],
+    "closures": "A hidden box clasp on a bracelet and a collar; a double-pin clip on a brooch; a clip or a post on an earring.",
+    "details": "Stepped edges, fan and sunburst shapes, a black band, a carved coloured stone and a flat, polished face."
+  },
+  "surface": {
+    "finishes": [
+      "milgrained",
+      "polished",
+      "faceted",
+      "enamelled",
+      "rhodium-plated",
+      "engraved",
+      "cabochon"
+    ],
+    "pattern": "Geometric rows, fans, steps and sunbursts; a flat front with sharp edges.",
+    "gloss": "Very high: platinum and diamond at 90 to 100 GU, set against matte black onyx or enamel.",
+    "wear": "Platinum keeps its colour; onyx and enamel chip at the edge, and the mystery setting is hard to repair."
+  },
+  "palette": {
+    "strategy": "Black and white as the base, with one strong jewel colour in a carved stone.",
+    "colours": [
+      {
+        "name": "Platinum white",
+        "hex": "#E3E5E8",
+        "role": "frame"
+      },
+      {
+        "name": "Diamond clear",
+        "hex": "#F6F8FB",
+        "role": "stone"
+      },
+      {
+        "name": "Onyx black",
+        "hex": "#0F0F12",
+        "role": "contrast band"
+      },
+      {
+        "name": "Emerald green",
+        "hex": "#127A56",
+        "role": "carved stone"
+      },
+      {
+        "name": "Ruby red",
+        "hex": "#A3142B",
+        "role": "carved stone"
+      },
+      {
+        "name": "Sapphire blue",
+        "hex": "#1C3F94",
+        "role": "carved stone"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "platinum fabrication",
+      "baguette and calibre cutting",
+      "mystery setting",
+      "onyx and enamel inlay",
+      "stone carving of leaves and fruit"
+    ],
+    "scale": "The Paris houses and a few New York houses; each piece by a team of makers over weeks, in a small run.",
+    "signs": "Sharp geometry, symmetrical layout, flat polished surface, a black and white contrast and a hinged strap."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "bracelet",
+        "form": "Strap bracelet of baguette diamonds and onyx",
+        "material": "platinum",
+        "finish": "milgrained"
+      },
+      {
+        "object": "brooch",
+        "form": "Double clip brooch in geometric steps",
+        "material": "platinum",
+        "finish": "polished"
+      },
+      {
+        "object": "earrings",
+        "form": "Long drop earrings of diamond and onyx",
+        "material": "diamond",
+        "finish": "faceted"
+      },
+      {
+        "object": "ring",
+        "form": "Ring with a square emerald and baguette shoulders",
+        "material": "coloured-gemstone",
+        "finish": "faceted"
+      },
+      {
+        "object": "necklace",
+        "form": "Sautoir of onyx beads with a diamond tassel",
+        "material": "onyx",
+        "finish": "polished"
+      },
+      {
+        "object": "cufflinks",
+        "form": "Cufflinks in white gold with black enamel",
+        "material": "white-gold",
+        "finish": "enamelled"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "Art Deco jewellery",
+      "platinum and baguette diamond strap bracelet",
+      "black onyx and diamond contrast",
+      "geometric double clip brooch",
+      "Tutti Frutti carved gemstones",
+      "fan and sunburst forms",
+      "long drop earrings with bobbed hair",
+      "1925 Paris exposition",
+      "flat polished surface",
+      "jewellery catalogue photograph, hard light"
+    ],
+    "negative": [
+      "whiplash curve",
+      "hammered silver",
+      "pastel enamel",
+      "foil-backed paste",
+      "yellow gold bulk",
+      "hand-made wire tendrils"
+    ],
+    "canonical_works": [
+      {
+        "work": "Hindu necklace for Daisy Fellowes",
+        "maker": "Cartier",
+        "year": 1936
+      },
+      {
+        "work": "Mystery-set clip brooch",
+        "maker": "Van Cleef and Arpels",
+        "year": 1935
+      },
+      {
+        "work": "Jewels shown at the Exposition Internationale",
+        "maker": "Raymond Templier",
+        "year": 1925
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Art Deco bracelet (1925) Museum of Decorative Arts",
+      "kind": "image",
+      "year": 1925,
+      "credit": "SiefkinDR",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Art_Deco_bracelet_(1925)_Museum_of_Decorative_Arts.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Art_Deco_bracelet_%281925%29_Museum_of_Decorative_Arts.jpg/960px-Art_Deco_bracelet_%281925%29_Museum_of_Decorative_Arts.jpg"
+    },
+    {
+      "title": "Art Deco style jewelry, 1915-1930, designed by Paul Flato",
+      "kind": "image",
+      "maker": "Paul Flato",
+      "credit": "Daderot",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Art_Deco_style_jewelry,_1915-1930,_designed_by_Paul_Flato_-_National_Museum_of_American_History_-_DSC06240.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Art_Deco_style_jewelry%2C_1915-1930%2C_designed_by_Paul_Flato_-_National_Museum_of_American_History_-_DSC06240.JPG/960px-Art_Deco_style_jewelry%2C_1915-1930%2C_designed_by_Paul_Flato_-_National_Museum_of_American_History_-_DSC06240.JPG"
+    },
+    {
+      "title": "Semaphore Brooch by Gerard Sandoz",
+      "kind": "image",
+      "maker": "Gérard Sandoz",
+      "credit": "CoraDara",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Semaphore_Brooch_by_Gerard_Sandoz.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Semaphore_Brooch_by_Gerard_Sandoz.jpg/960px-Semaphore_Brooch_by_Gerard_Sandoz.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "garland-style-jewellery"
+    ],
+    "rebelled_against": [
+      "art-nouveau-jewellery"
+    ],
+    "hybridized_with": [
+      "garconne-flapper-dress"
+    ],
+    "echoes": [
+      "art-deco-product",
+      "art-deco-interior",
+      "art-deco-architecture"
+    ]
+  },
+  "emotion": {
+    "target_response": "A hard, bright and confident glitter: the viewer sees speed, order and wealth in a clean pattern.",
+    "keywords": [
+      "geometric",
+      "glamorous",
+      "sharp",
+      "modern",
+      "luxurious"
+    ],
+    "brand_archetypes": [
+      "ruler",
+      "creator"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "art deco jewellery",
+      "1920s jewellery",
+      "baguette diamond",
+      "onyx and diamond",
+      "strap bracelet",
+      "tutti frutti",
+      "jazz age jewels",
+      "geometric jewellery"
+    ],
+    "use_cases": [
+      "costume design for a 1920s or 1930s drama",
+      "a luxury jewellery brief with a graphic look",
+      "a museum label for an Exposition piece",
+      "an image prompt for a Jazz Age jewel"
+    ],
+    "avoid_when": [
+      "the brief wants flowing curves or hand-made silver",
+      "the brief wants a soft, romantic look"
+    ],
+    "modifiers": [
+      {
+        "request": "bolder, heavier, in gold",
+        "toward": "retro-cocktail-jewellery",
+        "how": "Swap platinum for yellow and rose gold, round the corners into curls and bows, and enlarge the coloured stones."
+      },
+      {
+        "request": "cheaper, brighter",
+        "toward": "costume-jewellery",
+        "how": "Swap platinum and diamonds for chrome, paste and Bakelite, and keep the geometry and the black and white contrast."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Art Deco",
+      "url": "https://en.wikipedia.org/wiki/Art_Deco"
+    },
+    {
+      "title": "Wikipedia: Raymond Templier",
+      "url": "https://en.wikipedia.org/wiki/Raymond_Templier"
+    },
+    {
+      "title": "Wikipedia: Mystery setting",
+      "url": "https://en.wikipedia.org/wiki/Mystery_setting"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.55,
+      "min": 0.3,
+      "max": 0.9,
+      "note": "The geometry gives the ornament; a plain strap sits at the low end."
+    },
+    "proportion_scale": {
+      "default": 0.6,
+      "min": 0.3,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 92,
+      "min": 60,
+      "max": 100
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "white-gold",
+      "options": [
+        "white-gold",
+        "silver",
+        "yellow-gold",
+        "black",
+        "none"
+      ]
+    }
+  }
+}

@@ -1,0 +1,346 @@
+{
+  
+  "id": "garland-style-jewellery",
+  "domain": "fashion",
+  "name": "Garland Style Jewellery",
+  "aliases": [
+    "Edwardian jewellery",
+    "Guirlande style",
+    "Belle epoque platinum jewellery"
+  ],
+  "era_id": "belle-epoque-and-war",
+  "branch": "jewellery",
+  "time_period": {
+    "start": 1901,
+    "end": 1914,
+    "label": "1901–1914"
+  },
+  "region": "Paris and London",
+  "summary": "The white jewel of the Edwardian court. It is platinum lace of garlands, bows, laurel and ribbon, set with diamonds and pearls, as light as a thread. The design follows the Louis XVI forms.",
+  "philosophy": {
+    "core_thesis": "A jewel is as light and as white as lace: platinum is so strong that the metal can almost disappear and leave only the stones.",
+    "design_principles": [
+      "Make the frame in platinum, so that thin claws and fine wire hold the stones with little metal.",
+      "Draw garlands, bows, laurel wreaths, ribbons and tassels from the Louis XVI ornament.",
+      "Pierce the metal into lace and edge it with a line of tiny beads, called milgrain.",
+      "Use white stones: diamonds and pearls, with a single black pearl or sapphire as a contrast.",
+      "Cut the stones in old cuts and set them in a pattern of 3 to 5 sizes within one piece.",
+      "Build a tiara or a dog collar from many small links so that it moves like fabric.",
+      "Make a long sautoir of pearls, 120 to 150 cm, with a tassel at the end.",
+      "Keep the back of each piece open and thin, so that it stays light on the dress."
+    ],
+    "anti_patterns": [
+      "Heavy yellow gold bulk",
+      "Flowing whiplash curves of 1900",
+      "Straight geometric lines and black onyx",
+      "Large coloured cabochon stones",
+      "Dark mourning jet",
+      "Chunky hand-hammered silver"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 4,
+    "structure": 4,
+    "luxury": 5,
+    "technicality": 5,
+    "chromatic_intensity": 1
+  },
+  "silhouette": {
+    "shape": "A light, pierced jewel in white metal: a garland tiara, a dog collar of pearls, a bow brooch or a long pearl sautoir.",
+    "line": "Curved and symmetrical, in bows, swags and wreaths, with fine edges.",
+    "fit": "A dog collar sits tight at the neck, a tiara sits on the front of the hair, a bow brooch sits on the bodice.",
+    "proportion": "A dog collar is 3 to 6 cm high and as thin as a ribbon. A tiara is 5 to 8 cm high. A sautoir is 120 to 150 cm long.",
+    "rules": [
+      "Fix a bow of diamonds at the centre of a pearl dog collar.",
+      "Set a tiara as a row of garlands, with a pearl drop in each loop.",
+      "Edge each platinum frame with milgrain beads.",
+      "Wear a long sautoir of pearls with a tassel of diamonds."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "platinum",
+      "diamond",
+      "natural-pearl",
+      "white-gold"
+    ],
+    "secondary": [
+      "sterling-silver",
+      "coloured-gemstone",
+      "synthetic-sapphire",
+      "vitreous-enamel",
+      "yellow-gold"
+    ],
+    "avoid": [
+      "jet",
+      "copper",
+      "horn",
+      "bakelite",
+      "paste",
+      "stainless-steel"
+    ],
+    "rule": "Use platinum for the frame and white stones for the light; keep the gold and the colour to a small accent."
+  },
+  "construction": {
+    "methods": [
+      "pierced platinum open work",
+      "milgrain edges on every frame",
+      "old-cut diamonds in small claws",
+      "graduated links for a collar or a tiara",
+      "a pearl string with a diamond clasp",
+      "a bow of diamonds with a pearl drop"
+    ],
+    "closures": "A concealed box clasp on a collar; a pin with a safety catch on a brooch; a comb or a frame on a tiara.",
+    "details": "Laurel leaves, bows, tassels, ribbons and swags, with a drop pearl in each loop."
+  },
+  "surface": {
+    "finishes": [
+      "milgrained",
+      "pierced",
+      "faceted",
+      "polished",
+      "rhodium-plated",
+      "engraved"
+    ],
+    "pattern": "Garlands, ribbons and bows in lace-like open work, with tiny beads at each edge.",
+    "gloss": "High: white metal and diamonds at 85 to 100 GU, with a soft glow from the pearls.",
+    "wear": "Platinum stays white and keeps the edge; thin claws wear and need a check every few years."
+  },
+  "palette": {
+    "strategy": "All white and silver: platinum, diamond and pearl, with one touch of black or a deep blue stone.",
+    "colours": [
+      {
+        "name": "Platinum white",
+        "hex": "#E4E6E8",
+        "role": "frame"
+      },
+      {
+        "name": "Diamond clear",
+        "hex": "#F5F7FA",
+        "role": "stone"
+      },
+      {
+        "name": "Pearl cream",
+        "hex": "#F0EADB",
+        "role": "pearl"
+      },
+      {
+        "name": "Black pearl",
+        "hex": "#2A2A2E",
+        "role": "accent"
+      },
+      {
+        "name": "Sapphire blue",
+        "hex": "#23407A",
+        "role": "accent"
+      },
+      {
+        "name": "Satin ground",
+        "hex": "#BFC3C9",
+        "role": "shadow"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "pierced platinum work with an oxyhydrogen torch",
+      "milgrain rolling",
+      "old-cut diamond setting",
+      "pearl stringing and knotting",
+      "a final polish by hand"
+    ],
+    "scale": "The great Paris and London houses; each piece by a team of three to ten workers for a court or a rich client.",
+    "signs": "Milgrain edges, open and thin platinum, a symmetrical pattern and a large number of small stones."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "necklace",
+        "form": "Pearl dog collar with a diamond bow",
+        "material": "natural-pearl",
+        "finish": "polished"
+      },
+      {
+        "object": "tiara",
+        "form": "Garland tiara of platinum and diamonds with pearl drops",
+        "material": "platinum",
+        "finish": "pierced"
+      },
+      {
+        "object": "brooch",
+        "form": "Bow brooch of pierced platinum with milgrain edges",
+        "material": "platinum",
+        "finish": "milgrained"
+      },
+      {
+        "object": "earrings",
+        "form": "Diamond drop earrings with a pearl pendant",
+        "material": "diamond",
+        "finish": "faceted"
+      },
+      {
+        "object": "necklace",
+        "form": "Long pearl sautoir with a diamond tassel",
+        "material": "natural-pearl",
+        "finish": "polished"
+      },
+      {
+        "object": "bracelet",
+        "form": "Diamond and platinum band with a laurel pattern",
+        "material": "platinum",
+        "finish": "milgrained"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "garland style jewellery",
+      "Edwardian platinum and diamond tiara",
+      "pearl dog collar with a diamond bow",
+      "pierced platinum lace",
+      "milgrain edge",
+      "laurel wreath and ribbon bow",
+      "long pearl sautoir with a tassel",
+      "white on white jewels",
+      "Louis XVI ornament",
+      "Edwardian court portrait",
+      "jewellery catalogue photograph, cool light"
+    ],
+    "negative": [
+      "yellow gold bulk",
+      "whiplash curves",
+      "geometric Art Deco",
+      "black onyx",
+      "coloured cabochon",
+      "hammered silver"
+    ],
+    "canonical_works": [
+      {
+        "work": "Halo tiara for the Duchess of York",
+        "maker": "Cartier",
+        "year": 1936
+      },
+      {
+        "work": "Delhi Durbar necklace for Queen Mary",
+        "maker": "Garrard",
+        "year": 1911
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Portrett av dronning Maud (1869-1938), ca 1905",
+      "kind": "image",
+      "credit": "W. & D. Downey",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Portrett_av_dronning_Maud_(1869-1938),_ca_1905.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Portrett_av_dronning_Maud_%281869-1938%29%2C_ca_1905.jpg/960px-Portrett_av_dronning_Maud_%281869-1938%29%2C_ca_1905.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "georgian-jewellery"
+    ],
+    "rebelled_against": [
+      "art-nouveau-jewellery"
+    ],
+    "hybridized_with": [],
+    "echoes": [
+      "beaux-arts-architecture"
+    ]
+  },
+  "emotion": {
+    "target_response": "A cool, formal and weightless glitter: the viewer sees a court jewel that seems to float on the dress.",
+    "keywords": [
+      "regal",
+      "airy",
+      "luminous",
+      "formal",
+      "refined"
+    ],
+    "brand_archetypes": [
+      "ruler",
+      "lover"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "garland style",
+      "edwardian jewellery",
+      "platinum tiara",
+      "pearl dog collar",
+      "belle epoque jewellery",
+      "milgrain",
+      "diamond bow brooch",
+      "louis xvi jewellery"
+    ],
+    "use_cases": [
+      "costume design for an Edwardian court drama",
+      "a bridal tiara or a pearl collar",
+      "a museum label for a Cartier-era jewel",
+      "an image prompt for a white, lacy period jewel"
+    ],
+    "avoid_when": [
+      "the brief wants colour, bold forms or hand-made metal",
+      "the brief is a 1920s geometric piece"
+    ],
+    "modifiers": [
+      {
+        "request": "more geometric, harder",
+        "toward": "art-deco-jewellery",
+        "how": "Straighten the garlands into lines and angles, add black onyx and calibre stones, and keep the platinum and the diamonds."
+      },
+      {
+        "request": "older, more intimate",
+        "toward": "georgian-jewellery",
+        "how": "Replace the platinum with silver on gold, close the settings and add foil behind each stone."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Cartier (jeweler)",
+      "url": "https://en.wikipedia.org/wiki/Cartier_(jeweler)"
+    },
+    {
+      "title": "Wikipedia: Louis-François Cartier",
+      "url": "https://en.wikipedia.org/wiki/Louis-Fran%C3%A7ois_Cartier"
+    },
+    {
+      "title": "Wikipedia: Belle Époque",
+      "url": "https://en.wikipedia.org/wiki/Belle_%C3%89poque"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.6,
+      "min": 0.35,
+      "max": 0.9,
+      "note": "Lace work in platinum gives the ornament; a plain pearl collar sits at the low end."
+    },
+    "proportion_scale": {
+      "default": 0.45,
+      "min": 0.25,
+      "max": 0.85
+    },
+    "surface_gloss": {
+      "default": 90,
+      "min": 60,
+      "max": 100
+    },
+    "era_blend": {
+      "default": 0.15,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "white-gold",
+      "options": [
+        "white-gold",
+        "silver",
+        "yellow-gold",
+        "rose-gold"
+      ]
+    }
+  }
+}

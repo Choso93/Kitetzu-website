@@ -1,0 +1,355 @@
+{
+  
+  "id": "victorian-corsetry",
+  "domain": "fashion",
+  "name": "Victorian Corsetry",
+  "aliases": [
+    "Victorian corset",
+    "Steel-busk corset",
+    "Hourglass corset"
+  ],
+  "era_id": "victorian-dress",
+  "branch": "underwear",
+  "time_period": {
+    "start": 1840,
+    "end": 1899,
+    "label": "1840–1899"
+  },
+  "region": "England and France",
+  "summary": "The factory-made corset of the Victorian age. It has coutil cloth, a steel busk, metal eyelets and spring-steel bones, shaped with gussets into an hourglass. It was worn under the crinoline and the bustle.",
+  "philosophy": {
+    "core_thesis": "The dress is only as good as the foundation: a firm, shaped corset gives the hourglass that the outer cloth then covers.",
+    "design_principles": [
+      "Cut the corset in 8 to 12 panels, and add a gusset at the bust and at the hip to give the curve.",
+      "Close the front with a steel busk of two flat plates, and lace the back through metal eyelets.",
+      "Set a bone or a steel strip in each seam, and one at each side of the busk and of the eyelets.",
+      "Make the body of coutil, a tight cotton herringbone twill that does not stretch.",
+      "Reduce the waist 5 to 10 cm below the natural waist; use a long busk of 30 to 35 cm.",
+      "Add a satin or a broché cover for show, with a narrow lace edge at the top.",
+      "Keep a plain cotton chemise under the corset and a corset cover over it."
+    ],
+    "anti_patterns": [
+      "A soft bodice with no bone or busk",
+      "The flat, conical front of the eighteenth century",
+      "Stretch cloth that moves with the body",
+      "A bare, unlined cotton with no coutil",
+      "A short brassiere with no waist control"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 3,
+    "structure": 5,
+    "luxury": 3,
+    "technicality": 3,
+    "chromatic_intensity": 2
+  },
+  "silhouette": {
+    "shape": "An hourglass: a high bust, a small waist and a full hip, with a long, hard front.",
+    "line": "A smooth curve from the bust to the hip; the busk keeps the front flat and the back is laced close.",
+    "fit": "Close and firm on the waist and the ribs; the gussets give room at the bust and the hip.",
+    "proportion": "Waist 50 to 58 cm for fashion; length 30 to 40 cm at the front; the busk 30 to 35 cm long.",
+    "rules": [
+      "Make the waist 15 to 20 cm smaller than the bust and the hip.",
+      "Run a flat steel busk from the bust to the stomach.",
+      "Add a gusset at the bust and at the hip so that the cloth lies smooth.",
+      "Cut the top edge low, so that the corset does not show under a day bodice.",
+      "Lengthen the corset below the waist in the 1870s, so that it holds the hip down to the thigh."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "coutil",
+      "satin",
+      "spring-steel",
+      "whalebone"
+    ],
+    "secondary": [
+      "calico",
+      "cambric",
+      "machine-lace",
+      "elastic-webbing",
+      "brass",
+      "silk-twill",
+      "needle-lace"
+    ],
+    "avoid": [
+      "spandex-jersey",
+      "powernet",
+      "nylon-sheer",
+      "jersey"
+    ],
+    "rule": "Build the body in coutil, shape it with whalebone and spring steel, and cover it with satin, with a lace edge."
+  },
+  "construction": {
+    "methods": [
+      "panels cut to a paper pattern in sizes",
+      "gussets at the bust and the hip",
+      "steel busk at the front",
+      "bone or steel in each seam",
+      "metal eyelets set by a machine",
+      "sewing machine seams in a factory"
+    ],
+    "closures": "A busk of two steel plates at the front, with studs and loops; the back laces through metal eyelets, with a cord.",
+    "details": "Gussets, a lace edge at the top, silk embroidery along the bones, suspender tabs for the stockings, and a small bow at the front."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "glazed",
+      "embroidered",
+      "block-printed"
+    ],
+    "pattern": "Plain white or drab coutil for day; for evening, satin with a flower stitch along each bone, called flossing.",
+    "gloss": "Coutil at 3–8 GU; satin at 30–60 GU.",
+    "wear": "A worn corset has a bent bone, a creased waist and a grey stain on the coutil. The eyelets rust if they are of low grade."
+  },
+  "palette": {
+    "strategy": "White, drab and black for the daily corset; a deep colour or pale silk for the corset that shows.",
+    "colours": [
+      {
+        "name": "Corset white",
+        "hex": "#EDE8DC",
+        "role": "cotton coutil"
+      },
+      {
+        "name": "Drab fawn",
+        "hex": "#C2AE8D",
+        "role": "daily corset"
+      },
+      {
+        "name": "Black",
+        "hex": "#1C1B1D",
+        "role": "mourning and travel"
+      },
+      {
+        "name": "Claret satin",
+        "hex": "#7A2336",
+        "role": "evening corset"
+      },
+      {
+        "name": "Steel grey",
+        "hex": "#8D9195",
+        "role": "busk and bones"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#D9A3A5",
+        "role": "bridal corset"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "paper pattern graded in sizes",
+      "layered panels sewn on a machine",
+      "channels cut and filled with bone or steel",
+      "eyelets punched and set by a machine",
+      "hand finish of the flossing"
+    ],
+    "scale": "Made in a factory in standard sizes from the 1850s, with some made to measure.",
+    "signs": "A steel busk, metal eyelets, a gusset at the bust and the hip, a bone in each seam, and a maker's stamp on the inside."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "corset",
+        "form": "Long-busk corset with gussets, in white coutil",
+        "material": "coutil",
+        "finish": "matte"
+      },
+      {
+        "object": "corset",
+        "form": "Evening corset in satin with silk flossing along the bones",
+        "material": "satin",
+        "finish": "embroidered"
+      },
+      {
+        "object": "crinoline-cage",
+        "form": "Cage of spring-steel hoops on cotton tapes",
+        "material": "spring-steel",
+        "finish": "matte"
+      },
+      {
+        "object": "petticoat",
+        "form": "Starched cotton petticoat with a flounce",
+        "material": "calico",
+        "finish": "matte"
+      },
+      {
+        "object": "slip",
+        "form": "Chemise of fine cotton under the corset",
+        "material": "cambric",
+        "finish": "matte"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "Victorian corset",
+      "steel busk",
+      "coutil",
+      "hourglass waist",
+      "metal eyelets",
+      "gusseted bust",
+      "museum garment on a stand",
+      "1880s",
+      "cotton chemise",
+      "satin with silk flossing",
+      "corset laced at the back",
+      "period illustration"
+    ],
+    "negative": [
+      "modern bra",
+      "elastic",
+      "lingerie model",
+      "seamless",
+      "spandex",
+      "neon colour"
+    ],
+    "canonical_works": [
+      {
+        "work": "Health corset shown at the Great Exhibition",
+        "maker": "Roxey Ann Caplin",
+        "year": 1851
+      },
+      {
+        "work": "Cage crinoline of spring steel",
+        "maker": "English and French makers",
+        "year": 1856
+      },
+      {
+        "work": "Pink silk and whalebone corset worn at a wedding",
+        "maker": "unknown maker",
+        "year": 1852
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Pink silk and whalebone corset, 1852",
+      "kind": "image",
+      "credit": "Auckland Museum",
+      "licence": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Corset_(AM_1969.64-3).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Corset_%28AM_1969.64-3%29.jpg/960px-Corset_%28AM_1969.64-3%29.jpg",
+      "maker": "unknown maker",
+      "year": 1852
+    },
+    {
+      "title": "Doll's cotton corset with a lace-up front, about 1890s",
+      "kind": "image",
+      "credit": "Auckland Museum",
+      "licence": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Corset,_doll%27s_(AM_1996.69.6-1).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Corset%2C_doll%27s_%28AM_1996.69.6-1%29.jpg/960px-Corset%2C_doll%27s_%28AM_1996.69.6-1%29.jpg",
+      "year": 1890
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "whalebone-stays"
+    ],
+    "rebelled_against": [],
+    "hybridized_with": [],
+    "echoes": []
+  },
+  "emotion": {
+    "target_response": "A sense of propriety and control: a firm waist, a straight back and a body shaped for the dress above it.",
+    "keywords": [
+      "controlled",
+      "formal",
+      "structured",
+      "modest",
+      "hourglass"
+    ],
+    "brand_archetypes": [
+      "ruler",
+      "caregiver"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "victorian corset",
+      "steel busk",
+      "hourglass corset",
+      "coutil corset",
+      "crinoline corset",
+      "tight lacing",
+      "nineteenth-century underwear",
+      "corset with gussets"
+    ],
+    "use_cases": [
+      "a period costume brief",
+      "a museum label or object study",
+      "a historical drama wardrobe",
+      "a period-correct fashion image prompt"
+    ],
+    "avoid_when": [
+      "the brief wants the eighteenth-century conical stays",
+      "the brief wants a soft or stretch bra",
+      "the brief is modern shapewear"
+    ],
+    "modifiers": [
+      {
+        "request": "straighter front",
+        "toward": "straight-front-corset",
+        "how": "Lengthen the busk, flatten the stomach, push the hip back, and keep the steel and coutil."
+      },
+      {
+        "request": "older, conical",
+        "toward": "whalebone-stays",
+        "how": "Remove the gussets and the steel busk, cut a cone, and bone it with whalebone in linen."
+      },
+      {
+        "request": "full skirt over it",
+        "toward": "crinoline-and-bustle-dress",
+        "how": "Add the cage crinoline or the bustle and a layered silk skirt over the corset."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Corset",
+      "url": "https://en.wikipedia.org/wiki/Corset"
+    },
+    {
+      "title": "Wikipedia: Busk",
+      "url": "https://en.wikipedia.org/wiki/Busk"
+    },
+    {
+      "title": "Wikipedia: Roxey Ann Caplin",
+      "url": "https://en.wikipedia.org/wiki/Roxey_Ann_Caplin"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.3,
+      "min": 0.05,
+      "max": 0.7,
+      "note": "The day corset is plain; the evening corset carries lace and flossing."
+    },
+    "proportion_scale": {
+      "default": 0.7,
+      "min": 0.4,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 10,
+      "min": 3,
+      "max": 60
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "steel",
+      "options": [
+        "steel",
+        "brass",
+        "none"
+      ]
+    }
+  }
+}

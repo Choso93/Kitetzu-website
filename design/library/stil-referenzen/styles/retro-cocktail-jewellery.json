@@ -1,0 +1,350 @@
+{
+  
+  "id": "retro-cocktail-jewellery",
+  "domain": "fashion",
+  "name": "Retro Cocktail Jewellery",
+  "aliases": [
+    "Retro Modern jewellery",
+    "1940s gold jewellery",
+    "Cocktail jewels"
+  ],
+  "era_id": "interwar-modern",
+  "branch": "jewellery",
+  "time_period": {
+    "start": 1935,
+    "end": 1950,
+    "label": "1935–1950"
+  },
+  "region": "New York, Paris and Hollywood",
+  "summary": "Big, curved jewels in warm yellow and rose gold, set with large coloured stones. The forms are bows, ribbons, flowers and bracelets of links. They were made in the years of war and wartime metal rules.",
+  "philosophy": {
+    "core_thesis": "A jewel is a bold, warm sculpture in gold: large, curved forms and bright coloured stones that gain from the dress and the cocktail hour.",
+    "design_principles": [
+      "Use gold, yellow and rose, as the main metal; platinum is scarce in the war years.",
+      "Sculpt the metal into bows, ribbons, scrolls, flowers and folds that look like cloth.",
+      "Set large coloured stones, such as aquamarine, citrine, amethyst and topaz, in a simple frame.",
+      "Add small rubies, synthetic rubies or sapphires as a point of colour.",
+      "Make the piece big. A cocktail ring is 2 to 3 cm, a brooch is 6 to 9 cm and a bracelet is 2 to 4 cm wide.",
+      "Build a bracelet of curved links like a tank track, a gas pipe or a woven strap.",
+      "Make a clip brooch in pairs that can be worn as one piece on the lapel or the neckline.",
+      "Polish the gold bright, and set it in contrast to a few matte or woven areas."
+    ],
+    "anti_patterns": [
+      "Flat black and white geometry",
+      "Platinum lace and milgrain",
+      "Small, discreet jewels",
+      "Hammered silver",
+      "Foil-backed paste",
+      "Soft Victorian jet and hair"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 4,
+    "structure": 4,
+    "luxury": 4,
+    "technicality": 3,
+    "chromatic_intensity": 5
+  },
+  "silhouette": {
+    "shape": "A large, sculpted jewel in gold: a ribbon bow, a flower clip, a cocktail ring or a thick bracelet of links.",
+    "line": "Curved and rounded, with ribbons, scrolls and folds; the shape is thick and soft.",
+    "fit": "A clip sits on the lapel or the shoulder, a bracelet lies loose on the wrist, a ring sits high on the finger.",
+    "proportion": "A cocktail ring is 2 to 3 cm across. A clip is 6 to 9 cm wide. A link bracelet is 2 to 4 cm wide and 15 to 18 cm long.",
+    "rules": [
+      "Wear a pair of clips at the neckline of a dark dress.",
+      "Set one large stone in a ring with a gold ribbon shank.",
+      "Link a bracelet in thick, curved gold in the style of a tank track.",
+      "Add a spray of small rubies to the centre of a gold bow."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "yellow-gold",
+      "rose-gold",
+      "coloured-gemstone",
+      "diamond",
+      "synthetic-sapphire"
+    ],
+    "secondary": [
+      "platinum",
+      "natural-pearl",
+      "vitreous-enamel",
+      "acrylic-glass",
+      "sterling-silver",
+      "tortoiseshell"
+    ],
+    "avoid": [
+      "jet",
+      "human-hair",
+      "cut-steel",
+      "horn",
+      "copper"
+    ],
+    "rule": "Make the jewel from warm gold with large, bright coloured stones, and use diamonds only in small points."
+  },
+  "construction": {
+    "methods": [
+      "sculpted and chased gold in folds and ribbons",
+      "large stones in simple, closed bezels",
+      "thick curved links like a tank track",
+      "mystery-set small rubies and sapphires",
+      "double clips that join into one brooch",
+      "woven and brushed gold areas"
+    ],
+    "closures": "A double pin clip on a brooch; a hidden box clasp with a safety chain on a bracelet; a clip back on an earring.",
+    "details": "A ribbon bow, a scroll, a flower, a large citrine or aquamarine, and a spray of small rubies."
+  },
+  "surface": {
+    "finishes": [
+      "polished",
+      "brushed",
+      "faceted",
+      "cabochon",
+      "engraved",
+      "enamelled"
+    ],
+    "pattern": "Folds, ribbons and scrolls in relief, with a large smooth stone at the centre.",
+    "gloss": "High on the polished gold, 80 to 95 GU, with a few brushed or woven areas for contrast.",
+    "wear": "Thick gold takes wear well and gets small dents; the style accepts a soft, used look."
+  },
+  "palette": {
+    "strategy": "Warm yellow and rose gold with large, bright stones in one strong colour.",
+    "colours": [
+      {
+        "name": "Yellow gold",
+        "hex": "#D4A32E",
+        "role": "metal"
+      },
+      {
+        "name": "Rose gold",
+        "hex": "#C98A6B",
+        "role": "metal"
+      },
+      {
+        "name": "Aquamarine",
+        "hex": "#7FC4D0",
+        "role": "large stone"
+      },
+      {
+        "name": "Citrine",
+        "hex": "#E0A33A",
+        "role": "large stone"
+      },
+      {
+        "name": "Amethyst",
+        "hex": "#7A4BA3",
+        "role": "large stone"
+      },
+      {
+        "name": "Ruby red",
+        "hex": "#A31329",
+        "role": "accent"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "gold sculpting and chasing",
+      "large stone setting",
+      "mystery setting of small stones",
+      "link building by hand",
+      "polishing and brushing of the gold"
+    ],
+    "scale": "New York and Paris houses and a few independent studios; many pieces by hand, in small runs.",
+    "signs": "Thick curved gold, a large central stone, a ribbon or a scroll form and a high polish."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "brooch",
+        "form": "Pair of gold bow clips with a spray of small rubies",
+        "material": "rose-gold",
+        "finish": "polished"
+      },
+      {
+        "object": "ring",
+        "form": "Cocktail ring with a large citrine in a gold ribbon shank",
+        "material": "coloured-gemstone",
+        "finish": "faceted"
+      },
+      {
+        "object": "bracelet",
+        "form": "Thick curved link bracelet in the tank-track style",
+        "material": "yellow-gold",
+        "finish": "polished"
+      },
+      {
+        "object": "earrings",
+        "form": "Clip earrings in the form of a gold flower",
+        "material": "yellow-gold",
+        "finish": "brushed"
+      },
+      {
+        "object": "necklace",
+        "form": "Gold ribbon necklace with a bow and a drop",
+        "material": "rose-gold",
+        "finish": "engraved"
+      },
+      {
+        "object": "brooch",
+        "form": "Flower clip with synthetic sapphire petals",
+        "material": "synthetic-sapphire",
+        "finish": "faceted"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "Retro cocktail jewellery",
+      "1940s gold bow brooch with rubies",
+      "large citrine cocktail ring",
+      "tank-track gold link bracelet",
+      "gold ribbon and scroll forms",
+      "double clip brooch at the neckline",
+      "rose and yellow gold",
+      "large aquamarine in a gold frame",
+      "1940s Hollywood glamour",
+      "studio light"
+    ],
+    "negative": [
+      "platinum lace",
+      "flat geometric black and white",
+      "small discreet stones",
+      "hammered silver",
+      "plastic",
+      "Victorian jet"
+    ],
+    "canonical_works": [
+      {
+        "work": "Ballerina clip brooch",
+        "maker": "Van Cleef and Arpels",
+        "year": 1940
+      },
+      {
+        "work": "Gold and gem flower clip brooches",
+        "maker": "Fulco di Verdura",
+        "year": 1939
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Van Cleef and Arpels jewellery advertisement, Vogue, 15 November 1943",
+      "kind": "image",
+      "maker": "Van Cleef and Arpels",
+      "year": 1943,
+      "credit": "Unknown authorUnknown author",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Van_Cleef_%26_Arpels_advert_Vogue_Nov_15_1943.jpg",
+      "file": "https://upload.wikimedia.org/wikipedia/commons/8/86/Van_Cleef_%26_Arpels_advert_Vogue_Nov_15_1943.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "art-deco-jewellery"
+    ],
+    "rebelled_against": [
+      "garland-style-jewellery"
+    ],
+    "hybridized_with": [
+      "bias-cut-glamour"
+    ],
+    "echoes": [
+      "streamline-moderne-product"
+    ]
+  },
+  "emotion": {
+    "target_response": "A warm, confident and glamorous feeling: the viewer sees a rich, soft glow at an evening party.",
+    "keywords": [
+      "glamorous",
+      "warm",
+      "bold",
+      "curved",
+      "festive"
+    ],
+    "brand_archetypes": [
+      "lover",
+      "ruler"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "retro jewellery",
+      "cocktail ring",
+      "1940s jewellery",
+      "gold bow brooch",
+      "tank bracelet",
+      "retro modern",
+      "clip brooch",
+      "hollywood jewels"
+    ],
+    "use_cases": [
+      "costume design for a 1940s film",
+      "a gold jewellery line with a bold form",
+      "a museum label for a Retro piece",
+      "an image prompt for 1940s evening glamour"
+    ],
+    "avoid_when": [
+      "the brief wants a cold, white and geometric look",
+      "the brief wants quiet, small jewels"
+    ],
+    "modifiers": [
+      {
+        "request": "cooler, more geometric",
+        "toward": "art-deco-jewellery",
+        "how": "Swap gold for platinum, straighten the curves, and add black onyx and baguette stones."
+      },
+      {
+        "request": "rougher, more modern",
+        "toward": "brutalist-jewellery",
+        "how": "Remove the ribbons and the bows, rough up the gold, and set uncut stones."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Retro Modern",
+      "url": "https://en.wikipedia.org/wiki/Retro_Modern"
+    },
+    {
+      "title": "Wikipedia: Fulco di Verdura",
+      "url": "https://en.wikipedia.org/wiki/Fulco_di_Verdura"
+    },
+    {
+      "title": "Wikipedia: Van Cleef and Arpels",
+      "url": "https://en.wikipedia.org/wiki/Van_Cleef_%26_Arpels"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.6,
+      "min": 0.3,
+      "max": 0.9,
+      "note": "Folds and ribbons give the ornament; a plain bracelet of links sits at the low end."
+    },
+    "proportion_scale": {
+      "default": 0.75,
+      "min": 0.45,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 85,
+      "min": 50,
+      "max": 100
+    },
+    "era_blend": {
+      "default": 0.25,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "yellow-gold",
+      "options": [
+        "yellow-gold",
+        "rose-gold",
+        "white-gold",
+        "silver"
+      ]
+    }
+  }
+}

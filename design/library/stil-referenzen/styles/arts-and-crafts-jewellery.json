@@ -1,0 +1,341 @@
+{
+  
+  "id": "arts-and-crafts-jewellery",
+  "domain": "fashion",
+  "name": "Arts and Crafts Jewellery",
+  "aliases": [
+    "Guild jewellery",
+    "Hand-made studio jewels of the Arts and Crafts movement"
+  ],
+  "era_id": "victorian-dress",
+  "branch": "jewellery",
+  "time_period": {
+    "start": 1890,
+    "end": 1920,
+    "label": "1890–1920"
+  },
+  "region": "Britain",
+  "summary": "Hand-made jewels of silver, enamel and soft stones, from the guilds and studios of Britain after 1890. They show visible hammer marks, wire work and cabochons in place of the bright, cut stones of the shops.",
+  "philosophy": {
+    "core_thesis": "A jewel is a piece of craft. The maker's hand, a modest metal and a soft stone count for more than the weight of the gold.",
+    "design_principles": [
+      "Make each piece by hand from a drawing of your own, and leave the hammer marks and the file marks on the metal.",
+      "Choose silver, copper and low-carat gold in place of platinum and large diamonds.",
+      "Set cabochon stones such as moonstone, opal, turquoise and amethyst in a plain bezel.",
+      "Use enamel in small areas of blue, green and white, fired on silver or gold.",
+      "Twist silver wire and small beads into tendrils, leaves and birds, and join them with open, visible solder.",
+      "Draw the form from a natural plant or a medieval jewel: a hawthorn, a peacock, a pomegranate.",
+      "Sign the piece with the maker's mark, not a factory mark.",
+      "Keep each piece to one idea and to two or three materials."
+    ],
+    "anti_patterns": [
+      "Bright faceted diamond sparkle",
+      "Machine-stamped, identical pieces",
+      "Foil-backed paste",
+      "Heavy symmetrical mourning jet",
+      "Platinum openwork",
+      "Gloss and exact edges that hide the hand"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 2,
+    "structure": 3,
+    "luxury": 2,
+    "technicality": 4,
+    "chromatic_intensity": 3
+  },
+  "silhouette": {
+    "shape": "A medium pendant, buckle or necklace of open work: a central drop hung in a chain of links, with small leaves and beads.",
+    "line": "Soft, hand-drawn and slightly uneven; curves taken from a plant, with a small bead at each end of a wire.",
+    "fit": "Worn on a loose dress, a smock or a high-waist gown, on a long chain at the chest.",
+    "proportion": "A pendant is 4 to 8 cm tall on a 40 to 50 cm chain; a belt buckle is 8 to 12 cm wide.",
+    "rules": [
+      "Hang a pendant on a chain of hand-made links of unequal size.",
+      "Set a single moonstone or opal in a bezel with a wire border.",
+      "Apply enamel in a small panel and fire it on silver.",
+      "Mark each piece with the maker's initials on the back."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "sterling-silver",
+      "vitreous-enamel",
+      "coloured-gemstone",
+      "yellow-gold",
+      "copper"
+    ],
+    "secondary": [
+      "natural-pearl",
+      "horn",
+      "vegetable-tanned-leather",
+      "brass",
+      "rose-gold"
+    ],
+    "avoid": [
+      "platinum",
+      "paste",
+      "cultured-pearl",
+      "chrome-plate",
+      "bakelite",
+      "acrylic-glass"
+    ],
+    "rule": "Use silver, copper and enamel for the metal, and soft cabochon stones for the colour; show the hammer on the metal."
+  },
+  "construction": {
+    "methods": [
+      "hammered silver sheet",
+      "twisted and coiled wire",
+      "open wire tendrils with visible solder",
+      "cabochon stones in plain bezels",
+      "enamel fired in small cells",
+      "hand-made chain links of unequal size"
+    ],
+    "closures": "A simple hook and eye, a hand-made hook clasp or a pin; a buckle with a tongue.",
+    "details": "A peacock, a leaf or a bird as the motif, a blue-green enamel panel, a tiny pearl drop and a maker's mark."
+  },
+  "surface": {
+    "finishes": [
+      "hammered",
+      "enamelled",
+      "oxidised",
+      "cabochon",
+      "polished",
+      "engraved"
+    ],
+    "pattern": "Wire tendrils, leaves and birds on an open ground; no repeat, no machine border.",
+    "gloss": "Low to medium: hammered silver of 20 to 50 GU, with a dull oxide in the recesses and a bright enamel.",
+    "wear": "Silver tarnishes and the oxide darkens; the maker's marks soften with wear, which the style accepts."
+  },
+  "palette": {
+    "strategy": "Soft silver and blue-green enamel, with the muted colours of moonstone, opal and turquoise.",
+    "colours": [
+      {
+        "name": "Hammered silver",
+        "hex": "#C2C4C6",
+        "role": "metal"
+      },
+      {
+        "name": "Peacock blue",
+        "hex": "#1F6B7A",
+        "role": "enamel"
+      },
+      {
+        "name": "Moonstone grey",
+        "hex": "#B8BCC8",
+        "role": "cabochon"
+      },
+      {
+        "name": "Opal green",
+        "hex": "#8FB6A0",
+        "role": "cabochon"
+      },
+      {
+        "name": "Copper",
+        "hex": "#B0663E",
+        "role": "metal"
+      },
+      {
+        "name": "Pearl cream",
+        "hex": "#EDE4D0",
+        "role": "drop"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "hand forging and hammering",
+      "wire twisting and soldering",
+      "enamel firing in a small kiln",
+      "cabochon setting in a plain bezel",
+      "hand chain making"
+    ],
+    "scale": "Guilds and small studios, with one to twenty workers; each piece made by one hand from a drawing.",
+    "signs": "Hammer marks, file marks, visible solder, uneven links and a maker's mark."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "pendant",
+        "form": "Silver pendant with a moonstone and a pearl drop",
+        "material": "sterling-silver",
+        "finish": "hammered"
+      },
+      {
+        "object": "necklace",
+        "form": "Open silver necklace with enamel leaves",
+        "material": "vitreous-enamel",
+        "finish": "polished"
+      },
+      {
+        "object": "brooch",
+        "form": "Peacock brooch in silver and blue-green enamel",
+        "material": "sterling-silver",
+        "finish": "oxidised"
+      },
+      {
+        "object": "ring",
+        "form": "Silver ring with a cabochon opal in a plain bezel",
+        "material": "coloured-gemstone",
+        "finish": "cabochon"
+      },
+      {
+        "object": "bracelet",
+        "form": "Hammered copper cuff with a beaten edge",
+        "material": "copper",
+        "finish": "hammered"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "Arts and Crafts jewellery",
+      "hand-hammered silver pendant",
+      "moonstone cabochon in a plain bezel",
+      "blue-green enamel peacock",
+      "twisted silver wire tendrils",
+      "visible hammer marks",
+      "uneven hand-made chain links",
+      "maker's mark on the back",
+      "muted opal and turquoise",
+      "medieval-inspired nature motif",
+      "museum catalogue photograph, soft light"
+    ],
+    "negative": [
+      "platinum",
+      "faceted diamond sparkle",
+      "foil-backed paste",
+      "machine-stamped repeat",
+      "chrome plate",
+      "high-gloss mirror finish"
+    ],
+    "canonical_works": [
+      {
+        "work": "Peacock pendant",
+        "maker": "C. R. Ashbee",
+        "year": 1900
+      },
+      {
+        "work": "Silver and enamel necklaces of the Guild",
+        "maker": "Guild of Handicraft",
+        "year": 1902
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Sanctuary Pendant - Phoebe Anna Traquair - ABDAG008875",
+      "kind": "image",
+      "maker": "Phoebe Anna Traquair",
+      "credit": "Phoebe Anna Traquair",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Sanctuary_Pendant_-_Phoebe_Anna_Traquair_-_ABDAG008875.jpg",
+      "file": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Sanctuary_Pendant_-_Phoebe_Anna_Traquair_-_ABDAG008875.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [],
+    "rebelled_against": [
+      "victorian-sentimental-jewellery",
+      "georgian-jewellery"
+    ],
+    "hybridized_with": [],
+    "echoes": [
+      "arts-and-crafts-object",
+      "arts-and-crafts-interior"
+    ]
+  },
+  "emotion": {
+    "target_response": "A warm, honest feeling: the viewer sees the maker's hand and a piece that is made to be worn, not shown.",
+    "keywords": [
+      "handmade",
+      "honest",
+      "quiet",
+      "earthy",
+      "medieval"
+    ],
+    "brand_archetypes": [
+      "creator",
+      "innocent"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "arts and crafts jewellery",
+      "guild of handicraft",
+      "hand-hammered silver",
+      "moonstone pendant",
+      "enamel pendant",
+      "craft jewellery",
+      "ashbee jewellery",
+      "peacock pendant"
+    ],
+    "use_cases": [
+      "a craft-led jewellery line",
+      "costume design for an Edwardian artist or a suffragette",
+      "a museum label for a guild piece",
+      "an image prompt for hand-made period jewels"
+    ],
+    "avoid_when": [
+      "the brief wants a flawless, machine finish",
+      "the brief is a diamond and platinum parure"
+    ],
+    "modifiers": [
+      {
+        "request": "more flowing and curved",
+        "toward": "art-nouveau-jewellery",
+        "how": "Add plique-a-jour enamel, a whiplash line and a woman's head or an insect; keep the hand work."
+      },
+      {
+        "request": "plainer, more modern",
+        "toward": "modernist-studio-jewellery",
+        "how": "Remove the nature motif and the enamel, use a sharp, abstract form and keep the hand-made silver."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Arts and Crafts movement",
+      "url": "https://en.wikipedia.org/wiki/Arts_and_Crafts_movement"
+    },
+    {
+      "title": "Wikipedia: Guild of Handicraft",
+      "url": "https://en.wikipedia.org/wiki/Guild_of_Handicraft"
+    },
+    {
+      "title": "Wikipedia: Charles Robert Ashbee",
+      "url": "https://en.wikipedia.org/wiki/C._R._Ashbee"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.35,
+      "min": 0.1,
+      "max": 0.7,
+      "note": "Ornament comes from wire and enamel, not from stones."
+    },
+    "proportion_scale": {
+      "default": 0.45,
+      "min": 0.3,
+      "max": 0.8
+    },
+    "surface_gloss": {
+      "default": 35,
+      "min": 10,
+      "max": 60
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "silver",
+      "options": [
+        "silver",
+        "yellow-gold",
+        "rose-gold",
+        "none"
+      ]
+    }
+  }
+}

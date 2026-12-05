@@ -1,0 +1,344 @@
+{
+  
+  "id": "english-bespoke-tailoring",
+  "domain": "fashion",
+  "name": "English bespoke tailoring",
+  "aliases": [
+    "Savile Row tailoring",
+    "London cut",
+    "The English drape"
+  ],
+  "era_id": "revolution-and-regency",
+  "branch": "costume",
+  "time_period": {
+    "start": 1800,
+    "end": null,
+    "label": "1800–present"
+  },
+  "region": "London, England (Savile Row)",
+  "summary": "The cut of the London tailor: a plain, dark suit in fine worsted, drafted for one body and built by hand on hair canvas.",
+  "philosophy": {
+    "core_thesis": "A man's suit is drafted for one body, built inside with canvas, and shown outside by a plain surface and a line with no fuss.",
+    "design_principles": [
+      "Draft the pattern from 20 or more measures, and cut it by hand from a single length of cloth.",
+      "Baste a first fitting, then a forward fitting, then a finished fitting; allow 50 or more hours of work for a suit.",
+      "Build the chest on a canvas of horsehair and wool, pad-stitched by hand to hold the roll of the lapel.",
+      "Cut the coat with a clean chest and a gentle drape, and a waist that is lightly suppressed.",
+      "Set the sleeve head with a small roped or natural edge; sew the buttonholes by hand.",
+      "Choose a dark, plain cloth of 280 to 400 g per metre: navy, charcoal, grey.",
+      "Keep the trousers high at the waist, with pleats, a straight leg and a turn-up."
+    ],
+    "anti_patterns": [
+      "A boxy, ready-made block with no fitting",
+      "Glued fusible interlining in the chest",
+      "Loud, shiny or stretch suiting",
+      "A tight, short, cropped jacket",
+      "Padded, square shoulders with a hard edge",
+      "Visible logos or large buttons"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 2,
+    "structure": 5,
+    "luxury": 4,
+    "technicality": 2,
+    "chromatic_intensity": 1
+  },
+  "silhouette": {
+    "shape": "A long, balanced line: a clean chest, a soft shoulder, a lightly shaped waist and a straight leg.",
+    "line": "The lapel rolls in one curve to the first button; the back hangs without a ripple; the trouser falls straight to a light break.",
+    "fit": "Close on the chest and the shoulder, with room at the arm and the seat, so that the wearer can move.",
+    "proportion": "Jacket length covers the seat; lapel about 8 to 10 cm; trouser rise about 30 cm; sleeve shows 1 cm of shirt cuff.",
+    "rules": [
+      "Fit the shoulder first; the rest of the coat hangs from it.",
+      "Roll the lapel by hand, and do not press it flat.",
+      "Cut the back with a centre seam and a vent or two side vents, so that it sits flat.",
+      "Pair a dark coat with a plain waistcoat or a light shirt; keep the colour low.",
+      "Match the stripe or the check at each seam."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "worsted-suiting",
+      "flannel",
+      "tweed",
+      "serge"
+    ],
+    "secondary": [
+      "canvas",
+      "silk-twill",
+      "linen-cloth",
+      "gabardine",
+      "houndstooth",
+      "harris-tweed",
+      "poplin"
+    ],
+    "avoid": [
+      "spandex-jersey",
+      "polar-fleece",
+      "denim",
+      "jersey"
+    ],
+    "rule": "Choose a fine wool with a close twill: worsted for town, flannel and tweed for the country, canvas inside and silk twill for the lining."
+  },
+  "construction": {
+    "methods": [
+      "pattern drafted to the measures of one client",
+      "baste fitting and forward fitting",
+      "hair canvas pad-stitched to the chest",
+      "hand-sewn buttonholes",
+      "hand-felled collar and lining",
+      "shoulder and sleeve head set by hand"
+    ],
+    "closures": "A two- or three-button front in horn or corozo; four buttons at the sleeve that open; a fly front on the trousers.",
+    "details": "Notch or peak lapel, flap pockets, a ticket pocket, a vent or two, cuff buttons that open, and a lining in silk twill."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "napped",
+      "fulled"
+    ],
+    "pattern": "Plain cloth, or a discreet stripe, check or herringbone; the pattern is matched at each seam.",
+    "gloss": "Worsted at 3–8 GU; the cloth stays matte, with a soft face from the press.",
+    "wear": "A good suit improves with wear: the canvas takes the shape of the body, and the tailor can let out, take in and re-press."
+  },
+  "palette": {
+    "strategy": "Dark, quiet town colours; softer browns and greens in tweed for the country.",
+    "colours": [
+      {
+        "name": "Navy",
+        "hex": "#1F2A44",
+        "role": "suit"
+      },
+      {
+        "name": "Charcoal",
+        "hex": "#3A3D42",
+        "role": "suit"
+      },
+      {
+        "name": "Mid grey",
+        "hex": "#7A7D80",
+        "role": "trousers"
+      },
+      {
+        "name": "Heather brown",
+        "hex": "#7B6A55",
+        "role": "tweed jacket"
+      },
+      {
+        "name": "Bottle green",
+        "hex": "#2F4A3C",
+        "role": "country jacket"
+      },
+      {
+        "name": "White shirting",
+        "hex": "#F1EFE8",
+        "role": "shirt"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "cutting by hand from a drafted pattern",
+      "hand basting and fitting",
+      "canvas and pad stitching by hand",
+      "hand finish of buttonholes and lining",
+      "pressing with steam and iron"
+    ],
+    "scale": "Bespoke: one suit for one client, with three fittings, by a cutter and a team of coat, trouser and waistcoat makers.",
+    "signs": "Hand pick-stitch at the lapel edge, a lapel that rolls, a lining that is hand-felled, and buttonholes cut and sewn by hand."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "suit-jacket",
+        "form": "Single-breasted, two-button jacket with a rolled lapel",
+        "material": "worsted-suiting",
+        "finish": "matte"
+      },
+      {
+        "object": "trousers",
+        "form": "High-waisted pleated trousers with a straight leg",
+        "material": "worsted-suiting",
+        "finish": "matte"
+      },
+      {
+        "object": "waistcoat",
+        "form": "Five-button waistcoat with a shaped back",
+        "material": "worsted-suiting",
+        "finish": "matte"
+      },
+      {
+        "object": "overcoat",
+        "form": "Chesterfield overcoat with a velvet collar",
+        "material": "flannel",
+        "finish": "napped"
+      },
+      {
+        "object": "shirt",
+        "form": "Poplin shirt with a cut-away collar",
+        "material": "poplin",
+        "finish": "matte"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "London bespoke suit",
+      "navy worsted two-piece",
+      "rolled lapel",
+      "hand pick-stitching",
+      "clean chest and soft shoulder",
+      "pleated high-waist trousers",
+      "Chesterfield overcoat",
+      "Savile Row tailor's workroom",
+      "tailor's chalk and tape",
+      "studio photograph, soft light"
+    ],
+    "negative": [
+      "boxy ready-made fit",
+      "shiny polyester",
+      "stretch fabric",
+      "oversized shoulders",
+      "logo",
+      "sportswear"
+    ],
+    "canonical_works": [
+      {
+        "work": "Beau Brummell (portrait)",
+        "maker": "Robert Dighton",
+        "year": 1805
+      },
+      {
+        "work": "Dinner jacket for the Prince of Wales",
+        "maker": "Henry Poole",
+        "year": 1865
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "A BELGIAN BUYS A SUIT- TAILORING IN WARTIME LONDON, ENGLAND, UK, 1944 PD259.jpg",
+      "kind": "image",
+      "credit": "Ministry of Information",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:A_BELGIAN_BUYS_A_SUIT-_TAILORING_IN_WARTIME_LONDON,_ENGLAND,_UK,_1944_PD259.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/A_BELGIAN_BUYS_A_SUIT-_TAILORING_IN_WARTIME_LONDON%2C_ENGLAND%2C_UK%2C_1944_PD259.jpg/960px-A_BELGIAN_BUYS_A_SUIT-_TAILORING_IN_WARTIME_LONDON%2C_ENGLAND%2C_UK%2C_1944_PD259.jpg",
+      "year": 1944
+    },
+    {
+      "title": "In-progress jacket and vest showing the tailoring process, 2012-13",
+      "kind": "image",
+      "credit": "Rhode Island School of Design Museum",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:2012-13_in-progress_jacket_and_vest_showing_the_tailoring_process,_by_Kathryn_Sargent_of_Savile_Row.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/2012-13_in-progress_jacket_and_vest_showing_the_tailoring_process%2C_by_Kathryn_Sargent_of_Savile_Row.jpg/960px-2012-13_in-progress_jacket_and_vest_showing_the_tailoring_process%2C_by_Kathryn_Sargent_of_Savile_Row.jpg",
+      "year": 2013
+    }
+  ],
+  "lineage": {
+    "evolved_from": [],
+    "rebelled_against": [
+      "rococo-court-dress"
+    ],
+    "hybridized_with": [],
+    "echoes": [
+      "georgian-neoclassical-manufacture"
+    ]
+  },
+  "emotion": {
+    "target_response": "A sense of calm authority: the viewer sees a clean line and a fine cloth and reads care and trust.",
+    "keywords": [
+      "restrained",
+      "authoritative",
+      "precise",
+      "traditional",
+      "understated",
+      "crafted"
+    ],
+    "brand_archetypes": [
+      "ruler",
+      "sage"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "bespoke suit",
+      "savile row",
+      "london tailoring",
+      "hand-made suit",
+      "English drape",
+      "three-piece suit",
+      "tailor's workroom"
+    ],
+    "use_cases": [
+      "a brief for a made-to-measure menswear label",
+      "a period costume brief for a Victorian or Edwardian gentleman",
+      "a fashion image prompt for a tailor's atelier",
+      "a study note on the history of the suit"
+    ],
+    "avoid_when": [
+      "the brief is casual or sportswear",
+      "the brief wants stretch or technical cloth",
+      "the brief is a ready-to-wear mass line"
+    ],
+    "modifiers": [
+      {
+        "request": "softer, American, easier",
+        "toward": "ivy-style",
+        "how": "Drop the shoulder padding, cut a straight sack body, and use a button-down shirt."
+      },
+      {
+        "request": "sharper, broader, 1980s",
+        "toward": "power-dressing",
+        "how": "Widen the shoulder, deepen the chalk stripe, and cut the waist close."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Bespoke tailoring",
+      "url": "https://en.wikipedia.org/wiki/Bespoke_tailoring"
+    },
+    {
+      "title": "Wikipedia: Savile Row",
+      "url": "https://en.wikipedia.org/wiki/Savile_Row"
+    },
+    {
+      "title": "Wikipedia: Suit",
+      "url": "https://en.wikipedia.org/wiki/Suit"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.05,
+      "min": 0,
+      "max": 0.3,
+      "note": "The suit is plain; a lining, a button or a pocket square carries the colour."
+    },
+    "proportion_scale": {
+      "default": 0.6,
+      "min": 0.3,
+      "max": 0.9
+    },
+    "surface_gloss": {
+      "default": 5,
+      "min": 2,
+      "max": 20
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none",
+        "silver",
+        "black"
+      ]
+    }
+  }
+}

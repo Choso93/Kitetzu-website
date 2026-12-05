@@ -1,0 +1,358 @@
+{
+  
+  "id": "garconne-flapper-dress",
+  "domain": "fashion",
+  "name": "Garçonne and flapper dress",
+  "aliases": [
+    "Flapper dress",
+    "Chemise dress",
+    "1920s drop-waist dress",
+    "La Garçonne"
+  ],
+  "era_id": "interwar-modern",
+  "branch": "costume",
+  "time_period": {
+    "start": 1920,
+    "end": 1929,
+    "label": "1920s"
+  },
+  "region": "Paris, France, with London and New York",
+  "summary": "The short, straight dress of the 1920s: a loose chemise with a low waist and a knee hem, in jersey or beaded chiffon.",
+  "philosophy": {
+    "core_thesis": "After the war, a woman's dress drops the corset and the waist, and a straight, short, easy line lets her work and dance.",
+    "design_principles": [
+      "Cut the dress as a straight tube with the waist seam at the hip, about 20 cm below the natural waist.",
+      "Set the hem at the knee, between 25 and 40 cm above the floor.",
+      "Skip the corset; use a flat bandeau so that the chest looks level.",
+      "Use jersey or crêpe de Chine for day, and silk chiffon or georgette for the evening.",
+      "Cover an evening dress in glass beads in rows, so that it weighs 3 kg or more and swings with each step.",
+      "Keep the neckline round or V-shaped and the arm bare for evening.",
+      "Wear a cloche hat, long beads and a low-heeled shoe with a strap."
+    ],
+    "anti_patterns": [
+      "A small waist and a corseted bust",
+      "A wide cage or bustle skirt",
+      "A long train for day",
+      "Stiff, heavy brocade",
+      "A high collar with a ruffle",
+      "A dress with a tight, shaped hip"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 4,
+    "structure": 1,
+    "luxury": 4,
+    "technicality": 2,
+    "chromatic_intensity": 3
+  },
+  "silhouette": {
+    "shape": "A straight tube from the shoulder to the knee with a low waist at the hip.",
+    "line": "A level bust, a drop waist at the hip, a hem at the knee and a bare or short sleeve.",
+    "fit": "Loose on the body; the dress hangs from the shoulder and does not follow the waist.",
+    "proportion": "Waist seam about 20 cm below the natural waist; hem 25 to 40 cm above the floor; bust, waist and hip nearly equal.",
+    "rules": [
+      "Place the waist seam at the hip, and use a sash or a belt there.",
+      "Hang the dress from the shoulder in straight panels with no darts.",
+      "Add movement with fringe, pleats or a hem in points, not with volume.",
+      "Match the beads to the cloth, so that the weight keeps the line straight.",
+      "Pair the dress with a cloche hat and a long string of beads."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "crepe-de-chine",
+      "jersey",
+      "chiffon",
+      "satin"
+    ],
+    "secondary": [
+      "silk-twill",
+      "velvet",
+      "machine-lace",
+      "tulle",
+      "taffeta"
+    ],
+    "avoid": [
+      "brocade",
+      "denim",
+      "polar-fleece",
+      "spandex-jersey"
+    ],
+    "rule": "Choose a soft, light cloth that hangs straight: jersey for day, crêpe de Chine for the afternoon, beaded chiffon for the evening."
+  },
+  "construction": {
+    "methods": [
+      "straight panels with a low waist seam",
+      "bias-cut godets or pleats in the skirt",
+      "glass beads sewn on by tambour hook",
+      "pleats set by heat",
+      "silk slip cut in the same line"
+    ],
+    "closures": "A side placket with snaps or hooks, or no closure at all when the dress pulls on over the head.",
+    "details": "A round or V neckline, a bare arm, a low sash, a fringe or a hem with points, and long beads."
+  },
+  "surface": {
+    "finishes": [
+      "beaded",
+      "matte",
+      "embroidered",
+      "heat-set-pleated"
+    ],
+    "pattern": "Plain jersey for day; for evening, beads in Art Deco bands and fans, or all-over sequins and fringe.",
+    "gloss": "Jersey and crêpe at 2–6 GU; beaded chiffon at 20–50 GU where the glass catches light.",
+    "wear": "Glass beads pull the silk and the thread rots, so old beaded dresses shed beads and tear at the shoulder."
+  },
+  "palette": {
+    "strategy": "Plain neutrals in jersey for day; black, silver and jewel colours for the evening.",
+    "colours": [
+      {
+        "name": "Black",
+        "hex": "#1B1B1D",
+        "role": "little black dress"
+      },
+      {
+        "name": "Navy jersey",
+        "hex": "#222C45",
+        "role": "day dress"
+      },
+      {
+        "name": "Beige",
+        "hex": "#CDB89A",
+        "role": "day dress"
+      },
+      {
+        "name": "Silver bead",
+        "hex": "#B9BCC2",
+        "role": "evening"
+      },
+      {
+        "name": "Peach",
+        "hex": "#EBBFA4",
+        "role": "chiffon"
+      },
+      {
+        "name": "Jade green",
+        "hex": "#3F8F76",
+        "role": "evening"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "cutting straight panels with a few seams",
+      "bead work by hand on a frame",
+      "knit jersey on a machine",
+      "pleating by hand and by heat"
+    ],
+    "scale": "Couture in Paris, and a large trade in copies by the department store; the simple cut gave a home dressmaker a chance to copy it.",
+    "signs": "A straight cut with a low waist seam, a hem at the knee, and weight of beads along the hem."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "dress",
+        "form": "Chemise dress with a low waist and a knee hem",
+        "material": "crepe-de-chine",
+        "finish": "matte"
+      },
+      {
+        "object": "evening-gown",
+        "form": "Beaded chiffon dress with a fringe hem",
+        "material": "chiffon",
+        "finish": "beaded"
+      },
+      {
+        "object": "knit-jumper",
+        "form": "Jersey top in a bold band pattern",
+        "material": "jersey",
+        "finish": "matte"
+      },
+      {
+        "object": "suit-jacket",
+        "form": "Cardigan jacket of jersey, trimmed with braid",
+        "material": "jersey",
+        "finish": "matte"
+      },
+      {
+        "object": "skirt",
+        "form": "Pleated skirt to the knee",
+        "material": "crepe-de-chine",
+        "finish": "heat-set-pleated"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1920s flapper dress",
+      "straight drop-waist chemise",
+      "knee-length hem",
+      "beaded silk chiffon",
+      "fringe and glass beads",
+      "cloche hat",
+      "long string of pearls",
+      "bobbed hair",
+      "Art Deco dance hall",
+      "black and silver",
+      "jersey day dress",
+      "black and white studio photograph"
+    ],
+    "negative": [
+      "corset waist",
+      "full skirt",
+      "crinoline",
+      "long sleeves with ruffles",
+      "denim",
+      "logo"
+    ],
+    "canonical_works": [
+      {
+        "work": "Jersey dress collection",
+        "maker": "Gabrielle Chanel",
+        "year": 1916
+      },
+      {
+        "work": "Little black dress",
+        "maker": "Gabrielle Chanel",
+        "year": 1926
+      },
+      {
+        "work": "Robe de style",
+        "maker": "Jeanne Lanvin",
+        "year": 1925
+      },
+      {
+        "work": "La Garçonne (novel)",
+        "maker": "Victor Margueritte",
+        "year": 1922
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Dress, woman's (AM 1970.236-1).jpg",
+      "kind": "image",
+      "credit": "Unknown author",
+      "licence": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dress,_woman%27s_(AM_1970.236-1).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Dress%2C_woman%27s_%28AM_1970.236-1%29.jpg/960px-Dress%2C_woman%27s_%28AM_1970.236-1%29.jpg",
+      "year": 1920
+    },
+    {
+      "title": "A flapper girl LCCN2012645724.tif",
+      "kind": "image",
+      "credit": "C. W. Turner",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:A_flapper_girl_LCCN2012645724.tif",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/A_flapper_girl_LCCN2012645724.tif/lossy-page1-960px-A_flapper_girl_LCCN2012645724.tif.jpg",
+      "maker": "C. W. Turner",
+      "year": 1922
+    }
+  ],
+  "lineage": {
+    "evolved_from": [],
+    "rebelled_against": [
+      "crinoline-and-bustle-dress"
+    ],
+    "hybridized_with": [],
+    "echoes": [
+      "art-deco-interior",
+      "art-deco-product"
+    ]
+  },
+  "emotion": {
+    "target_response": "A sense of ease and speed: the viewer sees a short, free line and reads freedom and the dance floor.",
+    "keywords": [
+      "liberated",
+      "youthful",
+      "modern",
+      "bright",
+      "boyish",
+      "restless"
+    ],
+    "brand_archetypes": [
+      "outlaw",
+      "jester"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "flapper dress",
+      "1920s dress",
+      "garçonne",
+      "drop waist",
+      "charleston dress",
+      "beaded dress",
+      "chemise dress",
+      "jazz age"
+    ],
+    "use_cases": [
+      "a period costume brief for a 1920s film",
+      "a beaded evening dress for a themed event",
+      "a fashion image prompt for a jazz age party",
+      "a museum label for a 1920s dress"
+    ],
+    "avoid_when": [
+      "the brief wants a small waist",
+      "the brief is a full-skirted dress",
+      "the brief wants a line close to the body"
+    ],
+    "modifiers": [
+      {
+        "request": "softer, longer, close to the body",
+        "toward": "bias-cut-glamour",
+        "how": "Move the waist to the natural line, cut silk on the bias, and let the hem fall to the floor."
+      },
+      {
+        "request": "shorter, bolder, 1960s",
+        "toward": "mod-and-mini",
+        "how": "Raise the hem above the knee, use a strong print, and keep the straight shift line."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Flapper",
+      "url": "https://en.wikipedia.org/wiki/Flapper"
+    },
+    {
+      "title": "Wikipedia: 1920–1929 in Western fashion",
+      "url": "https://en.wikipedia.org/wiki/1920s_in_Western_fashion"
+    },
+    {
+      "title": "Wikipedia: Gabrielle Chanel",
+      "url": "https://en.wikipedia.org/wiki/Coco_Chanel"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.4,
+      "min": 0.05,
+      "max": 1,
+      "note": "Day dresses in jersey are plain; evening dresses carry beads over the whole surface."
+    },
+    "proportion_scale": {
+      "default": 0.4,
+      "min": 0.2,
+      "max": 0.7
+    },
+    "surface_gloss": {
+      "default": 10,
+      "min": 2,
+      "max": 55
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "silver",
+      "options": [
+        "silver",
+        "yellow-gold",
+        "black",
+        "none"
+      ]
+    }
+  }
+}

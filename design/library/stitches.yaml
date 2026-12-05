@@ -1,0 +1,19 @@
+# Stichtypen nach ISO 4915 (für Konstruktionsangaben im Tech Pack). Lieferantentauglich (englisch).
+stitches:
+  "301": Lockstitch (single needle)
+  "401": 2-thread chainstitch
+  "406": 2-needle bottom coverstitch
+  "407": 3-needle bottom coverstitch
+  "504": 3-thread overlock
+  "514": 4-thread overlock
+  "516": 5-thread safety stitch (401 + 504)
+  "602": 2-needle top-and-bottom coverstitch
+  "605": 3-needle top-and-bottom coverstitch
+  "607": 4-needle flatlock (flat seam)
+  bartack: Bartack (reinforcement)
+  seam-tape: Heat-sealed seam tape (waterproof)
+
+# Standard-Stichdichte (Stiche pro 3 cm), wenn im Style nichts anderes steht
+spi_default:
+  knit: "12–14 per 3 cm"
+  woven: "10–12 per 3 cm"

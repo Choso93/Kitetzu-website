@@ -1,0 +1,347 @@
+{
+  
+  "id": "stiletto-heel",
+  "domain": "fashion",
+  "name": "Stiletto heel",
+  "aliases": [
+    "Spike heel",
+    "Pointed-toe court shoe",
+    "Stiletto court shoe"
+  ],
+  "era_id": "war-and-new-look",
+  "branch": "shoes",
+  "time_period": {
+    "start": 1953,
+    "end": null,
+    "label": "1953–present"
+  },
+  "region": "Paris, France",
+  "summary": "The court shoe on a thin heel of 7 to 12 cm, held by a steel shank. It has a long, narrow vamp, a pointed toe and a heel no wider than a pencil at the tip.",
+  "philosophy": {
+    "core_thesis": "A thin steel-cored heel lifts the heel and lengthens the leg, so the shoe is about line, balance and the arch of the foot.",
+    "design_principles": [
+      "Set the heel at 7 to 12 cm, and thin it to 1 cm or less at the tip.",
+      "Core the heel with a steel rod, so that it carries the weight of the body.",
+      "Fit a steel shank in the arch, so that the sole does not sag.",
+      "Cut a long, pointed vamp; show the toe cleft or a small toe cover.",
+      "Set the heel straight under the centre of the heel bone.",
+      "Cut the throat low so that the instep shows.",
+      "Cover the shoe in one material and one colour, with a matched heel."
+    ],
+    "anti_patterns": [
+      "A thick, block heel",
+      "A square or round toe",
+      "A platform sole",
+      "A shoe with decoration on every part",
+      "A flat, soft sole that bends at the arch"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 2,
+    "structure": 4,
+    "luxury": 4,
+    "technicality": 4,
+    "chromatic_intensity": 2
+  },
+  "silhouette": {
+    "shape": "A long, narrow shoe, with a pointed toe and a thin heel that carries the line of the leg.",
+    "line": "A single curve from the toe through the arch to the heel; the foot is nearly vertical at the heel.",
+    "fit": "Close and tight at the heel and the side, held by a deep heel cup and a firm shank.",
+    "proportion": "Heel 7 to 12 cm; heel tip under 1 cm; the toe point about 6 cm beyond the ball of the foot.",
+    "rules": [
+      "Keep the heel under the centre of the foot.",
+      "Cut the throat low and the vamp long.",
+      "Cover the heel in the same material as the shoe.",
+      "Finish a point with a thin, even edge."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "kidskin",
+      "patent-leather",
+      "satin",
+      "suede"
+    ],
+    "secondary": [
+      "calfskin",
+      "stainless-steel",
+      "exotic-skin",
+      "silk-twill",
+      "brocade"
+    ],
+    "avoid": [
+      "eva-foam",
+      "vulcanised-rubber",
+      "canvas",
+      "crepe-rubber"
+    ],
+    "rule": "Use fine kid or suede for day, patent or satin for evening, and a steel rod and shank to carry the heel. The rubber top piece is the only rubber part."
+  },
+  "construction": {
+    "methods": [
+      "steel shank riveted in the arch",
+      "steel rod cast in the heel",
+      "hand lasting on a high-heeled last",
+      "skived edge on the vamp",
+      "heel covered by hand",
+      "leather lining and insole"
+    ],
+    "closures": "A slip-on court shoe, or an ankle strap with a small buckle on a sandal.",
+    "details": "A pointed toe, a thin steel-cored heel with a rubber top piece, a low throat, a covered heel and a padded insole."
+  },
+  "surface": {
+    "finishes": [
+      "patent-lacquered",
+      "matte",
+      "glazed",
+      "beaded",
+      "embroidered"
+    ],
+    "pattern": "Plain; a single colour, a bow or a small buckle for display.",
+    "gloss": "Suede at 2–5 GU; kid at 10–25 GU; patent at 80–95 GU.",
+    "wear": "The style wants a new, clean shoe; a worn heel tip or a scuffed toe spoils the line."
+  },
+  "palette": {
+    "strategy": "Black, nude and red, with a deep jewel colour for the evening.",
+    "colours": [
+      {
+        "name": "Black",
+        "hex": "#141417",
+        "role": "court shoe"
+      },
+      {
+        "name": "Nude",
+        "hex": "#D9B8A0",
+        "role": "court shoe"
+      },
+      {
+        "name": "Lacquer red",
+        "hex": "#B3141F",
+        "role": "evening shoe"
+      },
+      {
+        "name": "Champagne",
+        "hex": "#D8C39A",
+        "role": "satin shoe"
+      },
+      {
+        "name": "Midnight",
+        "hex": "#1B2540",
+        "role": "evening shoe"
+      },
+      {
+        "name": "Taupe",
+        "hex": "#8C7A6B",
+        "role": "suede shoe"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "pattern cutting on a high-heeled last",
+      "steel shank fitting",
+      "hand lasting",
+      "heel covering",
+      "hand stitching of the vamp"
+    ],
+    "scale": "Haute couture shoes made by a few houses, then, from the 1950s, factory lines in Italy, France and the United States.",
+    "signs": "A thin even heel, a smooth upper with no wrinkles, a firm shank and a clean edge."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "court-shoe",
+        "form": "Black kid court shoe with a 10 cm heel",
+        "material": "kidskin",
+        "finish": "matte"
+      },
+      {
+        "object": "court-shoe",
+        "form": "Patent pointed court shoe with a thin heel",
+        "material": "patent-leather",
+        "finish": "patent-lacquered"
+      },
+      {
+        "object": "sandal",
+        "form": "Satin evening sandal with an ankle strap",
+        "material": "satin",
+        "finish": "glazed"
+      },
+      {
+        "object": "mule",
+        "form": "Beaded satin mule on a spike heel",
+        "material": "satin",
+        "finish": "beaded"
+      },
+      {
+        "object": "ankle-boot",
+        "form": "Suede ankle boot with a pointed toe and a thin heel",
+        "material": "suede",
+        "finish": "matte"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "stiletto heel court shoe",
+      "thin steel-cored heel",
+      "pointed toe",
+      "patent leather pump",
+      "low throat",
+      "arched foot",
+      "1950s Paris shoe",
+      "black and red",
+      "studio shoe photograph, hard light",
+      "elegant long line"
+    ],
+    "negative": [
+      "block heel",
+      "platform",
+      "sneaker",
+      "rubber sole",
+      "chunky boot",
+      "round toe"
+    ],
+    "canonical_works": [
+      {
+        "work": "Pointed court shoe with thin heel",
+        "maker": "Roger Vivier",
+        "year": 1953
+      },
+      {
+        "work": "Louis XV heel shoe",
+        "maker": "Roger Vivier",
+        "year": 1955
+      },
+      {
+        "work": "Ankle-strap sandal",
+        "maker": "Christian Dior and Roger Vivier",
+        "year": 1953
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "1952 ad for stiletto heels",
+      "kind": "image",
+      "year": 1952,
+      "credit": "Unknown authorUnknown author",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:1952_ad_for_stiletto_heels.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/1952_ad_for_stiletto_heels.jpg/960px-1952_ad_for_stiletto_heels.jpg"
+    },
+    {
+      "title": "High heel shoes worn by Marilyn Monroe in Montreal, 1957 - Bata Shoe Museum -...",
+      "kind": "image",
+      "year": 1957,
+      "credit": "Daderot",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:High_heel_shoes_worn_by_Marilyn_Monroe_in_Montreal,_1957_-_Bata_Shoe_Museum_-_DSC00340.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/High_heel_shoes_worn_by_Marilyn_Monroe_in_Montreal%2C_1957_-_Bata_Shoe_Museum_-_DSC00340.JPG/960px-High_heel_shoes_worn_by_Marilyn_Monroe_in_Montreal%2C_1957_-_Bata_Shoe_Museum_-_DSC00340.JPG"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "art-deco-dance-shoe"
+    ],
+    "rebelled_against": [],
+    "hybridized_with": [
+      "new-look"
+    ],
+    "echoes": []
+  },
+  "emotion": {
+    "target_response": "A sense of poise and danger: a sharp line that shows height, balance and control.",
+    "keywords": [
+      "sharp",
+      "elegant",
+      "assertive",
+      "poised",
+      "glamorous"
+    ],
+    "brand_archetypes": [
+      "lover",
+      "ruler"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "stiletto",
+      "spike heel",
+      "pointed court shoe",
+      "1950s heel",
+      "vivier",
+      "high heel pump"
+    ],
+    "use_cases": [
+      "a 1950s costume brief",
+      "a couture heel design",
+      "a fashion image prompt for an evening shoe",
+      "a museum label for a mid-century shoe"
+    ],
+    "avoid_when": [
+      "the brief wants a flat or comfortable shoe",
+      "the brief wants a platform",
+      "the brief is a men's dress shoe"
+    ],
+    "modifiers": [
+      {
+        "request": "rawer, bigger",
+        "toward": "glam-platform-shoe",
+        "how": "Add a 5 cm platform, widen the heel, and use patent or glitter in a bright colour."
+      },
+      {
+        "request": "softer, earlier",
+        "toward": "art-deco-dance-shoe",
+        "how": "Round the toe, add a T-strap, and lower the heel to 6 cm."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Stiletto heel",
+      "url": "https://en.wikipedia.org/wiki/Stiletto_heel"
+    },
+    {
+      "title": "Wikipedia: Roger Vivier",
+      "url": "https://en.wikipedia.org/wiki/Roger_Vivier"
+    },
+    {
+      "title": "Wikipedia: Court shoe",
+      "url": "https://en.wikipedia.org/wiki/Court_shoe"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.15,
+      "min": 0,
+      "max": 0.6,
+      "note": "A stiletto carries one decoration at most: a bow, a buckle or a few beads."
+    },
+    "proportion_scale": {
+      "default": 0.8,
+      "min": 0.5,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 60,
+      "min": 2,
+      "max": 95
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none",
+        "silver",
+        "yellow-gold",
+        "black",
+        "steel"
+      ]
+    }
+  }
+}

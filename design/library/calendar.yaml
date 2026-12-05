@@ -1,0 +1,15 @@
+# Zeitplan-Vorlage (Time & Action) – rückwärts vom Launch-Datum einer Kollektion gerechnet.
+# weeks_before_launch: typische Vorlaufzeiten für kleine Streetwear-Marken mit Produktion in
+# Übersee. Mit eurem Lieferanten abgleichen und hier anpassen; kdb.py plan nutzt diese Werte.
+
+milestones:
+  - {key: concept_freeze,  weeks_before_launch: 24, name_de: "Konzept + Styles festgelegt"}
+  - {key: techpack_sent,   weeks_before_launch: 22, name_de: "Tech Pack + Schnitte an Lieferant"}
+  - {key: proto_received,  weeks_before_launch: 18, name_de: "Proto-Muster erhalten"}
+  - {key: fit_approved,    weeks_before_launch: 16, name_de: "Passform freigegeben (ggf. 2. Proto)"}
+  - {key: labdips_ok,      weeks_before_launch: 15, name_de: "Lab-Dips + Print-Strike-offs freigegeben"}
+  - {key: sms_approved,    weeks_before_launch: 12, name_de: "Salesman-/Pre-Production-Sample freigegeben"}
+  - {key: bulk_start,      weeks_before_launch: 10, name_de: "Produktionsstart (Bulk)"}
+  - {key: ex_factory,      weeks_before_launch: 5,  name_de: "Ex-Factory (Ware fertig, QC bestanden)"}
+  - {key: warehouse,       weeks_before_launch: 2,  name_de: "Ware im Lager, Content-Shooting"}
+  - {key: launch,          weeks_before_launch: 0,  name_de: "Drop live"}

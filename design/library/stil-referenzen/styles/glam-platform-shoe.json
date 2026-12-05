@@ -1,0 +1,339 @@
+{
+  
+  "id": "glam-platform-shoe",
+  "domain": "fashion",
+  "name": "Glam platform shoe",
+  "aliases": [
+    "Platform boot",
+    "Glitter-rock platform",
+    "Seventies platform"
+  ],
+  "era_id": "youthquake",
+  "branch": "shoes",
+  "time_period": {
+    "start": 1970,
+    "end": 1979,
+    "label": "1970–1979"
+  },
+  "region": "London, England",
+  "summary": "The raised shoe of glam rock and disco. It has a platform sole of 5 to 10 cm, a thick heel, and a loud upper in patent, glitter, suede or snake print.",
+  "philosophy": {
+    "core_thesis": "A glam shoe adds height and noise: a thick platform and a bright upper make the wearer taller, louder and not quite real.",
+    "design_principles": [
+      "Raise the sole 5 to 10 cm at the toe, with a heel 2 to 4 cm higher than the platform.",
+      "Cut the platform in layers of cork, wood or foam, and cover them in leather or cloth.",
+      "Use a rounded or a squared toe, and a wide, solid heel.",
+      "Cover the upper in a loud material: patent, glitter, mirror, snake print or metallic.",
+      "Add stars, stripes or a stacked sole in two or three colours.",
+      "Close the shoe with a thick ankle strap, a buckle, or a high lace shaft.",
+      "Match the platform edge to the upper in colour, or contrast it on purpose."
+    ],
+    "anti_patterns": [
+      "A thin, tall stiletto",
+      "A quiet, plain dress shoe",
+      "A flat, low sole",
+      "A fine, small pattern",
+      "A single muted colour and a thin heel"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 5,
+    "structure": 3,
+    "luxury": 3,
+    "technicality": 3,
+    "chromatic_intensity": 5
+  },
+  "silhouette": {
+    "shape": "A heavy, tall shoe: a thick platform, a wide heel and a short vamp that sits on top.",
+    "line": "A strong, stepped line: the platform edge, the heel and the upper in blocks of colour.",
+    "fit": "Snug at the instep and the ankle, with a strap to hold the foot over the thick sole.",
+    "proportion": "Platform 5 to 10 cm; heel 9 to 15 cm; the ratio of platform to heel about 1 to 2.",
+    "rules": [
+      "Keep the platform thick and the heel wide.",
+      "Wear it with flared or wide trousers that show the sole.",
+      "Use two colours or more on the sole.",
+      "Add a strap at the ankle for a sandal or mule."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "patent-leather",
+      "suede",
+      "calfskin",
+      "satin"
+    ],
+    "secondary": [
+      "exotic-skin",
+      "kidskin",
+      "pvc-leathercloth",
+      "velvet",
+      "acrylic-glass",
+      "brocade"
+    ],
+    "avoid": [
+      "vegetable-tanned-leather",
+      "canvas",
+      "shell-cordovan",
+      "serge"
+    ],
+    "rule": "Use patent, suede and satin for the upper, and add snake skin, vinyl and clear acrylic for show. Build the sole from layers of wood, cork or foam."
+  },
+  "construction": {
+    "methods": [
+      "built-up platform of layered cork or wood",
+      "covered platform in leather or vinyl",
+      "wide moulded heel",
+      "hand lasting over a platform last",
+      "ankle strap riveted to the quarter",
+      "contrast-colour sole edge"
+    ],
+    "closures": "An ankle strap with a buckle, a lace shaft, or a zip at the side of a boot.",
+    "details": "A stacked and striped platform, a glitter or mirror vamp, a star motif, a buckled ankle strap and a wide block heel."
+  },
+  "surface": {
+    "finishes": [
+      "patent-lacquered",
+      "glazed",
+      "gilded",
+      "embroidered",
+      "screen-printed",
+      "cabochon"
+    ],
+    "pattern": "Loud and graphic: stars, stripes, snake print, glitter and mirror pieces.",
+    "gloss": "Patent and vinyl at 80–95 GU; glitter and mirror at 90–100 GU; suede at 2–5 GU.",
+    "wear": "The shoe shows its age quickly: peeling vinyl and chipped paint look tired, but scuffs on a platform are normal."
+  },
+  "palette": {
+    "strategy": "Bold, high-chroma colours and metals, in blocks and stripes.",
+    "colours": [
+      {
+        "name": "Glitter silver",
+        "hex": "#C7CBD1",
+        "role": "upper"
+      },
+      {
+        "name": "Electric blue",
+        "hex": "#1A3FD0",
+        "role": "platform"
+      },
+      {
+        "name": "Hot pink",
+        "hex": "#E0388C",
+        "role": "upper"
+      },
+      {
+        "name": "Gold lamé",
+        "hex": "#D4AF37",
+        "role": "upper"
+      },
+      {
+        "name": "Black patent",
+        "hex": "#0D0D10",
+        "role": "upper"
+      },
+      {
+        "name": "Violet",
+        "hex": "#6B2FA8",
+        "role": "sole"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "building the platform in layers",
+      "covering the platform in leather or vinyl",
+      "hand lasting",
+      "gluing and stitching the upper",
+      "painting and glittering"
+    ],
+    "scale": "Made by small London shoemakers and by factories for the high street, in thousands of pairs for each season.",
+    "signs": "A thick, even platform, a bright and clean cover, a firm strap and a stable heel."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "platform-shoe",
+        "form": "Platform shoe with a stacked, striped sole",
+        "material": "patent-leather",
+        "finish": "patent-lacquered"
+      },
+      {
+        "object": "platform-shoe",
+        "form": "Platform shoe in snake skin on a wide heel",
+        "material": "exotic-skin",
+        "finish": "matte"
+      },
+      {
+        "object": "ankle-boot",
+        "form": "Platform ankle boot in suede with a high shaft",
+        "material": "suede",
+        "finish": "matte"
+      },
+      {
+        "object": "sandal",
+        "form": "Platform sandal in satin with an ankle strap",
+        "material": "satin",
+        "finish": "glazed"
+      },
+      {
+        "object": "mule",
+        "form": "Platform mule in vinyl with a printed star",
+        "material": "pvc-leathercloth",
+        "finish": "screen-printed"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1970s glam rock platform shoe",
+      "stacked platform sole",
+      "wide block heel",
+      "glitter and patent",
+      "stars and stripes",
+      "snake skin",
+      "ankle strap",
+      "silver and electric blue",
+      "bright studio photograph",
+      "high gloss colour"
+    ],
+    "negative": [
+      "stiletto heel",
+      "flat sole",
+      "sneaker",
+      "muted beige",
+      "Victorian boot",
+      "small detail"
+    ],
+    "canonical_works": [
+      {
+        "work": "Platform shoes",
+        "maker": "Terry de Havilland",
+        "year": 1972
+      },
+      {
+        "work": "Rainbow platform sandal",
+        "maker": "Salvatore Ferragamo",
+        "year": 1938
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Women's Charles Jourdan Green Platform Shoes (DPLA)",
+      "kind": "image",
+      "maker": "Charles Jourdan",
+      "credit": "Charles Jourdan",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Women%27s_Charles_Jourdan_Green_Platform_Shoes_Worn_by_Kathleen_Walsh-Piper_-_DPLA_-_2e94fbce81dc4ca4a9e286bb8eb7ec37_(page_1).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Women%27s_Charles_Jourdan_Green_Platform_Shoes_Worn_by_Kathleen_Walsh-Piper_-_DPLA_-_2e94fbce81dc4ca4a9e286bb8eb7ec37_%28page_1%29.jpg/960px-Women%27s_Charles_Jourdan_Green_Platform_Shoes_Worn_by_Kathleen_Walsh-Piper_-_DPLA_-_2e94fbce81dc4ca4a9e286bb8eb7ec37_%28page_1%29.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "stiletto-heel"
+    ],
+    "rebelled_against": [],
+    "hybridized_with": [
+      "hippie-bohemian-dress",
+      "mod-and-mini"
+    ],
+    "echoes": [
+      "pop-art-painting",
+      "space-age-pop-product"
+    ]
+  },
+  "emotion": {
+    "target_response": "A feeling of play and swagger: tall, loud and glittering, a shoe that makes an entrance.",
+    "keywords": [
+      "flamboyant",
+      "playful",
+      "bold",
+      "theatrical",
+      "glittering"
+    ],
+    "brand_archetypes": [
+      "jester",
+      "magician"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "platform shoes",
+      "glam rock shoes",
+      "1970s platform",
+      "disco shoe",
+      "platform boots",
+      "glitter shoe"
+    ],
+    "use_cases": [
+      "a costume brief for a 1970s glam or disco film",
+      "a stage costume for a rock performer",
+      "a bold fashion image prompt",
+      "a nostalgic 1970s collection"
+    ],
+    "avoid_when": [
+      "the brief wants a quiet dress shoe",
+      "the brief wants a thin heel",
+      "the brief wants a sports shoe"
+    ],
+    "modifiers": [
+      {
+        "request": "sharper, 1950s",
+        "toward": "stiletto-heel",
+        "how": "Remove the platform, thin the heel to a spike, and use plain black kid."
+      },
+      {
+        "request": "tougher, punk",
+        "toward": "subculture-workboot",
+        "how": "Remove the glitter, use black calf, and fit a lace shaft with a thick lug sole."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Platform shoe",
+      "url": "https://en.wikipedia.org/wiki/Platform_shoe"
+    },
+    {
+      "title": "Wikipedia: Glam rock",
+      "url": "https://en.wikipedia.org/wiki/Glam_rock"
+    },
+    {
+      "title": "Wikipedia: Terry de Havilland",
+      "url": "https://en.wikipedia.org/wiki/Terry_de_Havilland"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.8,
+      "min": 0.3,
+      "max": 1
+    },
+    "proportion_scale": {
+      "default": 0.9,
+      "min": 0.6,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 80,
+      "min": 2,
+      "max": 100
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "gunmetal",
+      "options": [
+        "gunmetal",
+        "silver",
+        "yellow-gold",
+        "rose-gold",
+        "chrome",
+        "none"
+      ]
+    }
+  }
+}

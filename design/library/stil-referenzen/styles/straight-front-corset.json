@@ -1,0 +1,336 @@
+{
+  
+  "id": "straight-front-corset",
+  "domain": "fashion",
+  "name": "Straight-Front Corset",
+  "aliases": [
+    "S-bend corset",
+    "Health corset",
+    "Swan-bill corset",
+    "Edwardian corset"
+  ],
+  "era_id": "belle-epoque-and-war",
+  "branch": "underwear",
+  "time_period": {
+    "start": 1900,
+    "end": 1908,
+    "label": "1900–1908"
+  },
+  "region": "Paris and London",
+  "summary": "The long, straight-busk corset of the Edwardian years. It presses the stomach flat, throws the hip back and the bust forward, and gives the S-curve of the 1900 silhouette.",
+  "philosophy": {
+    "core_thesis": "A corset that is cut straight in front and low on the bust is healthier and gives the new S-shaped line of 1900.",
+    "design_principles": [
+      "Cut the front busk long and straight, 35 to 45 cm, so that the stomach lies flat.",
+      "Cut the top edge low at the bust, so that the bust is free and sits forward.",
+      "Cut the back to curve in at the waist and out at the hip, to push the hip back.",
+      "Reduce the pressure on the stomach, and put the hold on the hip and the back.",
+      "Make the body of coutil or strong cotton, with spring steel in the busk and the bones.",
+      "Add four suspenders to the lower edge, for the stockings.",
+      "Trim the top with machine lace and a narrow ribbon."
+    ],
+    "anti_patterns": [
+      "A short corset that curves in at the stomach",
+      "A high, full bust held up by the bone",
+      "A soft bandeau bra with no waist",
+      "Stretch cloth and elastic panels",
+      "A round hourglass with no forward tilt"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 3,
+    "structure": 5,
+    "luxury": 3,
+    "technicality": 3,
+    "chromatic_intensity": 1
+  },
+  "silhouette": {
+    "shape": "An S-curve: a full bust forward, a small waist, and a hip pushed back, with a flat, long front.",
+    "line": "A long line from the bust to the thigh; the front is straight and the back curves in.",
+    "fit": "Firm on the waist and the hip, low and loose on the bust; the busk guides the stomach flat.",
+    "proportion": "Busk 35 to 45 cm; waist 55 to 60 cm; the corset reaches 10 to 15 cm below the waist at the front.",
+    "rules": [
+      "Run the front busk straight from the bust to the groin.",
+      "Cut the top edge at or below the bust line.",
+      "Set a steel strip at each side of the back lacing.",
+      "Hang four suspenders from the lower edge.",
+      "Cover the top with a corset cover of cotton and lace."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "coutil",
+      "satin",
+      "spring-steel",
+      "elastic-webbing"
+    ],
+    "secondary": [
+      "machine-lace",
+      "cambric",
+      "taffeta",
+      "frame-knit-hosiery",
+      "whalebone",
+      "silk-twill",
+      "brass"
+    ],
+    "avoid": [
+      "spandex-jersey",
+      "powernet",
+      "nylon-tricot",
+      "jersey"
+    ],
+    "rule": "Use coutil for the body and spring steel for the busk; add satin or silk for show, with elastic webbing in the suspenders."
+  },
+  "construction": {
+    "methods": [
+      "long panels cut to a graded pattern",
+      "straight busk of two spring-steel plates",
+      "spring-steel bones at each seam",
+      "metal eyelets in a laced back",
+      "elastic suspenders at the hem",
+      "lace and ribbon at the top edge"
+    ],
+    "closures": "A long busk of studs and loops at the front, with a cord laced through metal eyelets at the back.",
+    "details": "Suspenders of elastic with a metal clip, a ribbon at the top, a small lace flounce, and a stay-bone at each hip."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "glazed",
+      "embroidered",
+      "block-printed"
+    ],
+    "pattern": "Plain white or pale colour; fine broderie, small flowers or a stripe on a corset for show.",
+    "gloss": "Coutil at 3–8 GU; satin and taffeta at 30–60 GU.",
+    "wear": "The lower edge creases from sitting, and the busk bends after a year of daily use."
+  },
+  "palette": {
+    "strategy": "White, pale pink and pale blue, with black for mourning; the line, not the colour, is the point.",
+    "colours": [
+      {
+        "name": "Corset white",
+        "hex": "#EFEADF",
+        "role": "coutil"
+      },
+      {
+        "name": "Pale pink",
+        "hex": "#E8C9C6",
+        "role": "corset for show"
+      },
+      {
+        "name": "Powder blue",
+        "hex": "#B7C6D6",
+        "role": "satin corset"
+      },
+      {
+        "name": "Black",
+        "hex": "#1E1D20",
+        "role": "mourning corset"
+      },
+      {
+        "name": "Steel grey",
+        "hex": "#939699",
+        "role": "busk and bones"
+      },
+      {
+        "name": "Ecru lace",
+        "hex": "#E4D8C0",
+        "role": "top edge"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "paper pattern graded in sizes",
+      "panels sewn on a machine in a factory",
+      "channels filled with spring steel",
+      "metal eyelets set by a machine",
+      "lace sewn on by hand"
+    ],
+    "scale": "Made in a factory in standard sizes in Paris, London and the United States; a fitted corset was also made to measure by a corsetière.",
+    "signs": "It has a long straight busk, a low bust line and a back that curves out at the hip. It also has suspenders at the hem and a trade stamp on the inside."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "corset",
+        "form": "Long straight-busk corset in coutil, low at the bust",
+        "material": "coutil",
+        "finish": "matte"
+      },
+      {
+        "object": "corset",
+        "form": "Corset in satin with a lace top and a ribbon",
+        "material": "satin",
+        "finish": "embroidered"
+      },
+      {
+        "object": "slip",
+        "form": "Cotton corset cover with a lace edge",
+        "material": "cambric",
+        "finish": "matte"
+      },
+      {
+        "object": "petticoat",
+        "form": "Silk taffeta petticoat with a flounce at the hem",
+        "material": "taffeta",
+        "finish": "glazed"
+      },
+      {
+        "object": "stockings",
+        "form": "Knitted silk stockings held by the corset suspenders",
+        "material": "frame-knit-hosiery",
+        "finish": "matte"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "Edwardian corset",
+      "straight-front busk",
+      "S-bend silhouette",
+      "1905",
+      "long busk",
+      "coutil and lace",
+      "suspenders at the hem",
+      "museum garment on a stand",
+      "corset cover with lace",
+      "period fashion plate",
+      "pale pink satin"
+    ],
+    "negative": [
+      "modern bra",
+      "hourglass",
+      "elastic stretch",
+      "seamless",
+      "lingerie model",
+      "neon colour"
+    ],
+    "canonical_works": [
+      {
+        "work": "Straight-front health corset",
+        "maker": "Inès Gaches-Sarraute",
+        "year": 1900
+      },
+      {
+        "work": "Peach silk corset with metal bones, hooks and studs",
+        "maker": "unknown maker",
+        "year": 1910
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Peach silk corset with metal bones, about 1910",
+      "kind": "image",
+      "credit": "Auckland Museum",
+      "licence": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Corset_(AM_1994.213-1).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Corset_%28AM_1994.213-1%29.jpg/960px-Corset_%28AM_1994.213-1%29.jpg",
+      "year": 1910
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "victorian-corsetry"
+    ],
+    "rebelled_against": [],
+    "hybridized_with": [
+      "crinoline-and-bustle-dress"
+    ],
+    "echoes": []
+  },
+  "emotion": {
+    "target_response": "A sense of upright poise: a long line, a forward bust and a flat front that carries the lace and the tailored skirt.",
+    "keywords": [
+      "poised",
+      "upright",
+      "formal",
+      "refined",
+      "structured"
+    ],
+    "brand_archetypes": [
+      "ruler",
+      "caregiver"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "straight-front corset",
+      "s-bend corset",
+      "edwardian corset",
+      "health corset",
+      "1900 silhouette",
+      "long busk",
+      "swan-bill",
+      "gaches-sarraute"
+    ],
+    "use_cases": [
+      "an Edwardian costume brief",
+      "a museum label or object study",
+      "a period film wardrobe",
+      "a period-correct fashion image prompt"
+    ],
+    "avoid_when": [
+      "the brief wants a soft bra of the 1920s",
+      "the brief wants the older steel-busk hourglass",
+      "the brief is modern shapewear"
+    ],
+    "modifiers": [
+      {
+        "request": "rounder waist",
+        "toward": "victorian-corsetry",
+        "how": "Shorten the busk, curve in at the stomach, add gussets, and keep the coutil and the steel."
+      },
+      {
+        "request": "softer, flat chest",
+        "toward": "bandeau-brassiere",
+        "how": "Remove the bone and the busk, and flatten the bust with a plain band of silk or cotton."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Corset",
+      "url": "https://en.wikipedia.org/wiki/Corset"
+    },
+    {
+      "title": "Wikipedia: Inès Gaches-Sarraute",
+      "url": "https://en.wikipedia.org/wiki/In%C3%A8s_Gaches-Sarraute"
+    },
+    {
+      "title": "Wikipedia: S-bend corset",
+      "url": "https://en.wikipedia.org/wiki/S-bend_corset"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.3,
+      "min": 0.05,
+      "max": 0.6,
+      "note": "The day corset is plain; a corset for show carries lace and ribbon."
+    },
+    "proportion_scale": {
+      "default": 0.7,
+      "min": 0.4,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 8,
+      "min": 3,
+      "max": 55
+    },
+    "era_blend": {
+      "default": 0.15,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "steel",
+      "options": [
+        "steel",
+        "none"
+      ]
+    }
+  }
+}

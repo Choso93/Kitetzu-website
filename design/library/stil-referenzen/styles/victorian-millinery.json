@@ -1,0 +1,357 @@
+{
+  
+  "id": "victorian-millinery",
+  "domain": "fashion",
+  "name": "Victorian millinery",
+  "aliases": [
+    "Victorian hats and bonnets",
+    "Poke bonnet and trimmed hat"
+  ],
+  "era_id": "victorian-dress",
+  "branch": "accessories",
+  "time_period": {
+    "start": 1840,
+    "end": 1900,
+    "label": "1840–1900"
+  },
+  "region": "London and Paris",
+  "summary": "The women's hats and bonnets of Queen Victoria's reign. A wire and buckram frame carried silk, velvet, felt or straw, trimmed by hand with ribbon, flowers and feathers. The shape followed the dress, from deep poke bonnet to small tilted hat.",
+  "philosophy": {
+    "core_thesis": "A hat completes a lady's dress, and the trim shows the skill of the milliner.",
+    "design_principles": [
+      "Build the shape on a wire and buckram frame, then cover it with cloth cut on the bias.",
+      "Cut the brim of a poke bonnet 8 to 12 cm deep in the 1840s, so that the face looks out of a tunnel.",
+      "Shrink the bonnet to a small hat at the back of the head by the 1860s, as the hair is dressed higher.",
+      "Tie the strings under the chin in a silk bow 4 to 6 cm wide.",
+      "Mass the trim at one side or at the front: flowers, ribbon loops, a plume or a bird.",
+      "Match the cloth of the trim to the dress of the wearer.",
+      "Use felt for winter, silk for the evening and plaited straw for summer.",
+      "Sew the lining and the head band by hand."
+    ],
+    "anti_patterns": [
+      "A bare hat with no trim",
+      "A flat crown in the modern shape",
+      "Sports felt, baseball caps and visors",
+      "Plastic flowers and synthetic net",
+      "Machine-sprayed colour on the crown"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 5,
+    "structure": 4,
+    "luxury": 3,
+    "technicality": 2,
+    "chromatic_intensity": 3
+  },
+  "silhouette": {
+    "shape": "A small frame that stands high or far forward on smooth hair, with the trim massed at one side.",
+    "line": "A curved brim line that frames the face, and a crown that slopes back to the nape.",
+    "fit": "The hat perches on the head and is held by ribbon strings under the chin or by a long hat pin.",
+    "proportion": "Poke brim 8–12 cm deep in the 1840s; bonnet width 20–24 cm; crown 8–10 cm high; trim up to half the height of the hat.",
+    "rules": [
+      "Frame the face with the brim, and keep the hair smooth under it.",
+      "Shorten the brim and raise the crown as the decades pass, until the bonnet is a small hat in the 1870s.",
+      "Place the main trim at the front or at one side, never at the centre back.",
+      "Fill the space between the brim and the cheek with a ruche of tulle or lace."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "felt",
+      "velvet",
+      "taffeta",
+      "satin"
+    ],
+    "secondary": [
+      "toquilla-straw",
+      "tulle",
+      "silk-twill",
+      "machine-lace",
+      "crepe-de-chine",
+      "feather"
+    ],
+    "avoid": [
+      "polar-fleece",
+      "spandex-jersey",
+      "ripstop-nylon",
+      "denim"
+    ],
+    "rule": "Cover a stiff frame with a cloth that takes a bias fold. Use felt and velvet for winter, taffeta and satin for dress, tulle and lace for the evening."
+  },
+  "construction": {
+    "methods": [
+      "wire and buckram frame",
+      "felt steamed and blocked on a wooden block",
+      "bias-cut silk covering",
+      "hand-made silk flowers",
+      "ribbon bows sewn by hand",
+      "hand-sewn lining and head band"
+    ],
+    "closures": "Ribbon strings tied under the chin, or a long hat pin through the crown.",
+    "details": "A ruche of tulle at the brim edge, a curtain at the nape and a bow at the side. Flowers, a plume or a bird trim the crown."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "glazed",
+      "embroidered",
+      "beaded",
+      "synthetic-dyed",
+      "fulled"
+    ],
+    "pattern": "Plain cloth in one colour with a contrast trim; a check or stripe in the ribbon; jet beads on the mourning bonnet.",
+    "gloss": "Velvet and felt at 2–6 GU; silk taffeta and satin at 30–60 GU.",
+    "wear": "A new, crisp trim is the aim; sun fades silk, and a limp bow or a crushed brim ends the life of the hat."
+  },
+  "palette": {
+    "strategy": "One main colour for the hat, taken from the dress, with a trim in a contrast or a tone close to it; black for mourning.",
+    "colours": [
+      {
+        "name": "Mourning black",
+        "hex": "#1C1B1F",
+        "role": "crape bonnet"
+      },
+      {
+        "name": "Mauve",
+        "hex": "#8B5A8C",
+        "role": "aniline silk, 1860s"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#A81F6B",
+        "role": "ribbon and flowers"
+      },
+      {
+        "name": "Straw cream",
+        "hex": "#E3D3A8",
+        "role": "summer bonnet"
+      },
+      {
+        "name": "Bonnet blue",
+        "hex": "#3E5C86",
+        "role": "velvet and taffeta"
+      },
+      {
+        "name": "Moss green",
+        "hex": "#4E6B45",
+        "role": "felt and velvet"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "wire and buckram framing",
+      "hat blocking",
+      "silk covering on the bias",
+      "artificial flower making",
+      "hand trimming"
+    ],
+    "scale": "A milliner's workshop made each hat to order; from the 1860s, drapers and department stores also sold trimmed hats ready made.",
+    "signs": "Hand stitches in the lining, a wire edge, and trim that is sewn on and not glued."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "hat",
+        "form": "Poke bonnet with a deep brim and ribbon strings",
+        "material": "taffeta",
+        "finish": "glazed"
+      },
+      {
+        "object": "hat",
+        "form": "Small tilted hat with a velvet crown and a plume",
+        "material": "velvet",
+        "finish": "matte"
+      },
+      {
+        "object": "hat",
+        "form": "Felt walking hat with a ribbon band and a bow",
+        "material": "felt",
+        "finish": "fulled"
+      },
+      {
+        "object": "hat",
+        "form": "Evening bonnet with a ruche of tulle and silk flowers",
+        "material": "tulle",
+        "finish": "matte"
+      },
+      {
+        "object": "hat",
+        "form": "Wedding bonnet in satin with a lace veil",
+        "material": "satin",
+        "finish": "embroidered"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "Victorian bonnet",
+      "poke bonnet with ribbon strings",
+      "1860s milliner's hat",
+      "silk flowers and ribbon trim",
+      "velvet and taffeta",
+      "tilted hat with a plume",
+      "tulle ruche at the brim",
+      "hand-made millinery",
+      "museum photograph on a hat stand",
+      "soft studio light"
+    ],
+    "negative": [
+      "baseball cap",
+      "modern fedora",
+      "plastic flowers",
+      "logo",
+      "sports hat"
+    ],
+    "canonical_works": [
+      {
+        "work": "Paris millinery house",
+        "maker": "Caroline Reboux",
+        "year": 1865
+      },
+      {
+        "work": "At the Milliner's",
+        "maker": "Edgar Degas",
+        "year": 1882
+      },
+      {
+        "work": "Bonnet fashion plates",
+        "maker": "Godey's Lady's Book",
+        "year": 1850
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Bonnet MET 19.181.7 F.jpg",
+      "kind": "image",
+      "credit": "unknown",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bonnet_MET_19.181.7_F.jpg",
+      "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Bonnet_MET_19.181.7_F.jpg/960px-Bonnet_MET_19.181.7_F.jpg"
+    },
+    {
+      "title": "Bonnet MET 1984.245.jpg",
+      "kind": "image",
+      "credit": "unknown",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bonnet_MET_1984.245.jpg",
+      "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Bonnet_MET_1984.245.jpg/960px-Bonnet_MET_1984.245.jpg"
+    },
+    {
+      "title": "Bonnet MET CI48.45.2.jpg",
+      "kind": "image",
+      "credit": "unknown",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bonnet_MET_CI48.45.2.jpg",
+      "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Bonnet_MET_CI48.45.2.jpg/960px-Bonnet_MET_CI48.45.2.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "empire-line-dress"
+    ],
+    "rebelled_against": [],
+    "hybridized_with": [],
+    "echoes": [
+      "victorian-manufacture",
+      "victorian-interior"
+    ]
+  },
+  "emotion": {
+    "target_response": "A sense of modest grace and of care: the hat frames the face and shows the work of the milliner.",
+    "keywords": [
+      "modest",
+      "ornate",
+      "ladylike",
+      "tidy",
+      "sentimental",
+      "crafted"
+    ],
+    "brand_archetypes": [
+      "innocent",
+      "creator"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "victorian bonnet",
+      "poke bonnet",
+      "1860s hat",
+      "milliner",
+      "victorian hat",
+      "mourning bonnet",
+      "trimmed hat",
+      "straw bonnet"
+    ],
+    "use_cases": [
+      "a costume brief for a Victorian drama",
+      "a hat design study or a museum label",
+      "a fashion image prompt for an 1860s woman",
+      "a historical re-enactment kit"
+    ],
+    "avoid_when": [
+      "the brief is a hat for sport or for the street today",
+      "the brief wants a simple unlined cap"
+    ],
+    "modifiers": [
+      {
+        "request": "matching dress",
+        "toward": "crinoline-and-bustle-dress",
+        "how": "Pair the hat with a full skirt cut in the same cloth, and keep the trim and the ribbon strings."
+      },
+      {
+        "request": "darker, for mourning",
+        "toward": "victorian-sentimental-jewellery",
+        "how": "Cover the hat in black crape and add jet beads; drop the bright flowers."
+      },
+      {
+        "request": "a shorter, tighter hat",
+        "toward": "garconne-flapper-dress",
+        "how": "Cut the brim away, shrink the crown to a close cap and drop the trim to one small bow."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Millinery",
+      "url": "https://en.wikipedia.org/wiki/Millinery"
+    },
+    {
+      "title": "Wikipedia: Bonnet (clothing)",
+      "url": "https://en.wikipedia.org/wiki/Bonnet_(clothing)"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.6,
+      "min": 0.2,
+      "max": 1.0,
+      "note": "A plain walking hat has one bow; an evening bonnet carries flowers, lace and beads."
+    },
+    "proportion_scale": {
+      "default": 0.6,
+      "min": 0.3,
+      "max": 1.0
+    },
+    "surface_gloss": {
+      "default": 30,
+      "min": 2,
+      "max": 70
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none",
+        "black",
+        "silver",
+        "yellow-gold"
+      ]
+    }
+  }
+}

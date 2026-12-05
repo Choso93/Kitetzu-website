@@ -1,0 +1,342 @@
+{
+  
+  "id": "shapewear-and-seamless",
+  "domain": "fashion",
+  "name": "Shapewear and Seamless",
+  "aliases": [
+    "Smoothing underwear",
+    "Control-top hosiery",
+    "Seamless knitwear"
+  ],
+  "era_id": "contemporary-fashion",
+  "branch": "underwear",
+  "time_period": {
+    "start": 2000,
+    "end": null,
+    "label": "2000–present"
+  },
+  "region": "Atlanta and Italy",
+  "summary": "Smooth, bone-free underwear of stretch nylon and elastane: control-top tights, high-waist briefs and bodysuits. They are made seamless or with bonded edges, so that they hold the body and show no line under the dress.",
+  "philosophy": {
+    "core_thesis": "Shaping can be soft: a knit with elastane holds the body without bone and leaves no line under the cloth.",
+    "design_principles": [
+      "Knit the body from nylon and elastane, with 15 to 40 per cent elastane for firm hold.",
+      "Knit the garment in the round, or bond the edges, so that no seam shows.",
+      "Use zones: firm powernet at the stomach and the thigh, and a lighter knit elsewhere.",
+      "Raise the waist to the natural waist, and lengthen the leg to the mid-thigh.",
+      "Cut the edge with a laser or a bonded band, so that it lies flat on the skin.",
+      "Match the cloth to a wide range of skin tones, in at least 10 shades.",
+      "Leave out the bone, the busk and the metal hook."
+    ],
+    "anti_patterns": [
+      "Whalebone or steel boning",
+      "A visible seam or ridge under the dress",
+      "A pointed, wired cup",
+      "Rigid cotton coutil",
+      "A thick band that digs into the skin"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 1,
+    "structure": 3,
+    "luxury": 2,
+    "technicality": 5,
+    "chromatic_intensity": 1
+  },
+  "silhouette": {
+    "shape": "A smooth, continuous body line: a flat stomach, a rounded hip and a defined waist, with no edge in view.",
+    "line": "One long line from the waist to the thigh; the edge lies flat.",
+    "fit": "Close and firm in the zones that hold, light and open at the rest; the cloth stretches and recovers.",
+    "proportion": "Waist at the natural waist; leg to mid-thigh or to the knee; band 3 to 5 cm; garment 120 to 260 g/m².",
+    "rules": [
+      "Knit the garment in zones of different hold.",
+      "Bond or laser-cut each edge so that it lies flat.",
+      "Raise the waist to the natural waist for a smooth stomach.",
+      "Lengthen the leg so that the thigh has no roll at the edge.",
+      "Offer the colour in a range of skin tones."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "spandex-jersey",
+      "powernet",
+      "nylon-tricot"
+    ],
+    "secondary": [
+      "nylon-sheer",
+      "jersey",
+      "machine-lace",
+      "elastic-webbing",
+      "neoprene"
+    ],
+    "avoid": [
+      "whalebone",
+      "spring-steel",
+      "coutil",
+      "taffeta",
+      "brocade"
+    ],
+    "rule": "Use nylon and elastane knits in zones of different hold, with no bone and no metal."
+  },
+  "construction": {
+    "methods": [
+      "seamless circular knit",
+      "bonded edge with no hem",
+      "laser-cut leg opening",
+      "zones of powernet at the stomach",
+      "gusset of cotton jersey",
+      "control-top panel in tights"
+    ],
+    "closures": "No closure on a pull-on garment; a hook-and-eye or a snap at the crotch on a bodysuit.",
+    "details": "A bonded edge, a cotton gusset, a wide waistband, a small label at the back, and a zone of firm net."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "synthetic-dyed",
+      "screen-printed",
+      "heat-set-pleated"
+    ],
+    "pattern": "Plain skin tones, black and white; no print on the part that shapes.",
+    "gloss": "Matte at 3–8 GU; sheer nylon at 15–30 GU.",
+    "wear": "The elastane relaxes after 50 or more washes, and the cloth pills at the edge."
+  },
+  "palette": {
+    "strategy": "A wide range of skin tones, with black and white; the aim is the line that does not show.",
+    "colours": [
+      {
+        "name": "Light nude",
+        "hex": "#EBC9B0",
+        "role": "skin-tone shaper"
+      },
+      {
+        "name": "Medium nude",
+        "hex": "#C79A78",
+        "role": "skin-tone shaper"
+      },
+      {
+        "name": "Deep nude",
+        "hex": "#8A5B43",
+        "role": "skin-tone shaper"
+      },
+      {
+        "name": "Black",
+        "hex": "#1C1C1E",
+        "role": "shaper"
+      },
+      {
+        "name": "Soft white",
+        "hex": "#F4F2EC",
+        "role": "shaper"
+      },
+      {
+        "name": "Grey marl",
+        "hex": "#AEAEAC",
+        "role": "everyday knit"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "yarn of nylon covered with elastane",
+      "seamless knit on a circular machine",
+      "zones of powernet knitted in the body",
+      "edges bonded or laser-cut",
+      "heat set to fix the shape"
+    ],
+    "scale": "Made in a factory on seamless machines in large lots. A mill made the first control-top tights of 2000 after a founder in Atlanta persuaded it to run a trial.",
+    "signs": "No side seam, a bonded edge, zones of firm net, a wide waistband, and a range of skin tones."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "stockings",
+        "form": "Footless control-top tights in nylon and elastane",
+        "material": "nylon-sheer",
+        "finish": "matte"
+      },
+      {
+        "object": "shapewear",
+        "form": "High-waist shaper with zones of powernet",
+        "material": "powernet",
+        "finish": "matte"
+      },
+      {
+        "object": "bodysuit",
+        "form": "Seamless bodysuit with a bonded edge",
+        "material": "spandex-jersey",
+        "finish": "matte"
+      },
+      {
+        "object": "briefs",
+        "form": "Seamless brief with a laser-cut leg",
+        "material": "spandex-jersey",
+        "finish": "synthetic-dyed"
+      },
+      {
+        "object": "brassiere",
+        "form": "Seamless soft-cup bra knitted in one piece",
+        "material": "nylon-tricot",
+        "finish": "matte"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "seamless shapewear",
+      "bonded edge",
+      "nylon and elastane knit",
+      "skin-tone range",
+      "control-top tights",
+      "high-waist shaper",
+      "flat packshot on a plain ground",
+      "smooth under clothing",
+      "zoned powernet",
+      "technical knitwear",
+      "studio product photograph"
+    ],
+    "negative": [
+      "whalebone",
+      "steel boning",
+      "lace trim",
+      "corset with busk",
+      "vintage",
+      "neon colour"
+    ],
+    "canonical_works": [
+      {
+        "work": "Footless control-top tights",
+        "maker": "Sara Blakely",
+        "year": 2000
+      },
+      {
+        "work": "Seamless body shaper knitted in a tube",
+        "maker": "circular-knit mills",
+        "year": 2000
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Shaping tights with a wide control top, on a mannequin",
+      "kind": "image",
+      "credit": "Tobias Maier",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Spanx_Shaping_Pantyhose_Super_Control_Sheers_top_front.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Spanx_Shaping_Pantyhose_Super_Control_Sheers_top_front.jpg/960px-Spanx_Shaping_Pantyhose_Super_Control_Sheers_top_front.jpg"
+    },
+    {
+      "title": "Shop front of a shapewear maker",
+      "kind": "image",
+      "credit": "Mike Mozart",
+      "licence": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Spanx_Store_(16156619968).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Spanx_Store_%2816156619968%29.jpg/960px-Spanx_Store_%2816156619968%29.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "nylon-foundation-garments",
+      "soft-natural-lingerie"
+    ],
+    "rebelled_against": [
+      "victorian-corsetry"
+    ],
+    "hybridized_with": [
+      "underwear-as-outerwear"
+    ],
+    "echoes": []
+  },
+  "emotion": {
+    "target_response": "A sense of ease and a smooth line: the garment does its work and no one sees it.",
+    "keywords": [
+      "smooth",
+      "discreet",
+      "technical",
+      "comfortable",
+      "controlled"
+    ],
+    "brand_archetypes": [
+      "caregiver",
+      "everyman"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "shapewear",
+      "seamless underwear",
+      "control-top tights",
+      "shaper",
+      "bonded edge",
+      "smoothing underwear",
+      "seamless knit",
+      "skin tone shapewear"
+    ],
+    "use_cases": [
+      "a product page for smooth underwear",
+      "a technical specification of a knit",
+      "a history of the girdle to shapewear",
+      "a flat product shot"
+    ],
+    "avoid_when": [
+      "the brief wants a boned corset",
+      "the brief wants lace lingerie",
+      "the brief wants a period reconstruction"
+    ],
+    "modifiers": [
+      {
+        "request": "firmer, boned",
+        "toward": "victorian-corsetry",
+        "how": "Add a steel busk, bone and a laced back; drop the seamless knit."
+      },
+      {
+        "request": "worn on show",
+        "toward": "underwear-as-outerwear",
+        "how": "Choose a bold colour and a satin, and wear the bodysuit as a top with a jacket."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Spanx",
+      "url": "https://en.wikipedia.org/wiki/Spanx"
+    },
+    {
+      "title": "Wikipedia: Shapewear",
+      "url": "https://en.wikipedia.org/wiki/Shapewear"
+    },
+    {
+      "title": "Wikipedia: Sara Blakely",
+      "url": "https://en.wikipedia.org/wiki/Sara_Blakely"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0,
+      "min": 0,
+      "max": 0.2,
+      "note": "The style is plain; a small print or lace edge is the limit."
+    },
+    "proportion_scale": {
+      "default": 0.6,
+      "min": 0.3,
+      "max": 0.9
+    },
+    "surface_gloss": {
+      "default": 6,
+      "min": 3,
+      "max": 30
+    },
+    "era_blend": {
+      "default": 0.1,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none"
+      ]
+    }
+  }
+}

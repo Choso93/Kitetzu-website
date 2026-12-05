@@ -1,0 +1,336 @@
+{
+  
+  "id": "stealth-luxury-accessory",
+  "domain": "fashion",
+  "name": "Stealth luxury accessory",
+  "aliases": [
+    "Quiet luxury accessory",
+    "Unmarked fine leather goods"
+  ],
+  "era_id": "contemporary-fashion",
+  "branch": "accessories",
+  "time_period": {
+    "start": 2006,
+    "end": null,
+    "label": "2006–now"
+  },
+  "region": "Italy and New York",
+  "summary": "Plain, unmarked accessories of the finest leather and cashmere: a tote with no logo, a slim wallet, a raw-edged scarf. Only those who know the cloth, the cut and the stitch can read the price.",
+  "philosophy": {
+    "core_thesis": "True luxury has no mark: the quality of the material and the work is the only sign.",
+    "design_principles": [
+      "Remove every logo, plate and print from the outside.",
+      "Choose the best hide or the finest cashmere that the budget allows.",
+      "Cut a simple shape with 1 or 2 seams.",
+      "Keep the palette to 4 to 6 neutral tones: camel, oatmeal, charcoal, navy and black.",
+      "Stitch by hand at 8 to 10 stitches to the cm, in a thread that matches the leather.",
+      "Leave the edge raw, folded or painted by hand, and not covered by a trim.",
+      "Use hardware in plain brass or steel with a matte finish and no engraving.",
+      "Make the item to last 20 years, and offer repair."
+    ],
+    "anti_patterns": [
+      "A logo or a monogram on the outside",
+      "Bright colours and bold prints",
+      "Shiny gilt hardware",
+      "Beads, studs and fringe",
+      "A bag named after a season"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 1,
+    "structure": 4,
+    "luxury": 5,
+    "technicality": 2,
+    "chromatic_intensity": 1
+  },
+  "silhouette": {
+    "shape": "A plain, soft or lightly structured form with one or two seams and no surface detail.",
+    "line": "A clean edge and a calm, level top line.",
+    "fit": "The piece is carried in the hand or on the shoulder and is worn with plain clothes; it does not draw the eye.",
+    "proportion": "Tote 35–40 cm wide; slim wallet 10 cm by 8 cm; scarf 70 by 200 cm; belt 3 cm wide.",
+    "rules": [
+      "Show the material and the stitch and nothing else.",
+      "Cut the piece in few panels, so that the grain of the hide runs unbroken.",
+      "Fit one plain buckle or none at all.",
+      "Match the lining to the outside in a tone, with no print."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "calfskin",
+      "vegetable-tanned-leather",
+      "cashmere-knit",
+      "suede"
+    ],
+    "secondary": [
+      "shell-cordovan",
+      "kidskin",
+      "silk-twill",
+      "flannel",
+      "brass"
+    ],
+    "avoid": [
+      "pvc-leathercloth",
+      "jacquard",
+      "exotic-skin",
+      "patent-leather",
+      "ballistic-nylon"
+    ],
+    "rule": "Use the finest natural material in a neutral tone: a full-grain hide, a soft suede or a hand-woven cashmere."
+  },
+  "construction": {
+    "methods": [
+      "hand-cut hide with few seams",
+      "hand saddle stitching",
+      "raw or hand-painted edges",
+      "unlined or lightly lined body",
+      "hand-finished cashmere hem",
+      "matte hardware cast in solid brass"
+    ],
+    "closures": "A plain magnetic flap, a single strap and buckle with a matte finish, or none.",
+    "details": "No outer mark, a small stamp inside, a thread that matches the leather and a fine, flat seam."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "burnished",
+      "napped",
+      "distressed",
+      "woven-leather"
+    ],
+    "pattern": "No print or logo; at most a woven weave of the leather itself or a plain herringbone in the cashmere.",
+    "gloss": "Calfskin and suede at 2–10 GU; vegetable-tanned leather at 15–25 GU; brass hardware at 20–30 GU.",
+    "wear": "The style wants a patina: leather darkens and softens, cashmere takes a nap, and the maker repairs the piece."
+  },
+  "palette": {
+    "strategy": "Neutral tones in the same family; one tone for the whole outfit and the accessory.",
+    "colours": [
+      {
+        "name": "Camel",
+        "hex": "#B38B5A",
+        "role": "bag and coat"
+      },
+      {
+        "name": "Oatmeal",
+        "hex": "#D9CDB6",
+        "role": "scarf"
+      },
+      {
+        "name": "Charcoal",
+        "hex": "#3A3B3C",
+        "role": "bag"
+      },
+      {
+        "name": "Navy",
+        "hex": "#1F2A44",
+        "role": "gloves"
+      },
+      {
+        "name": "Taupe",
+        "hex": "#8F8271",
+        "role": "suede"
+      },
+      {
+        "name": "Black",
+        "hex": "#1A1A1A",
+        "role": "belt"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "hand cutting of the hide",
+      "hand saddle stitching",
+      "hand-painted edges",
+      "hand finishing of cashmere",
+      "repair in the workshop"
+    ],
+    "scale": "Small workshops in Italy make the pieces in short runs, often by one maker for each piece.",
+    "signs": "Even hand stitches, an edge with no trim, a plain lining and a hide with its natural grain."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "handbag",
+        "form": "Unlined tote in soft calfskin with raw edges",
+        "material": "calfskin",
+        "finish": "matte"
+      },
+      {
+        "object": "wallet",
+        "form": "Slim wallet in vegetable-tanned leather",
+        "material": "vegetable-tanned-leather",
+        "finish": "burnished"
+      },
+      {
+        "object": "scarf",
+        "form": "Wide cashmere scarf with a hand-rolled hem",
+        "material": "cashmere-knit",
+        "finish": "napped"
+      },
+      {
+        "object": "gloves",
+        "form": "Unlined suede gloves sewn by hand",
+        "material": "suede",
+        "finish": "matte"
+      },
+      {
+        "object": "belt",
+        "form": "Plain belt in shell cordovan with a matte buckle",
+        "material": "shell-cordovan",
+        "finish": "burnished"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "quiet luxury accessories",
+      "unmarked calfskin tote",
+      "cashmere scarf in oatmeal",
+      "hand-stitched leather wallet",
+      "neutral camel and charcoal palette",
+      "raw edge leather",
+      "matte brass hardware",
+      "no logo",
+      "soft suede gloves",
+      "natural window light, still life"
+    ],
+    "negative": [
+      "logo",
+      "monogram print",
+      "bright colour",
+      "gilt hardware",
+      "beads",
+      "studs"
+    ],
+    "canonical_works": [
+      {
+        "work": "Intrecciato woven leather bag",
+        "maker": "Bottega Veneta",
+        "year": 1966
+      },
+      {
+        "work": "Cashmere knitwear",
+        "maker": "Brunello Cucinelli",
+        "year": 1978
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "The Row sweater and scarf at the Met (52716).jpg",
+      "kind": "image",
+      "credit": "Rhododendrites",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Row_sweater_and_scarf_at_the_Met_(52716).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/The_Row_sweater_and_scarf_at_the_Met_%2852716%29.jpg/960px-The_Row_sweater_and_scarf_at_the_Met_%2852716%29.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "minimalist-fashion",
+      "english-bespoke-tailoring"
+    ],
+    "rebelled_against": [
+      "logomania",
+      "it-bag"
+    ],
+    "hybridized_with": [
+      "quiet-luxury-fashion"
+    ],
+    "echoes": [
+      "quiet-luxury-interior"
+    ]
+  },
+  "emotion": {
+    "target_response": "A sense of calm and of private wealth: the viewer sees care and does not see a brand.",
+    "keywords": [
+      "quiet",
+      "refined",
+      "understated",
+      "tactile",
+      "enduring"
+    ],
+    "brand_archetypes": [
+      "sage",
+      "ruler"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "quiet luxury",
+      "stealth wealth",
+      "unmarked bag",
+      "no logo leather",
+      "cashmere scarf",
+      "old money accessories",
+      "the row style",
+      "understated luxury"
+    ],
+    "use_cases": [
+      "a fashion image prompt for a quiet-luxury look",
+      "a brief for leather goods with no logo",
+      "a capsule wardrobe of accessories",
+      "a shop display of fine basics"
+    ],
+    "avoid_when": [
+      "the brief wants a status mark that others read at once",
+      "the brief wants bold colour or ornament"
+    ],
+    "modifiers": [
+      {
+        "request": "louder, with a mark",
+        "toward": "logomania",
+        "how": "Add a repeat mark across the surface and a large gilt letter at the clasp."
+      },
+      {
+        "request": "more formal, with a frame",
+        "toward": "ladylike-handbag",
+        "how": "Add a firm frame, a short top handle and a small brass lock, and keep the plain leather."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Quiet luxury",
+      "url": "https://en.wikipedia.org/wiki/Quiet_luxury"
+    },
+    {
+      "title": "Wikipedia: Brunello Cucinelli",
+      "url": "https://en.wikipedia.org/wiki/Brunello_Cucinelli"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.05,
+      "min": 0,
+      "max": 0.2,
+      "note": "The surface stays bare; the stitch is the only detail."
+    },
+    "proportion_scale": {
+      "default": 0.6,
+      "min": 0.3,
+      "max": 0.9
+    },
+    "surface_gloss": {
+      "default": 8,
+      "min": 2,
+      "max": 30
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "brass",
+      "options": [
+        "brass",
+        "steel",
+        "silver",
+        "black",
+        "none"
+      ]
+    }
+  }
+}

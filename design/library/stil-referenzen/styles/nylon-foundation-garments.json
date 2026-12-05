@@ -1,0 +1,348 @@
+{
+  
+  "id": "nylon-foundation-garments",
+  "domain": "fashion",
+  "name": "Nylon Foundation Garments",
+  "aliases": [
+    "Bullet bra and girdle",
+    "Waist cincher",
+    "Post-war foundations"
+  ],
+  "era_id": "war-and-new-look",
+  "branch": "underwear",
+  "time_period": {
+    "start": 1947,
+    "end": 1962,
+    "label": "1947–1962"
+  },
+  "region": "United States and Paris",
+  "summary": "The structured underwear of the New Look years: circle-stitched cups, a waist cincher, an elastic girdle and a suspender belt. They were knitted or woven in nylon, satin and rubber-core elastic.",
+  "philosophy": {
+    "core_thesis": "The post-war dress needs a built body under it, and nylon and elastic make that build light, washable and soft to wear.",
+    "design_principles": [
+      "Cut each cup as a cone, and stitch it in circles from the tip, so that the point holds its shape.",
+      "Narrow the waist by 5 to 8 cm with a waist cincher or a long-line bra with boning.",
+      "Knit the body in nylon tricot, so that it dries fast after washing.",
+      "Set a panel of elastic in the girdle, and fit four suspenders to the lower edge.",
+      "Fasten the bra with three hooks at the back and the girdle with a side zip.",
+      "Trim the cups with a nylon lace and a small satin bow.",
+      "Match the foundation to the dress: a strapless basque for a full skirt, a girdle for a narrow skirt."
+    ],
+    "anti_patterns": [
+      "A soft, unlined cup of the 1920s bandeau",
+      "A heavy steel-busk corset of coutil",
+      "Seamless moulded cups of the 1970s",
+      "Stretch panels of elastane and powernet",
+      "A bare, natural bust line"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 2,
+    "structure": 5,
+    "luxury": 3,
+    "technicality": 4,
+    "chromatic_intensity": 2
+  },
+  "silhouette": {
+    "shape": "A pointed, lifted bust, a very small waist and a smooth, firm hip: an hourglass built under the dress.",
+    "line": "A high bust point, a long waist line and a smooth hip line down to the thigh.",
+    "fit": "Close and firm; the stitched cup holds the bust and the girdle holds the hip and the stomach.",
+    "proportion": "Waist 5 to 8 cm below the natural waist; cup point 3 to 5 cm out from the body; girdle length 35 to 45 cm.",
+    "rules": [
+      "Stitch each cup in circles from the tip to the edge.",
+      "Run the waist cincher from the bust to the hip, with boning at the sides.",
+      "Set an elastic panel at the front and the back of the girdle.",
+      "Hang four suspenders from the lower edge for the nylon stockings.",
+      "Fasten the back with hooks and eyes in three rows."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "nylon-tricot",
+      "satin",
+      "elastic-webbing",
+      "nylon-sheer"
+    ],
+    "secondary": [
+      "machine-lace",
+      "tulle",
+      "cambric",
+      "spring-steel",
+      "taffeta",
+      "brass"
+    ],
+    "avoid": [
+      "spandex-jersey",
+      "powernet",
+      "jersey",
+      "coutil"
+    ],
+    "rule": "Knit the body in nylon, use satin for show, and put rubber-core elastic where the body needs to stretch."
+  },
+  "construction": {
+    "methods": [
+      "circle-stitched conical cups",
+      "long-line bra with spring-steel boning",
+      "waist cincher with side zip",
+      "elastic panels in the girdle",
+      "four suspenders with metal clips",
+      "hook and eye closure in three rows"
+    ],
+    "closures": "Three rows of hooks and eyes at the back of the bra; a side zip or a hook strip on the girdle.",
+    "details": "A lace edge on the cup, a satin bow at the centre, and a metal slide at the strap. A small label with the size sits at the back."
+  },
+  "surface": {
+    "finishes": [
+      "matte",
+      "glazed",
+      "embroidered",
+      "heat-set-pleated"
+    ],
+    "pattern": "Plain white, black and pink; for show, a lace overlay or a small embroidered flower.",
+    "gloss": "Nylon tricot at 6–15 GU; satin at 30–60 GU.",
+    "wear": "Nylon yellows and the elastic loses its grip after about a year of daily wear and wash."
+  },
+  "palette": {
+    "strategy": "White, black and flesh pink under the dress; a bright colour or print only for the gown that shows.",
+    "colours": [
+      {
+        "name": "Nylon white",
+        "hex": "#F3F0EA",
+        "role": "bra and girdle"
+      },
+      {
+        "name": "Black",
+        "hex": "#1B1B1D",
+        "role": "evening foundation"
+      },
+      {
+        "name": "Flesh pink",
+        "hex": "#E6BFB3",
+        "role": "girdle and slip"
+      },
+      {
+        "name": "Powder blue",
+        "hex": "#BFD0E0",
+        "role": "slip and bra"
+      },
+      {
+        "name": "Champagne",
+        "hex": "#E2CFA6",
+        "role": "satin basque"
+      },
+      {
+        "name": "Ecru lace",
+        "hex": "#E5D9C2",
+        "role": "trim"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "nylon tricot knitted on a warp machine",
+      "cups cut and stitched in circles",
+      "elastic panels sewn on a machine",
+      "boning cased by hand or machine",
+      "hooks and zips fitted in a factory"
+    ],
+    "scale": "Made in a factory in many cup and band sizes by firms in the United States; couture houses added their own foundations to the dress.",
+    "signs": "Circle stitches on the cup, an elastic panel, four suspenders, hooks in rows, and a size label."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "brassiere",
+        "form": "Circle-stitched conical cups in nylon tricot with a lace edge",
+        "material": "nylon-tricot",
+        "finish": "matte"
+      },
+      {
+        "object": "corset",
+        "form": "Strapless long-line basque with spring-steel boning, in satin",
+        "material": "satin",
+        "finish": "glazed"
+      },
+      {
+        "object": "girdle",
+        "form": "Roll-on girdle with an elastic panel and four suspenders",
+        "material": "elastic-webbing",
+        "finish": "matte"
+      },
+      {
+        "object": "suspender-belt",
+        "form": "Wide belt of satin with four clips for the stockings",
+        "material": "satin",
+        "finish": "matte"
+      },
+      {
+        "object": "stockings",
+        "form": "Full-fashioned nylon stockings with a back seam",
+        "material": "nylon-sheer",
+        "finish": "matte"
+      },
+      {
+        "object": "petticoat",
+        "form": "Layered petticoat of nylon net under a full skirt",
+        "material": "tulle",
+        "finish": "matte"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1950s foundation garments",
+      "circle-stitched bra cup",
+      "waist cincher",
+      "nylon tricot",
+      "suspender belt",
+      "full-fashioned nylon stockings",
+      "museum garment on a stand",
+      "1950s advertisement illustration",
+      "tulle petticoat",
+      "white and black",
+      "period fashion plate"
+    ],
+    "negative": [
+      "bandeau",
+      "modern wireless bra",
+      "seamless",
+      "spandex",
+      "lingerie model",
+      "neon colour"
+    ],
+    "canonical_works": [
+      {
+        "work": "Nylon stockings shown at the New York World's Fair",
+        "maker": "DuPont",
+        "year": 1939
+      },
+      {
+        "work": "Long cotton corset with elastic side panels",
+        "maker": "unknown maker",
+        "year": 1955
+      },
+      {
+        "work": "Stretch nylon girdle",
+        "maker": "unknown maker",
+        "year": 1965
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Stretch nylon girdle with a lace panel, 1960s",
+      "kind": "image",
+      "credit": "Auckland Museum, Bendon collection",
+      "licence": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Girdle_(AM_2000.93.131-1).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Girdle_%28AM_2000.93.131-1%29.jpg/960px-Girdle_%28AM_2000.93.131-1%29.jpg",
+      "year": 1967
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "straight-front-corset"
+    ],
+    "rebelled_against": [
+      "bandeau-brassiere"
+    ],
+    "hybridized_with": [
+      "new-look"
+    ],
+    "echoes": []
+  },
+  "emotion": {
+    "target_response": "A sense of polish and control: a smooth line, a lifted bust and a body that fills the post-war dress.",
+    "keywords": [
+      "polished",
+      "structured",
+      "glamorous",
+      "controlled",
+      "feminine"
+    ],
+    "brand_archetypes": [
+      "lover",
+      "ruler"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "bullet bra",
+      "waist cincher",
+      "1950s girdle",
+      "nylon bra",
+      "foundation garments",
+      "suspender belt",
+      "merry widow",
+      "post-war underwear"
+    ],
+    "use_cases": [
+      "a 1950s costume brief",
+      "a museum label or object study",
+      "a history of the girdle and the bra",
+      "a period-correct fashion image prompt"
+    ],
+    "avoid_when": [
+      "the brief wants a soft 1960s bra with no seam",
+      "the brief wants a boned coutil corset",
+      "the brief is modern shapewear"
+    ],
+    "modifiers": [
+      {
+        "request": "softer, no point",
+        "toward": "soft-natural-lingerie",
+        "how": "Remove the stitched cone and the boning, and use a sheer, soft tricot cup with no seam."
+      },
+      {
+        "request": "with the dress",
+        "toward": "new-look",
+        "how": "Match the cincher and the cup point to the small waist and the full skirt of the dress."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Brassière",
+      "url": "https://en.wikipedia.org/wiki/Brassi%C3%A8re"
+    },
+    {
+      "title": "Wikipedia: Girdle",
+      "url": "https://en.wikipedia.org/wiki/Girdle"
+    },
+    {
+      "title": "Wikipedia: Nylon",
+      "url": "https://en.wikipedia.org/wiki/Nylon"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.2,
+      "min": 0,
+      "max": 0.5,
+      "note": "Day foundations are plain; evening basques carry lace and satin."
+    },
+    "proportion_scale": {
+      "default": 0.7,
+      "min": 0.4,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 12,
+      "min": 6,
+      "max": 60
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none",
+        "steel",
+        "silver"
+      ]
+    }
+  }
+}

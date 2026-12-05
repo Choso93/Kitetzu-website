@@ -1,0 +1,85 @@
+# Style-Spezifikation – Grundlage für Schnittmuster und Tech Pack.
+# Felder mit TBD sind offen: build.py zeigt sie im Tech Pack rot und listet sie als offene Punkte.
+# Lieferantentaugliche Texte (name_en, description_en, notes, placement …) auf Englisch.
+
+id: KTZ-A01-WB01
+name_en: ARC 01 Windbreaker
+name_de: ARC 01 Windbreaker
+collection: ARC-01
+status: released            # idea | concept | design | techpack | proto | fit | sms | bulk | released | dropped
+version: 1
+updated: 2026-12-05
+source_ideas: []
+quelle: Website (Drop-Zone, Kollektion "windbreaker") – Details der Produktion nicht im Repo
+
+description_de: >-
+  Oversize-Windbreaker, wind- und wasserabweisend, mit reflektierenden Panels.
+  Colorways Onyx & Ghost. Limitiert auf 200 Stück, kein Restock.
+description_en: >-
+  Oversized hooded full-zip windbreaker, wind and water repellent, with reflective panels.
+  Limited run, no restock.
+
+block: windbreaker-oversize
+pattern:
+  sizes: [S, M, L, XL]
+  base_size: M
+  formats: [a0, dxf]       # a0/a1/a4/rollNNN = PDF 1:1, dxf = AAMA-DXF für CAD/Cutter
+  options: {}              # Überschreibt Block-Optionen, z. B. {hood: false}
+  construction_mm: {}      # Feintuning einzelner Konstruktionswerte (siehe Prüfbericht)
+
+colorways:
+  - code: ONX
+    name: Onyx
+    parts: {shell: onyx, zip: onyx, reflective: reflective-silver}
+  - code: GHT
+    name: Ghost
+    parts: {shell: ghost, zip: onyx, reflective: reflective-silver}
+
+bom:                        # material: materials.yaml, trim: trims.yaml; color_part → colorways[].parts
+  - {material: nylon-ripstop-dwr, placement: "Body, sleeves, hood, pocket facings", color_part: shell}
+  - {trim: zip-coil-5-water, placement: Centre front, qty: 1, color_part: zip}
+  - {trim: zip-coil-5-closed, placement: Side zip pockets, qty: 2, color_part: zip}
+  - {trim: drawcord-round-reflective, placement: Hood edge and hem casing, qty: "see pattern notes"}
+  - {trim: cord-stopper, placement: Hood + hem cord ends, qty: 4}
+  - {trim: eyelet-metal, placement: Hem casing cord exits, qty: 2}
+  - {trim: reflective-transfer, placement: Reflective panels (see artwork), color_part: reflective}
+  - {trim: label-main, placement: CB neck facing, qty: 1}
+  - {trim: label-size, placement: Next to main label, qty: 1}
+  - {trim: label-care, placement: Left side seam, 15 cm above hem, qty: 1}
+  - {trim: hangtag, placement: Through care label, qty: 1}
+  - {trim: polybag, placement: Packing, qty: 1}
+
+artwork:
+  - id: A1
+    name: Reflective panels
+    technique: Retroreflective heat transfer
+    zone: TBD               # chest_left | chest_right | chest_center | back_center | back_yoke | sleeve_left | sleeve_right | hood | hem_back
+    size_cm: TBD
+    colors: [reflective-silver]
+    file: TBD
+    notes: "Position and shape of the panels not documented yet"
+
+construction_extra: []      # zusätzliche Arbeitsschritte zum Block (operation/stitch/note)
+
+labels_packaging:
+  care_instructions: TBD    # z. B. "Wash 30 °C gentle, do not tumble dry, do not iron print, do not dry clean"
+  country_of_origin: TBD
+  folding: "Fold with zip closed, hood folded inside, 30 × 35 cm; reflective side protected with tissue"
+
+order:
+  quantity_total: 200
+  size_split: TBD           # z. B. {S: 30, M: 70, L: 60, XL: 40} je Colorway
+  target_fob_eur: TBD
+  retail_eur: TBD
+  ex_factory: TBD
+  supplier: TBD
+
+extra_poms: []              # zusätzliche Maße, z. B. {name: "Across shoulder", how: "...", values: {S: 60, M: 62}, tol: 1.0}
+open_questions:
+  - Full-Zip (wie Grundschnitt) oder Half-Zip/Anorak?
+  - Oberstoff - Zusammensetzung, Gewicht, Beschichtung
+  - Lage und Form der reflektierenden Panels
+  - Größenaufteilung der 200 Stück auf Colorways und Größen
+
+revisions:
+  - {version: 1, date: 2026-12-05, note: "Angelegt aus Website-Angaben"}

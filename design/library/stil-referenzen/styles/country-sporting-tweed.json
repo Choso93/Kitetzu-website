@@ -1,0 +1,357 @@
+{
+  
+  "id": "country-sporting-tweed",
+  "domain": "fashion",
+  "name": "Country sporting tweed",
+  "aliases": [
+    "Highland sporting dress",
+    "Estate tweed",
+    "Shooting and fishing dress"
+  ],
+  "era_id": "victorian-dress",
+  "branch": "outdoor",
+  "time_period": {
+    "start": 1860,
+    "end": 1939,
+    "label": "1860–1939"
+  },
+  "region": "Scottish Highlands and the English shires",
+  "summary": "The rough wool dress of the landowner in the field. A loose tweed jacket, breeches or plus-fours, a knitted jumper and heavy boots, cut for the hill, the moor and the river.",
+  "philosophy": {
+    "core_thesis": "Dress for the weather, and put the sport first. A thick wool twill sheds rain, hides dirt and blends with heather, so it does the work of a coat. Age makes it better.",
+    "design_principles": [
+      "Cut the jacket 5 to 8 cm full at the chest, so that the arm can lift a gun.",
+      "Pleat the back from the yoke to give 6 cm of play at the shoulder blade.",
+      "Set the knee of the breeches 10 cm below the knee joint for a plus-four, to give room for the stride.",
+      "Choose a cloth of 450 to 650 g per square metre that sheds a day of rain.",
+      "Match the check to the ground: a dark, small check for the wood, a pale, bold check for the open hill.",
+      "Add a patch pocket and a flap on each side; use leather at the elbow and cuff.",
+      "Use leather or horn buttons that hold under strain."
+    ],
+    "anti_patterns": [
+      "A smooth, shiny town-suit cloth",
+      "A tight, short cut that blocks the arm",
+      "Bright, clear colours that show against the hill",
+      "Thin cloth that soaks through in the first shower",
+      "A fashion check with no link to the ground"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 2,
+    "structure": 4,
+    "luxury": 4,
+    "technicality": 1,
+    "chromatic_intensity": 3
+  },
+  "silhouette": {
+    "shape": "A boxy, easy jacket with a high button stance. A belted or pleated back, over breeches that end below the knee and a long sock.",
+    "line": "A natural shoulder, a high collar that turns up against the wind, and a hem at mid-seat.",
+    "fit": "Cut loose in the body and the arm, so that the wearer can lift a gun or cast a line. Cut close at the cuff and the knee.",
+    "proportion": "Jacket length to mid-seat; breeches end 10 cm below the knee; roughly 1 to 1.4 chest to hip.",
+    "rules": [
+      "Cut the jacket full across the back and give it a box pleat or an action pleat.",
+      "Raise the collar so that it closes at the neck against rain.",
+      "Gather the trouser at the knee in a buckled band, over a patterned sock.",
+      "Put a deep game pocket inside the skirt of the jacket.",
+      "Wear a tweed cap or a deerstalker with the suit, in the same cloth."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "tweed",
+      "harris-tweed",
+      "corduroy",
+      "fair-isle-knit"
+    ],
+    "secondary": [
+      "houndstooth",
+      "tartan",
+      "loden",
+      "flannel",
+      "oilskin",
+      "waxed-cotton",
+      "serge",
+      "vegetable-tanned-leather",
+      "felt"
+    ],
+    "avoid": [
+      "spandex-jersey",
+      "polar-fleece",
+      "eptfe-laminate",
+      "ripstop-nylon",
+      "denim",
+      "satin"
+    ],
+    "rule": "Choose a coarse woollen twill of 450 g per square metre or more, spun and dyed in the yarn. It sheds rain, wears for 30 years and blends with the heather."
+  },
+  "construction": {
+    "methods": [
+      "hand-woven or mill-woven woollen twill",
+      "estate check woven in the yarn",
+      "full body canvas in the chest of the jacket",
+      "leather-faced elbow and cuff",
+      "box-pleated or action back",
+      "buckled knee band on the breeches"
+    ],
+    "closures": "Three or four leather or horn buttons, a buttoned throat tab, and a buckle at the knee of the breeches.",
+    "details": "Patch pockets with flaps, a game pocket inside the skirt, a gun patch on the right shoulder, and a belt of the same cloth."
+  },
+  "surface": {
+    "finishes": [
+      "fulled",
+      "matte",
+      "napped",
+      "wax-proofed"
+    ],
+    "pattern": "Small checks, herringbone and plain heather mixtures; each estate holds its own district check.",
+    "gloss": "Tweed at 2–6 GU, dull and soft; the waxed field jacket at 6–15 GU.",
+    "wear": "The cloth softens and takes the shape of the wearer; the owner patches the elbow and passes the jacket to a son."
+  },
+  "palette": {
+    "strategy": "Heather mixtures in brown, green and rust, picked from the moor that the wearer will cross.",
+    "colours": [
+      {
+        "name": "Peat brown",
+        "hex": "#6B5844",
+        "role": "jacket"
+      },
+      {
+        "name": "Moss green",
+        "hex": "#5E6B47",
+        "role": "jacket and breeches"
+      },
+      {
+        "name": "Heather purple",
+        "hex": "#6F5A72",
+        "role": "flecks"
+      },
+      {
+        "name": "Stone grey",
+        "hex": "#A59F92",
+        "role": "check ground"
+      },
+      {
+        "name": "Russet",
+        "hex": "#8B4A2B",
+        "role": "fleck and sock"
+      },
+      {
+        "name": "Bracken",
+        "hex": "#8A7A45",
+        "role": "cap and sock"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "hand weaving at home in the Hebrides",
+      "mill weaving in the Scottish Borders",
+      "yarn dyeing in the wool",
+      "tailoring by a country tailor or a London bespoke house",
+      "fulling and finishing in running water"
+    ],
+    "scale": "Crofters weave by hand in the Outer Hebrides; mills in the Borders weave in bulk; tailors cut for the estate and the sportsman.",
+    "signs": "A thick, flecked cloth with a rough hand, leather at the cuff and elbow, a deep game pocket, and a check that suits the ground."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "sporting-jacket",
+        "form": "Loose single-breasted jacket with a pleated back and a game pocket",
+        "material": "harris-tweed",
+        "finish": "fulled"
+      },
+      {
+        "object": "cargo-trousers",
+        "form": "Plus-fours that fall 10 cm below the knee in a buckled band",
+        "material": "tweed",
+        "finish": "fulled"
+      },
+      {
+        "object": "gilet",
+        "form": "Waistcoat in the same check, with a flap pocket",
+        "material": "tweed",
+        "finish": "matte"
+      },
+      {
+        "object": "waxed-jacket",
+        "form": "Short field jacket with a corduroy collar and a game pocket",
+        "material": "waxed-cotton",
+        "finish": "wax-proofed"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "Scottish estate tweed",
+      "loose hacking jacket",
+      "heather mixture wool",
+      "herringbone twill",
+      "plus-fours and knee socks",
+      "game pocket",
+      "leather elbow patches",
+      "corduroy collar",
+      "deerstalker cap",
+      "misty moor, soft grey light",
+      "brown, green and rust palette",
+      "country house portrait"
+    ],
+    "negative": [
+      "shiny suit fabric",
+      "slim fit",
+      "bright neon colour",
+      "logo",
+      "denim",
+      "sportswear",
+      "plastic zip"
+    ],
+    "canonical_works": [
+      {
+        "work": "Harris Tweed Orb mark",
+        "maker": "Harris Tweed Association",
+        "year": 1909
+      },
+      {
+        "work": "Hand-woven Hebridean tweeds",
+        "maker": "Catherine Herbert, Countess of Dunmore",
+        "year": 1846
+      },
+      {
+        "work": "Fair Isle jumper worn at golf",
+        "maker": "Edward, Prince of Wales",
+        "year": 1921
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Norfolk jacket, 1906",
+      "kind": "image",
+      "year": 1906,
+      "credit": "Wikimedia Commons contributors",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Norfolkjacket_1906.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Norfolkjacket_1906.jpg/960px-Norfolkjacket_1906.jpg"
+    },
+    {
+      "title": "Donegal tweed Norfolk jacket",
+      "kind": "image",
+      "credit": "Wikimedia Commons contributors",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Donegal_tweed_norfolk_jacket.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Donegal_tweed_norfolk_jacket.jpg/960px-Donegal_tweed_norfolk_jacket.jpg"
+    },
+    {
+      "title": "Harris Tweed cloth, macro",
+      "kind": "image",
+      "credit": "Wikimedia Commons contributors",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Harris_Tweed_Macro_photography.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Harris_Tweed_Macro_photography.jpg/960px-Harris_Tweed_Macro_photography.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "english-bespoke-tailoring"
+    ],
+    "rebelled_against": [],
+    "hybridized_with": [],
+    "echoes": [
+      "arts-and-crafts-object"
+    ]
+  },
+  "emotion": {
+    "target_response": "A calm, steady sense of the open country: the wearer looks at home in wet weather and at ease with the land.",
+    "keywords": [
+      "rooted",
+      "weathered",
+      "sturdy",
+      "modest",
+      "landed"
+    ],
+    "brand_archetypes": [
+      "caregiver",
+      "ruler"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "tweed jacket",
+      "country sporting dress",
+      "shooting jacket",
+      "plus-fours",
+      "estate tweed",
+      "Highland dress",
+      "hacking jacket",
+      "heather tweed"
+    ],
+    "use_cases": [
+      "a costume brief for a country-house drama",
+      "a heritage menswear or field-sport line",
+      "an image prompt for a country scene",
+      "a museum label on sporting dress"
+    ],
+    "avoid_when": [
+      "the brief is urban sportswear",
+      "the brief wants stretch or tech fabric",
+      "the brief is a city evening look"
+    ],
+    "modifiers": [
+      {
+        "request": "lighter, for the city",
+        "toward": "english-bespoke-tailoring",
+        "how": "Cut the cloth finer and slim the jacket, keep the check and drop the game pocket."
+      },
+      {
+        "request": "wetter, more technical",
+        "toward": "trench-and-field-military",
+        "how": "Swap the tweed for gabardine and add a storm flap and a belt."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Tweed (cloth)",
+      "url": "https://en.wikipedia.org/wiki/Tweed_(cloth)"
+    },
+    {
+      "title": "Wikipedia: Harris Tweed",
+      "url": "https://en.wikipedia.org/wiki/Harris_Tweed"
+    },
+    {
+      "title": "Wikipedia: Norfolk jacket",
+      "url": "https://en.wikipedia.org/wiki/Norfolk_jacket"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.15,
+      "min": 0,
+      "max": 0.4,
+      "note": "Tweed carries its pattern in the weave; a plain jacket stays near zero."
+    },
+    "proportion_scale": {
+      "default": 0.6,
+      "min": 0.3,
+      "max": 0.9
+    },
+    "surface_gloss": {
+      "default": 5,
+      "min": 1,
+      "max": 20
+    },
+    "era_blend": {
+      "default": 0.3,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "brass",
+      "options": [
+        "brass",
+        "none",
+        "gunmetal"
+      ]
+    }
+  }
+}

@@ -1,0 +1,373 @@
+{
+  
+  "id": "hippie-bohemian-dress",
+  "domain": "fashion",
+  "name": "Hippie bohemian dress",
+  "aliases": [
+    "Hippie fashion",
+    "Flower power dress",
+    "Boho dress",
+    "Summer of Love dress"
+  ],
+  "era_id": "youthquake",
+  "branch": "costume",
+  "time_period": {
+    "start": 1966,
+    "end": 1975,
+    "label": "1966–1975"
+  },
+  "region": "San Francisco, USA, and London, England",
+  "summary": "The loose, layered dress of the counterculture from 1966 to 1975. It has long cotton and velvet, Indian prints, embroidery, tie-dye, flared jeans, suede waistcoats and the Afghan coat.",
+  "philosophy": {
+    "core_thesis": "Dress is free of the factory and of the rules of the shop: handmade, worldly, loose on the body and rich in colour.",
+    "design_principles": [
+      "Cut the dress loose from the shoulder, with no darts, and let it fall to the ankle or the mid-calf.",
+      "Cut the flare of the trouser from the knee, so that it measures 25 to 30 cm at the hem.",
+      "Choose soft natural cloth, such as Indian cotton muslin, velvet or suede, and not a stiff synthetic.",
+      "Layer three or more pieces, such as a waistcoat, a blouse and a long skirt or a dress.",
+      "Dye by hand with a tie-dye or an indigo bath, so that no two pieces match.",
+      "Decorate with embroidery, beads, patches and block-printed motifs from India and the Middle East.",
+      "Wear the piece worn and mended; add bells, a headband and bare feet or sandals."
+    ],
+    "anti_patterns": [
+      "Sharp tailoring with padded shoulders",
+      "A short, rigid mod dress",
+      "Plain corporate colours of grey and navy",
+      "Synthetic shine and vinyl",
+      "A new, pressed and factory-clean look",
+      "Hard black and white geometry"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 4,
+    "structure": 1,
+    "luxury": 2,
+    "technicality": 1,
+    "chromatic_intensity": 5
+  },
+  "silhouette": {
+    "shape": "A loose, long column or a gathered peasant shape over flared trousers, with layers that hide the waist.",
+    "line": "A soft shoulder, a high or no waist, wide sleeves, and a hem at the ankle.",
+    "fit": "Free and flowing; the cloth hangs from the shoulder or the yoke and moves with the walker.",
+    "proportion": "Hem at the ankle or 15 to 25 cm below the knee. Flare 25 to 30 cm at the hem. Sleeve cuff 12 to 20 cm wide.",
+    "rules": [
+      "Gather the skirt at a yoke so that it falls in soft folds.",
+      "Cut the sleeve wide and long, in a bell or a bishop shape.",
+      "Wear a short suede or embroidered waistcoat over a loose blouse.",
+      "Flare the jean from the knee and wear it low on the hip.",
+      "Add a long scarf, beads and a band for the hair."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "muslin",
+      "velvet",
+      "suede",
+      "denim"
+    ],
+    "secondary": [
+      "calico",
+      "corduroy",
+      "jersey",
+      "brocade",
+      "shearling"
+    ],
+    "avoid": [
+      "worsted-suiting",
+      "polar-fleece",
+      "spandex-jersey",
+      "taffeta",
+      "pvc-leathercloth"
+    ],
+    "rule": "Choose a soft, natural or hand-worked cloth: Indian cotton for the dress, velvet and suede for the layers, and sheepskin for the coat."
+  },
+  "construction": {
+    "methods": [
+      "gathered yoke with no darts",
+      "hand embroidery on the yoke and cuff",
+      "tie-dye and indigo vat dyeing",
+      "patchwork of printed cloth",
+      "crochet and macramé trim",
+      "mending and patching by hand"
+    ],
+    "closures": "Ties, drawstrings, wooden toggles and a few buttons; often none at all.",
+    "details": "Bell sleeves, a lace-up front, bells and beads, fringe on the suede, and a patch on the knee of the jean."
+  },
+  "surface": {
+    "finishes": [
+      "tie-dyed",
+      "block-printed",
+      "embroidered",
+      "indigo-dyed",
+      "beaded",
+      "matte"
+    ],
+    "pattern": "Paisley and floral block prints, tie-dye bursts, embroidery in bright wool, and patchwork.",
+    "gloss": "Cotton and velvet at 2–10 GU; suede at 1–3 GU; the style has no high gloss.",
+    "wear": "The style welcomes wear: faded dye, mended cuffs and a soft, washed cloth."
+  },
+  "palette": {
+    "strategy": "Earth tones with strong accents: warm brown, indigo and mustard, and a burst of violet, orange and red.",
+    "colours": [
+      {
+        "name": "Indigo",
+        "hex": "#2B3A67",
+        "role": "jean and dye"
+      },
+      {
+        "name": "Mustard",
+        "hex": "#D4A017",
+        "role": "dress"
+      },
+      {
+        "name": "Paisley red",
+        "hex": "#A6342B",
+        "role": "print"
+      },
+      {
+        "name": "Violet",
+        "hex": "#6F4A8E",
+        "role": "tie-dye"
+      },
+      {
+        "name": "Suede tan",
+        "hex": "#A9784B",
+        "role": "waistcoat"
+      },
+      {
+        "name": "Undyed cotton",
+        "hex": "#EDE3CF",
+        "role": "blouse"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#5E8C4A",
+        "role": "accent"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "sewing at home and in small shops",
+      "hand embroidery",
+      "tie-dyeing in the bath or the tub",
+      "block printing in India",
+      "second-hand and vintage re-use"
+    ],
+    "scale": "Craft and small boutique: home-made pieces, market stalls and a few couture-level makers, with fast copies in the high street.",
+    "signs": "Hand-sewn trim, uneven dye, mended seams and trim of foreign origin."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "dress",
+        "form": "Long peasant dress with a gathered yoke and bell sleeves",
+        "material": "muslin",
+        "finish": "block-printed"
+      },
+      {
+        "object": "blouse",
+        "form": "Loose smock with wide sleeves and embroidery at the yoke",
+        "material": "muslin",
+        "finish": "embroidered"
+      },
+      {
+        "object": "jeans",
+        "form": "Low-rise flared jeans with a patch and embroidery",
+        "material": "denim",
+        "finish": "indigo-dyed"
+      },
+      {
+        "object": "waistcoat",
+        "form": "Short suede waistcoat with fringe",
+        "material": "suede",
+        "finish": "embroidered"
+      },
+      {
+        "object": "overcoat",
+        "form": "Long sheepskin coat with embroidered front",
+        "material": "shearling",
+        "finish": "matte"
+      },
+      {
+        "object": "t-shirt",
+        "form": "Cotton knit shirt with a tie-dyed burst",
+        "material": "jersey",
+        "finish": "tie-dyed"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "1967 hippie fashion",
+      "long peasant dress",
+      "paisley block print",
+      "tie-dye t-shirt",
+      "flared jeans",
+      "fringed suede waistcoat",
+      "Afghan sheepskin coat",
+      "embroidered smock with bell sleeves",
+      "headband and beads",
+      "bohemian layers",
+      "warm earth tones",
+      "film photograph, soft sun"
+    ],
+    "negative": [
+      "pressed suit",
+      "vinyl",
+      "mini dress",
+      "logo",
+      "neon synthetic",
+      "corporate grey"
+    ],
+    "canonical_works": [
+      {
+        "work": "Afghan coat",
+        "maker": "Anonymous Afghan makers",
+        "year": 1966
+      },
+      {
+        "work": "Tie-dyed T-shirt",
+        "maker": "Anonymous",
+        "year": 1967
+      },
+      {
+        "work": "Caftan and printed dress line",
+        "maker": "Thea Porter",
+        "year": 1967
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "Hippie girl 1969",
+      "kind": "image",
+      "year": 1969,
+      "credit": "Jeanne boleyn",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Hippie_girl_1969.jpg",
+      "file": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Hippie_girl_1969.jpg"
+    },
+    {
+      "title": "Teased hair, fashion 1969, Golden Gate Park, San Francisco",
+      "kind": "image",
+      "year": 1969,
+      "credit": "Hartmut Schmidt Heidelberg",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Teased_hair,_fashion_1969,_Golden_Gate_Park,_San_Francisco.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Teased_hair%2C_fashion_1969%2C_Golden_Gate_Park%2C_San_Francisco.jpg/960px-Teased_hair%2C_fashion_1969%2C_Golden_Gate_Park%2C_San_Francisco.jpg"
+    },
+    {
+      "title": "Wired Women Tie-Dye T-Shirt - DPLA - 8b1f8a7decf7e21621480019eec76ef2 (page 2)",
+      "kind": "image",
+      "credit": "Fruit of the Loom (Firm); Heskett, Christy",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Wired_Women_Tie-Dye_T-Shirt_-_DPLA_-_8b1f8a7decf7e21621480019eec76ef2_(page_2).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Wired_Women_Tie-Dye_T-Shirt_-_DPLA_-_8b1f8a7decf7e21621480019eec76ef2_%28page_2%29.jpg/960px-Wired_Women_Tie-Dye_T-Shirt_-_DPLA_-_8b1f8a7decf7e21621480019eec76ef2_%28page_2%29.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [],
+    "rebelled_against": [
+      "mod-and-mini",
+      "ivy-style"
+    ],
+    "hybridized_with": [],
+    "echoes": [
+      "psychedelic",
+      "bohemian-web",
+      "psychedelic-concert-poster"
+    ]
+  },
+  "emotion": {
+    "target_response": "A feeling of freedom and warmth: the viewer sees a loose, hand-made look that comes from a wide world.",
+    "keywords": [
+      "free",
+      "warm",
+      "handmade",
+      "worldly",
+      "relaxed",
+      "colourful"
+    ],
+    "brand_archetypes": [
+      "innocent",
+      "explorer"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "hippie fashion",
+      "1960s bohemian",
+      "flower power",
+      "summer of love",
+      "tie-dye",
+      "peasant dress",
+      "afghan coat",
+      "flared jeans",
+      "boho dress",
+      "woodstock style"
+    ],
+    "use_cases": [
+      "a costume brief for a 1960s or 1970s film",
+      "a festival or boho fashion image prompt",
+      "a vintage-inspired clothing line",
+      "a study note on the counterculture"
+    ],
+    "avoid_when": [
+      "the brief wants sharp tailoring or office dress",
+      "the brief wants a clean, minimal or futuristic look",
+      "the brief needs a formal evening dress"
+    ],
+    "modifiers": [
+      {
+        "request": "harder, more rebel",
+        "toward": "punk-fashion",
+        "how": "Swap the soft cloth for leather and tartan, tear and pin the cloth, and drop the flowers."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Hippie",
+      "url": "https://en.wikipedia.org/wiki/Hippie"
+    },
+    {
+      "title": "Wikipedia: Bohemian style",
+      "url": "https://en.wikipedia.org/wiki/Bohemian_style"
+    },
+    {
+      "title": "Wikipedia: Tie-dye",
+      "url": "https://en.wikipedia.org/wiki/Tie-dye"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.7,
+      "min": 0.3,
+      "max": 1
+    },
+    "proportion_scale": {
+      "default": 0.8,
+      "min": 0.4,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 4,
+      "min": 1,
+      "max": 20
+    },
+    "era_blend": {
+      "default": 0.4,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none",
+        "silver",
+        "brass"
+      ]
+    }
+  }
+}

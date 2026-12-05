@@ -1,0 +1,100 @@
+# Grundschnitte (Blocks): die Basis, von der jeder Style abgeleitet wird.
+#
+# generator: Modul und Optionen des Schnitt-Generators (.claude/skills/sewing-pattern-generator,
+#            alle Optionen: references/options.md). Ein Style überschreibt sie unter pattern.options.
+# poms:      welche Maßpunkte (siehe pom_definitions) in die Maßtabelle des Tech Packs kommen.
+# construction: Standard-Arbeitsschritte (lieferantentauglich, englisch) mit Stichtyp (stitches.yaml).
+
+pom_definitions:          # Fertigmaße, abgeleitet aus dem Schnitt (finished_mm × factor)
+  chest_half:     {code: A, name: 1/2 Chest,          how: "Flat, 2.5 cm below armhole, side seam to side seam", from: chest_circ, factor: 0.5}
+  body_length:    {code: B, name: Body length HPS,    how: "From high point shoulder straight down to hem edge", from: length, factor: 1.0}
+  hem_half:       {code: C, name: 1/2 Hem,            how: "Flat along hem edge (relaxed, incl. band)", from: hem_circ, factor: 0.5}
+  sleeve_length:  {code: D, name: Sleeve length,      how: "From shoulder seam along the sleeve to cuff edge", from: sleeve_len, factor: 1.0}
+  bicep_half:     {code: E, name: 1/2 Bicep,          how: "Flat, 2.5 cm below armhole, perpendicular to sleeve fold", from: bicep_circ, factor: 0.5}
+  sleeve_opening_half: {code: F, name: 1/2 Sleeve opening, how: "Flat at cuff/hem edge (relaxed)", from: sleeve_opening, factor: 0.5}
+  neck_opening:   {code: G, name: Neckline seam circumference, how: "Along the neckline seam, relaxed", from: neckline, factor: 1.0}
+  hood_height:    {code: H, name: Hood height,        how: "From neck seam at HPS to top of hood", from: hood_height, factor: 1.0}
+  zip_length:     {code: J, name: Front zip length,   how: "Zip teeth length, open-end", from: zip_length, factor: 1.0}
+
+blocks:
+  tee-oversize:
+    name: Oversized T-shirt
+    category: tops
+    generator:
+      garment: tshirt_basic
+      fit: oversized
+      options: {sleeve_style: set_in, sleeve_length: short, neckline: round, length: normal}
+    main_material: jersey-280
+    poms: [chest_half, body_length, hem_half, sleeve_length, bicep_half, sleeve_opening_half, neck_opening]
+    construction:
+      - {operation: Join shoulder seams, stitch: "514", note: "Stabilise with 6 mm clear elastic or twill tape"}
+      - {operation: Attach neckband (rib or self, 1x1/2x2), stitch: "514", note: "Band finished height 2.5 cm; join band at CB"}
+      - {operation: Back neck tape, stitch: "301", note: "Self-fabric tape shoulder to shoulder, edge-stitched"}
+      - {operation: Topstitch neckband, stitch: "406", note: "Twin-needle cover on body side, 6 mm gauge"}
+      - {operation: Set in sleeves, stitch: "514"}
+      - {operation: Close side and underarm seams in one, stitch: "514"}
+      - {operation: Hem sleeves, stitch: "406", note: "Turn-up 2.5 cm"}
+      - {operation: Hem body, stitch: "406", note: "Turn-up 2.5 cm"}
+      - {operation: Labels, stitch: "301", note: "Main + size label at CB neck; care label left side seam 15 cm above hem"}
+
+  crewneck-oversize:
+    name: Oversized crewneck sweatshirt
+    category: tops
+    generator:
+      garment: tshirt_basic
+      fit: oversized
+      fabric: sweat
+      options: {sleeve_style: set_in, sleeve_length: long, neckline: round, sleeve_cuffs: true, hem_band: true}
+    main_material: french-terry-heavy
+    poms: [chest_half, body_length, hem_half, sleeve_length, bicep_half, sleeve_opening_half, neck_opening]
+    construction:
+      - {operation: Join shoulder seams, stitch: "514", note: "Stabilise with twill tape"}
+      - {operation: Attach rib neckband, stitch: "514"}
+      - {operation: Topstitch neckband, stitch: "406"}
+      - {operation: Set in sleeves, stitch: "514"}
+      - {operation: Close side and underarm seams in one, stitch: "514"}
+      - {operation: Attach rib cuffs, stitch: "514"}
+      - {operation: Attach rib hem band, stitch: "514"}
+      - {operation: Labels, stitch: "301", note: "Main + size label at CB neck; care label left side seam 15 cm above hem"}
+
+  hoodie-oversize:
+    name: Oversized pullover hoodie
+    category: tops
+    generator:
+      garment: hoodie
+      fit: oversized
+      fabric: sweat
+      options: {kangaroo: true, hood_lining: false, sleeve_cuffs: true, hem_band: true}
+    main_material: french-terry-heavy
+    poms: [chest_half, body_length, hem_half, sleeve_length, bicep_half, sleeve_opening_half, hood_height]
+    construction:
+      - {operation: Attach kangaroo pocket, stitch: "301", note: "Pocket openings turned 1.5 cm and coverstitched (406); edge-stitch pocket to front, bartack both top corners"}
+      - {operation: Join shoulder seams, stitch: "514", note: "Stabilise with twill tape"}
+      - {operation: Close hood centre seam, stitch: "514", note: "Topstitch 406 on the outside"}
+      - {operation: Hood front edge, stitch: "406", note: "Turned channel 2.5 cm for drawcord; 2 metal eyelets 8 mm with interfacing patch, 4 cm apart at CF"}
+      - {operation: Attach hood to neckline, stitch: "514", note: "Cover the seam with back neck tape (301)"}
+      - {operation: Set in sleeves, stitch: "514"}
+      - {operation: Close side and underarm seams in one, stitch: "514"}
+      - {operation: Attach rib cuffs and hem band, stitch: "514"}
+      - {operation: Insert drawcord, stitch: "bartack", note: "Bartack drawcord at hood CB so it cannot be pulled out"}
+      - {operation: Labels, stitch: "301", note: "Main + size label at CB neck; care label left side seam 15 cm above hem"}
+
+  windbreaker-oversize:
+    name: Oversized hooded windbreaker (full zip)
+    category: outerwear
+    generator:
+      garment: softshell
+      fit: oversized
+      fabric: woven
+      options: {hood: true, pockets: true, cuff_tabs: false, hem_drawcord: true}
+    main_material: nylon-ripstop-dwr
+    poms: [chest_half, body_length, hem_half, sleeve_length, bicep_half, sleeve_opening_half, hood_height, zip_length]
+    construction:
+      - {operation: All construction seams, stitch: "301", note: "Seam allowance 1 cm; neaten with 504; flat-felled or topstitched 6 mm where visible"}
+      - {operation: Zip pockets, stitch: "301", note: "Jetted opening with closed-end coil zip; bartack zip ends"}
+      - {operation: Front zip, stitch: "301", note: "Separating coil zip with inner zip guard; 2 rows topstitch 2 mm + 6 mm"}
+      - {operation: Hood, stitch: "301", note: "Centre seam topstitched; front edge turned channel for shock cord, cord stoppers at both ends"}
+      - {operation: Hem casing, stitch: "301", note: "3 cm casing with shock cord, exits at side seams through metal eyelets, cord stoppers"}
+      - {operation: Sleeve hem, stitch: "301", note: "Clean finish 2.5 cm turn-up (or elastic binding – specify per style)"}
+      - {operation: Reflective details, stitch: "n/a", note: "Heat transfer applied before assembly, per artwork sheet"}
+      - {operation: Labels, stitch: "301", note: "Main + size label at CB neck facing; care label left side seam 15 cm above hem"}

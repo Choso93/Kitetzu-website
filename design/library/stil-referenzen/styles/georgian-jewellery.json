@@ -1,0 +1,352 @@
+{
+  
+  "id": "georgian-jewellery",
+  "domain": "fashion",
+  "name": "Georgian Jewellery",
+  "aliases": [
+    "Georgian period jewels",
+    "Hanoverian paste and gem jewellery"
+  ],
+  "era_id": "court-and-guild",
+  "branch": "jewellery",
+  "time_period": {
+    "start": 1714,
+    "end": 1837,
+    "label": "1714–1837"
+  },
+  "region": "Britain and France",
+  "summary": "Jewels of the Hanoverian reigns: foil-backed gems and paste in closed silver and gold settings, bright cut steel, pierced bows and flower sprays. They were made by hand to shine in candlelight.",
+  "philosophy": {
+    "core_thesis": "In candlelight a jewel must return the flame. A sheet of foil under the stone and a closed setting make a small gem glow like a large one.",
+    "design_principles": [
+      "Back each stone with a thin sheet of coloured foil inside a closed box setting, so that the stone returns candlelight.",
+      "Set the face of a stone in silver and make the back of the piece in gold. Silver keeps a white stone clear, and gold lies on the skin.",
+      "Cut diamonds and paste in the old mine cut or the rose cut, with a high crown and many small facets.",
+      "Make a rivière as one line of graduated stones, with the largest stone at the centre and a collet round each stone.",
+      "Pierce and chase the metal into bows, ribbons and sprays of flowers that follow the curves of the rococo.",
+      "Rivet small faceted steel studs to a plate for cut steel, a bright jewel that costs far less than a diamond one.",
+      "Hang each piece on a ribbon, a slide or a short chain so that it sits at the throat, the ear or the bodice.",
+      "Keep the back of each piece plain or engraved, because a closed setting has no open back."
+    ],
+    "anti_patterns": [
+      "Open-backed claw settings that show the point of the stone",
+      "Platinum or white gold, which no workshop used yet",
+      "Machine-stamped parts with exact repeats",
+      "Large flat geometric forms",
+      "Pale pastel enamel of the 1890s",
+      "Modern brilliant cuts with a flat crown"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 5,
+    "structure": 2,
+    "luxury": 4,
+    "technicality": 2,
+    "chromatic_intensity": 3
+  },
+  "silhouette": {
+    "shape": "A small, flat, closed jewel: a bow, a flower spray or a three-drop earring, set close to the dress and made for a candlelit room.",
+    "line": "Curved and pierced: ribbons, leaves and swags, with the stones set in a graduated row.",
+    "fit": "Close to the body: a rivière sits at the base of the neck, a bow brooch lies flat on the bodice.",
+    "proportion": "Rivière stones graduate from about 4 mm at the clasp to about 14 mm at the centre. A bow brooch is 5 to 8 cm wide.",
+    "rules": [
+      "Wear a rivière close at the base of the neck, with the largest stone at the front.",
+      "Hang a girandole earring in three drops under a bow or a cluster.",
+      "Pin a bow brooch at the centre of the bodice or on the stomacher.",
+      "Tie a pendant cross or a locket on a ribbon of velvet at the throat."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "paste",
+      "coloured-gemstone",
+      "diamond",
+      "yellow-gold",
+      "sterling-silver",
+      "natural-pearl"
+    ],
+    "secondary": [
+      "cut-steel",
+      "pinchbeck",
+      "vitreous-enamel",
+      "human-hair",
+      "velvet",
+      "rose-gold"
+    ],
+    "avoid": [
+      "platinum",
+      "cultured-pearl",
+      "bakelite",
+      "stainless-steel",
+      "acrylic-glass"
+    ],
+    "rule": "Pair foiled paste and gems with silver on the face and gold behind; use cut steel and pinchbeck for the cheaper, daily jewel."
+  },
+  "construction": {
+    "methods": [
+      "closed collet settings with a coloured foil behind each stone",
+      "silver front over a gold back",
+      "hand-pierced and chased bows and sprays",
+      "riveted cut-steel studs on a plate",
+      "rivière of graduated collets joined by small links",
+      "hair and enamel under a crystal for a mourning piece"
+    ],
+    "closures": "A hook and eye or a tongue clasp on a necklace; a pin and a C-clasp on a brooch; a wire hook on an earring.",
+    "details": "Ribbon bows, giardinetto flower sprays, a table-cut garnet or a rose-cut diamond at the centre, and a plain engraved back."
+  },
+  "surface": {
+    "finishes": [
+      "foiled",
+      "faceted",
+      "engraved",
+      "enamelled",
+      "pierced",
+      "cabochon"
+    ],
+    "pattern": "Flower sprays, bows and ribbons, in rows of equal collets; a mourning piece carries a lock of hair or a monogram.",
+    "gloss": "High on the stones and the polished silver; the foil gives a deep, even glow of 70 to 90 GU.",
+    "wear": "Silver tarnishes to grey, foil loses its silver and the stone goes dull; a worn piece shows its age and keeps its value."
+  },
+  "palette": {
+    "strategy": "White silver and yellow gold as the ground, with one red, green or blue paste stone and the grey of steel.",
+    "colours": [
+      {
+        "name": "Silver white",
+        "hex": "#D9DCE0",
+        "role": "stone face"
+      },
+      {
+        "name": "Old gold",
+        "hex": "#C9A24B",
+        "role": "back and mount"
+      },
+      {
+        "name": "Garnet red",
+        "hex": "#9E2A3A",
+        "role": "foiled paste"
+      },
+      {
+        "name": "Emerald green",
+        "hex": "#2F6B4F",
+        "role": "foiled paste"
+      },
+      {
+        "name": "Cut-steel grey",
+        "hex": "#8A8D93",
+        "role": "cut steel"
+      },
+      {
+        "name": "Velvet black",
+        "hex": "#1C1A1E",
+        "role": "ribbon"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "hand cutting of stones on a wheel",
+      "hand piercing and chasing of gold and silver",
+      "foiling of each stone",
+      "riveting of cut-steel studs",
+      "casting and finishing of small links"
+    ],
+    "scale": "Small workshops in London, Paris and Birmingham; one maker for a whole piece, and a factory for cut steel after about 1760.",
+    "signs": "A closed back, tool marks of the chaser, foil behind each stone and an uneven hand finish on the mount."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "necklace",
+        "form": "Rivière of graduated stones in closed collets",
+        "material": "paste",
+        "finish": "foiled"
+      },
+      {
+        "object": "earrings",
+        "form": "Girandole earring with three drops",
+        "material": "coloured-gemstone",
+        "finish": "faceted"
+      },
+      {
+        "object": "brooch",
+        "form": "Pierced bow brooch with cut-steel studs",
+        "material": "cut-steel",
+        "finish": "pierced"
+      },
+      {
+        "object": "ring",
+        "form": "Gold ring with an enamelled band and a plain engraved shoulder",
+        "material": "yellow-gold",
+        "finish": "enamelled"
+      },
+      {
+        "object": "bracelet",
+        "form": "Pearl bracelet with a small painted clasp",
+        "material": "natural-pearl",
+        "finish": "polished"
+      },
+      {
+        "object": "pendant",
+        "form": "Gold locket on a velvet ribbon",
+        "material": "yellow-gold",
+        "finish": "engraved"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "Georgian jewellery",
+      "foil-backed gemstones in closed silver settings",
+      "rivière necklace of graduated paste stones",
+      "pierced bow brooch",
+      "cut steel studs",
+      "girandole earrings with three drops",
+      "giardinetto flower spray",
+      "old mine cut diamonds",
+      "silk ribbon and velvet at the throat",
+      "candlelit portrait",
+      "museum catalogue photograph, soft light"
+    ],
+    "negative": [
+      "platinum",
+      "modern brilliant cut",
+      "geometric Art Deco",
+      "machine-made chain",
+      "bright pastel enamel",
+      "open-back claw setting"
+    ],
+    "canonical_works": [
+      {
+        "work": "State Diadem of George IV",
+        "maker": "Rundell, Bridge and Rundell",
+        "year": 1820
+      },
+      {
+        "work": "Necklace of the Affair of the Diamond Necklace",
+        "maker": "Boehmer and Bassenge",
+        "year": 1785
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "A pair of cut steel buckles",
+      "kind": "image",
+      "credit": "Geni",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:A_pair_of_cut_steel_buckles.JPG",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/A_pair_of_cut_steel_buckles.JPG/960px-A_pair_of_cut_steel_buckles.JPG"
+    },
+    {
+      "title": "Gold and steel watch chain Chatelaine, 19th century (CH 18325499)",
+      "kind": "image",
+      "credit": "unknown",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Gold_and_steel_watch_chain_Chatelaine,_19th_century_(CH_18325499).jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Gold_and_steel_watch_chain_Chatelaine%2C_19th_century_%28CH_18325499%29.jpg/960px-Gold_and_steel_watch_chain_Chatelaine%2C_19th_century_%28CH_18325499%29.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [],
+    "rebelled_against": [],
+    "hybridized_with": [],
+    "echoes": [
+      "georgian-neoclassical-manufacture",
+      "georgian-interior"
+    ]
+  },
+  "emotion": {
+    "target_response": "A calm, formal glitter: the viewer sees small lights in a closed frame, like a room lit by wax candles.",
+    "keywords": [
+      "formal",
+      "candlelit",
+      "delicate",
+      "courtly",
+      "precious"
+    ],
+    "brand_archetypes": [
+      "ruler",
+      "lover"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "georgian jewellery",
+      "18th century jewels",
+      "regency jewellery",
+      "paste jewellery",
+      "cut steel",
+      "riviere necklace",
+      "girandole earrings",
+      "foil-backed stones"
+    ],
+    "use_cases": [
+      "costume design for a Regency or Georgian drama",
+      "a museum label for a jewel of 1714 to 1837",
+      "a heritage-style bridal piece",
+      "an image prompt for a candlelit period portrait"
+    ],
+    "avoid_when": [
+      "the brief wants platinum, geometric lines or open claw settings",
+      "the brief wants bold, large, modern stones"
+    ],
+    "modifiers": [
+      {
+        "request": "later, more sentimental",
+        "toward": "victorian-sentimental-jewellery",
+        "how": "Add jet, hair and engraved lockets, enlarge the pieces and keep the gold and the closed back."
+      },
+      {
+        "request": "lighter, whiter",
+        "toward": "garland-style-jewellery",
+        "how": "Replace silver and foil with platinum, open the settings and keep the bows and swags."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Jewellery",
+      "url": "https://en.wikipedia.org/wiki/Jewellery"
+    },
+    {
+      "title": "Wikipedia: Cut steel",
+      "url": "https://en.wikipedia.org/wiki/Cut_steel"
+    },
+    {
+      "title": "Wikipedia: Georgian era",
+      "url": "https://en.wikipedia.org/wiki/Georgian_era"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.6,
+      "min": 0.3,
+      "max": 0.9,
+      "note": "Foil and cut steel give the ornament; plain mourning pieces sit at the low end."
+    },
+    "proportion_scale": {
+      "default": 0.5,
+      "min": 0.3,
+      "max": 0.9
+    },
+    "surface_gloss": {
+      "default": 75,
+      "min": 40,
+      "max": 95
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "yellow-gold",
+      "options": [
+        "yellow-gold",
+        "silver",
+        "rose-gold",
+        "steel"
+      ]
+    }
+  }
+}

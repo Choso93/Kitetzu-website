@@ -1,0 +1,348 @@
+{
+  
+  "id": "sneaker-culture",
+  "domain": "fashion",
+  "name": "Sneaker culture",
+  "aliases": [
+    "Signature basketball shoe",
+    "Hip-hop sneaker",
+    "Collector sneaker"
+  ],
+  "era_id": "power-and-subculture",
+  "branch": "shoes",
+  "time_period": {
+    "start": 1985,
+    "end": null,
+    "label": "1985–present"
+  },
+  "region": "Beaverton, Oregon, and New York City",
+  "summary": "The sneaker as a badge. It is a leather high-top in team colours with a bold brand mark, an air-cushioned sole and a limited release. Players, rappers and collectors wear it.",
+  "philosophy": {
+    "core_thesis": "In this style the shoe is a signal: colour, release and story matter more than function, and an owner shows taste by what is rare.",
+    "design_principles": [
+      "Cut the upper in leather panels of 3 or more colours, in a blocked pattern.",
+      "Show one large mark on the side, the tongue or the heel.",
+      "Raise the sole to 3 to 4 cm, with a visible cushion unit in the heel.",
+      "Use a high-top shaft to the ankle for a basketball shoe, or a low-top for daily wear.",
+      "Release a colourway in a limited run, and name each colourway.",
+      "Keep the white midsole clean, and lace the shoe on purpose, loose or tight.",
+      "Collect the pair in its box, and wear it with a matched jersey or a tracksuit."
+    ],
+    "anti_patterns": [
+      "A plain, unmarked shoe",
+      "A single dull colour",
+      "A worn and dirty pair",
+      "A dress leather shoe",
+      "A thin canvas sole"
+    ]
+  },
+  "vectors": {
+    "ornamentation": 3,
+    "structure": 3,
+    "luxury": 3,
+    "technicality": 3,
+    "chromatic_intensity": 5
+  },
+  "silhouette": {
+    "shape": "A high, padded shoe: a wide, thick tongue, a high ankle collar and a chunky midsole.",
+    "line": "A strong, blocked line from the toe cap to the ankle, with a large mark on the side.",
+    "fit": "Snug and supported at the ankle, padded at the tongue and wide at the forefoot.",
+    "proportion": "Sole 3 to 4 cm; shaft 12 to 15 cm above the sole; tongue height 3 cm above the lace.",
+    "rules": [
+      "Block the colour in three or more panels.",
+      "Show the mark in a contrast colour.",
+      "Keep the midsole bright and clean.",
+      "Wear with trousers that show the shoe."
+    ]
+  },
+  "fabrics": {
+    "primary": [
+      "calfskin",
+      "patent-leather",
+      "suede",
+      "canvas"
+    ],
+    "secondary": [
+      "nylon-mesh",
+      "eva-foam",
+      "vulcanised-rubber",
+      "exotic-skin",
+      "microfibre-suede"
+    ],
+    "avoid": [
+      "shell-cordovan",
+      "vegetable-tanned-leather",
+      "serge",
+      "satin"
+    ],
+    "rule": "Use smooth leather for the panels of a signature shoe, with patent, suede and mesh for the colourway. A foam and rubber sole carries an air unit."
+  },
+  "construction": {
+    "methods": [
+      "cut-and-sew leather panels",
+      "cupsole stitched or bonded to the upper",
+      "air unit set in the heel",
+      "foam midsole moulded",
+      "perforated toe box",
+      "padded tongue and collar"
+    ],
+    "closures": "Flat laces through 7 to 8 eyelets, with a padded tongue and a wing at the ankle.",
+    "details": "A large side mark, a toe cap, a perforated toe box, an air unit, a padded collar, a woven tongue label and a thick midsole."
+  },
+  "surface": {
+    "finishes": [
+      "patent-lacquered",
+      "matte",
+      "burnished",
+      "distressed",
+      "screen-printed",
+      "embroidered"
+    ],
+    "pattern": "Colour blocked in three colours; a printed or an embroidered mark; a patent or a mesh trim.",
+    "gloss": "Leather at 20–50 GU; patent at 80–95 GU; suede at 2–5 GU.",
+    "wear": "The style wants a clean pair, white sole and unmarked leather; a worn pair is for wearing, and a collected pair stays in the box."
+  },
+  "palette": {
+    "strategy": "Team colours in blocks: red, black, white and royal blue, with a bright accent and a white midsole.",
+    "colours": [
+      {
+        "name": "Chicago red",
+        "hex": "#C8102E",
+        "role": "upper"
+      },
+      {
+        "name": "Black",
+        "hex": "#141416",
+        "role": "upper"
+      },
+      {
+        "name": "Summit white",
+        "hex": "#F4F2EC",
+        "role": "midsole"
+      },
+      {
+        "name": "Royal blue",
+        "hex": "#1F45A5",
+        "role": "upper"
+      },
+      {
+        "name": "Volt",
+        "hex": "#D7E21F",
+        "role": "accent"
+      },
+      {
+        "name": "Court purple",
+        "hex": "#552583",
+        "role": "colourway"
+      }
+    ]
+  },
+  "making": {
+    "processes": [
+      "design of a colourway",
+      "cutting leather panels",
+      "moulding the sole and the air unit",
+      "stitching and bonding in a factory",
+      "limited release"
+    ],
+    "scale": "Global factory output, with a limited drop in small numbers and a resale market that prices a pair above its retail cost.",
+    "signs": "A clean panel line, a sharp colour edge, a bright midsole and a perfect mark."
+  },
+  "signatures": {
+    "pieces": [
+      {
+        "object": "sneaker",
+        "form": "High-top in red, black and white leather panels",
+        "material": "calfskin",
+        "finish": "burnished"
+      },
+      {
+        "object": "sneaker",
+        "form": "Patent colourway high-top with a bold mark",
+        "material": "patent-leather",
+        "finish": "patent-lacquered"
+      },
+      {
+        "object": "sneaker",
+        "form": "Suede low-top in a limited colour",
+        "material": "suede",
+        "finish": "matte"
+      },
+      {
+        "object": "sneaker",
+        "form": "Canvas low-top with a screen-printed mark",
+        "material": "canvas",
+        "finish": "screen-printed"
+      },
+      {
+        "object": "sneaker",
+        "form": "Worn pair with a creased toe box and a scuffed sole",
+        "material": "calfskin",
+        "finish": "distressed"
+      }
+    ]
+  },
+  "prompt_primer": {
+    "positive": [
+      "signature basketball sneaker",
+      "high-top in red black white",
+      "leather colour blocking",
+      "large side mark",
+      "air cushion heel",
+      "white midsole",
+      "limited release",
+      "1985 court shoe",
+      "street photograph, hard flash",
+      "sneaker still-life, studio"
+    ],
+    "negative": [
+      "dress shoe",
+      "stiletto heel",
+      "single dull colour",
+      "worn out canvas",
+      "Victorian boot",
+      "delicate"
+    ],
+    "canonical_works": [
+      {
+        "work": "Air Jordan 1",
+        "maker": "Peter Moore and Nike",
+        "year": 1985
+      },
+      {
+        "work": "My Adidas",
+        "maker": "Run-D.M.C.",
+        "year": 1986
+      },
+      {
+        "work": "Air Jordan 3",
+        "maker": "Tinker Hatfield and Nike",
+        "year": 1988
+      },
+      {
+        "work": "Air Force 1",
+        "maker": "Bruce Kilgore and Nike",
+        "year": 1982
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "title": "1985 Air Jordan 1s",
+      "kind": "image",
+      "year": 1985,
+      "credit": "Smithsonian Institute",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:1985_Air_Jordan_1s.jpg",
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/1985_Air_Jordan_1s.jpg/960px-1985_Air_Jordan_1s.jpg"
+    }
+  ],
+  "lineage": {
+    "evolved_from": [
+      "performance-running-shoe",
+      "canvas-court-sneaker"
+    ],
+    "rebelled_against": [
+      "english-welted-dress-shoe"
+    ],
+    "hybridized_with": [
+      "streetwear"
+    ],
+    "echoes": []
+  },
+  "emotion": {
+    "target_response": "A feeling of belonging and desire: a shoe that says who the wearer follows and what they have found.",
+    "keywords": [
+      "bold",
+      "coveted",
+      "youthful",
+      "urban",
+      "competitive"
+    ],
+    "brand_archetypes": [
+      "hero",
+      "outlaw"
+    ]
+  },
+  "agent": {
+    "triggers": [
+      "sneaker culture",
+      "air jordan",
+      "basketball shoe",
+      "hip hop sneaker",
+      "limited drop",
+      "colourway",
+      "sneakerhead"
+    ],
+    "use_cases": [
+      "a streetwear brief",
+      "a costume brief for a 1980s or 1990s street scene",
+      "a product image prompt for a collector shoe",
+      "a note on resale and drops"
+    ],
+    "avoid_when": [
+      "the brief wants a dress shoe",
+      "the brief wants a heel",
+      "the brief wants a plain, anonymous shoe"
+    ],
+    "modifiers": [
+      {
+        "request": "plainer, retro",
+        "toward": "canvas-court-sneaker",
+        "how": "Remove the colour blocks, use white canvas and a flat rubber sole, and keep one small patch."
+      },
+      {
+        "request": "more technical",
+        "toward": "performance-running-shoe",
+        "how": "Replace the leather with nylon mesh, thin the collar, and use a foam midsole with a stripe."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Sneaker collecting",
+      "url": "https://en.wikipedia.org/wiki/Sneaker_collecting"
+    },
+    {
+      "title": "Wikipedia: Air Jordan",
+      "url": "https://en.wikipedia.org/wiki/Air_Jordan"
+    },
+    {
+      "title": "Wikipedia: Sneakers",
+      "url": "https://en.wikipedia.org/wiki/Sneakers"
+    }
+  ],
+  "permutations": {
+    "ornament_level": {
+      "default": 0.3,
+      "min": 0,
+      "max": 0.8,
+      "note": "Ornament is a mark and a colour block; no other decoration is needed."
+    },
+    "proportion_scale": {
+      "default": 0.8,
+      "min": 0.5,
+      "max": 1
+    },
+    "surface_gloss": {
+      "default": 45,
+      "min": 2,
+      "max": 95
+    },
+    "era_blend": {
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    },
+    "metal_tone": {
+      "default": "none",
+      "options": [
+        "none",
+        "silver",
+        "chrome",
+        "gunmetal",
+        "black"
+      ]
+    }
+  }
+}
