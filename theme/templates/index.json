@@ -25,7 +25,7 @@
         "cta_secondary_url": "/collections/all",
         "overlay_opacity": 70,
         "min_height": 95,
-        "video": "shopify://files/videos/quer.mp4"
+        "enable_video": true
       }
     },
     "marquee_text": {
