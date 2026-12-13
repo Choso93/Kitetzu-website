@@ -328,3 +328,35 @@ media-gallery{position:relative}
 .ktz-quotes__btn{width:30px;height:30px;border:1px solid rgba(0,0,0,.25);background:transparent;color:inherit;font-size:18px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .ktz-quotes__btn:hover{border-color:#e63322;color:#e63322}
 .ktz-quotes__count{font-size:.75rem;letter-spacing:.06em;opacity:.7}
+
+/* --- Mobil: Tap-Ziele & Lesbarkeit (Audit 12/2026) --------------------
+   Ziel: alle wichtigen Bedienelemente mind. 44×44 px (Apple HIG / WCAG 2.5.8),
+   Mini-Schriften unter 11 px angehoben. Nur Mobil (<750 px), Desktop bleibt.
+   "html body" erhöht die Spezifität, weil die Section-<style>-Blöcke später
+   im Dokument stehen und sonst gewinnen würden. ------------------------- */
+@media (max-width:749px){
+  /* Header: Menü, Suche, Konto, Warenkorb (vorher 25–30 px) */
+  html body .site-header__menu-btn{min-width:44px;min-height:44px;justify-content:center;padding:6px 8px}
+  html body .site-header__icon-btn,
+  html body .site-header__icon-link{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0}
+  html body .site-header__icons{gap:2px}
+  html body .site-header__cart-count{top:4px;right:2px}
+
+  /* Footer: Social-Icons (20 px) und Linklisten (17 px hoch);
+     Linkliste hatte Browser-Einzug und stand nicht bündig unter der Überschrift */
+  html body .footer-brand__socials{gap:4px;margin-left:-12px}
+  html body .footer-brand__social-link{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px}
+  html body .footer-col__list{gap:0;padding-left:0;margin:0}
+  html body .footer-col__link{display:inline-block;padding:9px 0;font-size:14px}
+
+  /* Kundenstimmen-Pfeile auf der Produktseite (30 px) */
+  .ktz-quotes__btn{width:44px;height:44px}
+
+  /* Textlinks "Alle ansehen" / "Alles entdecken" (21 px hoch, 10,5 px Schrift) */
+  .k-link{display:inline-block;font-size:12px;padding:12px 0 4px}
+
+  /* Badges & Mini-Labels: unter 11 px kaum lesbar */
+  html body .prod-card-k__badge{font-size:10.5px;padding:6px 10px}
+  html body .prod-card-k__vendor{font-size:11px}
+  .k-eyebrow{font-size:11.5px}
+}
