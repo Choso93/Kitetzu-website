@@ -1,0 +1,330 @@
+/* ==========================================================
+   KITETZU — WHITE / LIGHT GREY DOJO 鬼徹
+   Aus Tinte geschmiedet — auf Papier. Design-System v3 (Light).
+   ========================================================== */
+
+:root{
+  --k-ink:#ffffff;
+  --k-ink-2:#f4f4f5;
+  --k-ink-3:#ececee;
+  --k-bone:#141416;
+  --k-bone-70:rgba(20,20,22,.72);
+  --k-bone-55:rgba(20,20,22,.6);
+  --k-bone-35:rgba(20,20,22,.5);
+  --k-line:rgba(20,20,22,.12);
+  --k-red:#e63322;
+  --k-red-bright:#ff4433;
+  --k-red-deep:#a31407;
+  --k-red-glow:rgba(230,51,34,.3);
+  /* Bebas Neue kommt von Shopify (Theme-Einstellung type_heading_font) */
+  --k-font-display:'Bebas Neue',var(--font-heading--family,sans-serif);
+  --k-font-body:'DM Sans',system-ui,sans-serif;
+  /* Kanji-Deko: System-Serifenschriften statt 229 KB Google-Webfont */
+  --k-font-jp:'Hiragino Mincho ProN','Yu Mincho',YuMincho,'Noto Serif CJK JP','Noto Serif JP','MS Mincho',serif;
+  --cart-bubble-background: var(--k-red);
+  --cart-bubble-text: #ffffff;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scrollbar-color:#d4d4d8 var(--k-ink)}
+body{background:var(--k-ink);color:var(--k-bone);font-family:var(--k-font-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+
+/* --- Selection / Scrollbar / Focus ------------------------ */
+::selection{background:var(--k-red);color:#fff}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:var(--k-ink)}
+::-webkit-scrollbar-thumb{background:#d4d4d8;border-radius:5px}
+::-webkit-scrollbar-thumb:hover{background:var(--k-red)}
+:focus-visible{outline:2px solid var(--k-red);outline-offset:2px}
+input:focus-visible,textarea:focus-visible,select:focus-visible{outline:1px solid var(--k-red);outline-offset:2px}
+
+/* --- Film Grain (ganze Seite) ----------------------------- */
+body::after{content:"";position:fixed;inset:-50%;width:200%;height:200%;pointer-events:none;z-index:2147483000;opacity:.03;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:k-grain 9s steps(10) infinite}
+@keyframes k-grain{0%,100%{transform:translate(0,0)}10%{transform:translate(-2%,-3%)}20%{transform:translate(3%,2%)}30%{transform:translate(-4%,1%)}40%{transform:translate(2%,-4%)}50%{transform:translate(-1%,3%)}60%{transform:translate(4%,-2%)}70%{transform:translate(-3%,-1%)}80%{transform:translate(1%,4%)}90%{transform:translate(-2%,2%)}}
+
+/* --- Typo: Display-Schrift global ------------------------- */
+h1,h2,h3,.h1,.h2,.h3{font-family:var(--k-font-display);font-weight:400;letter-spacing:.025em}
+
+/* --- Logo: schwarzes PNG bleibt auf hellem Grund sichtbar -- */
+img[src*="Logo_black"]{filter:none}
+.site-header__logo img{filter:none}
+
+/* --- Header / Footer -------------------------------------- */
+header-component{backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+#header-group .header-section{border-bottom:1px solid var(--k-line)}
+footer{border-top:1px solid var(--k-line)}
+
+/* --- Menu Drawer (Streetwear-Look) ------------------------ */
+.menu-drawer{--drawer-animation-speed:0.45s}
+.menu-drawer .menu-drawer__menu-item--mainlist{font-family:var(--k-font-display);font-size:clamp(34px,8vw,46px);letter-spacing:.05em;line-height:1.08;text-transform:uppercase;font-weight:400}
+.menu-drawer .menu-drawer__menu-item--child{font-family:var(--k-font-display);font-size:clamp(22px,5vw,28px);letter-spacing:.05em;text-transform:uppercase;font-weight:400}
+.menu-drawer .menu-drawer__menu-item{transition:transform .28s cubic-bezier(.25,.46,.45,.94),opacity .28s ease,color .28s ease}
+.menu-drawer .menu-drawer__menu-item:hover,
+.menu-drawer .menu-drawer__menu-item:focus-visible{transform:translateX(10px);color:var(--k-red)}
+.menu-drawer .menu-drawer__menu-item--active{opacity:1}
+
+/* --- Produkt-Cards ----------------------------------------- */
+@media (hover:hover){
+  .product-card{transition:transform .35s cubic-bezier(.25,.46,.45,.94)}
+  .product-card:hover{transform:translateY(-4px)}
+}
+.product-card a:hover{color:var(--k-red)}
+
+/* --- KITETZU Utility-Kit (für Custom Sections) ------------- */
+.k-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--k-red);font-weight:700}
+.k-eyebrow::before{content:"";width:16px;height:9px;background:var(--k-red);clip-path:polygon(0 100%,100% 0,100% 100%);flex-shrink:0}
+.k-h2{font-family:var(--k-font-display);font-size:clamp(38px,6vw,56px);line-height:.95;letter-spacing:.03em;color:var(--k-bone);font-weight:400}
+.k-link{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--k-bone-55);border-bottom:1px solid var(--k-line);padding-bottom:3px;transition:color .2s,border-color .2s;white-space:nowrap}
+.k-link:hover{color:var(--k-red);border-color:var(--k-red)}
+.k-btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--k-font-body);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:16px 30px;cursor:pointer;border:0;transition:background .2s,color .2s,filter .25s;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px))}
+.k-btn--red{background:var(--k-red);color:#fff}
+.k-btn--red:hover{background:var(--k-red-bright);filter:drop-shadow(0 0 14px var(--k-red-glow))}
+.k-btn-ghost{display:inline-flex;align-items:center;gap:10px;font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--k-bone);border:1px solid rgba(20,20,22,.3);padding:15px 26px;cursor:pointer;transition:border-color .2s,color .2s;background:transparent}
+.k-btn-ghost:hover{border-color:var(--k-red);color:var(--k-red)}
+.k-kanji-ghost{font-family:var(--k-font-jp);font-weight:900;color:transparent;-webkit-text-stroke:1px rgba(20,20,22,.13);user-select:none;pointer-events:none;line-height:1}
+.k-vertical{writing-mode:vertical-rl;font-family:var(--k-font-jp);letter-spacing:.35em;font-size:11px;color:var(--k-bone-35);user-select:none}
+
+/* --- Reduced Motion ---------------------------------------- */
+@media (prefers-reduced-motion:reduce){
+  body::after{animation:none}
+  .menu-drawer .menu-drawer__menu-item{transition:none}
+  .menu-drawer .menu-drawer__menu-item:hover{transform:none}
+  .product-card,.product-card:hover{transition:none;transform:none}
+}
+
+/* --- Mobil: teure Dauer-Effekte aus ------------------------
+   Film-Grain spannt eine Ebene über das Vierfache des Bildschirms und
+   animiert permanent; backdrop-filter rechnet bei jedem Scroll-Frame neu.
+   Auf Desktop bleibt beides erhalten, auf Mobilgeräten kostet es zu viel. */
+@media (max-width:749px){
+  body::after{display:none}
+  header-component{backdrop-filter:none;-webkit-backdrop-filter:none}
+}
+
+/* --- Produktseite: Horizon-Standard übernommen (schwarz/weiß, abgerundet) --
+   Nur main[data-template="product"] betroffen — Header/Footer/Drawer/
+   restliche Seiten bleiben im White-Dojo-Rot/eckig. ------------------- */
+main[data-template="product"],
+.quick-add-modal{
+  --color-background:#ffffff;
+  --color-foreground:#000000cf;
+  --color-primary-button-text:#ffffff;
+  --color-primary-button-background:#000000;
+  --color-primary-button-border:#000000;
+  --color-primary-button-hover-text:#ffffff;
+  --color-primary-button-hover-background:#333333;
+  --color-primary-button-hover-border:#000000;
+  --color-secondary-button-text:#000000;
+  --color-secondary-button-background:rgba(0,0,0,0);
+  --color-secondary-button-border:#000000;
+  --color-secondary-button-hover-text:#333333;
+  --color-secondary-button-hover-background:#fafafa;
+  --color-secondary-button-hover-border:#333333;
+  --color-input-background:#ffffffc7;
+  --color-input-text:#333333;
+  --color-input-border:#dfdfdf;
+  --color-variant-background:#ffffff;
+  --color-variant-text:#000000;
+  --color-variant-border:#00000021;
+  --color-variant-hover-background:#f5f5f5;
+  --color-variant-hover-text:#000000;
+  --color-variant-hover-border:#e6e6e6;
+  --color-selected-variant-background:#000000;
+  --color-selected-variant-text:#ffffff;
+  --color-selected-variant-border:#000000;
+  --color-selected-variant-hover-background:#1a1a1a;
+  --color-selected-variant-hover-text:#ffffff;
+  --color-selected-variant-hover-border:#1a1a1a;
+  --variant-picker-button-radius:14px;
+  --style-border-radius-buttons-primary:14px;
+  --style-border-radius-buttons-secondary:14px;
+  background:#ffffff;
+}
+
+/* --- Passwortseite: Logo invertieren (weiß auf dunklem Hero) --------- */
+.password-main-content .logo-block__image{filter:invert(1) brightness(1.15)}
+
+/* --- Quick-Add-Popup ("Auswählen"): gleiche Optik wie die Produktseite --
+   Die Variablen oben gelten jetzt auch für .quick-add-modal. Das Popup
+   überschreibt die Radien im Mengenfeld, deshalb hier mit höherer
+   Spezifität erneut setzen (1:1 wie Produktseite: schwarz, 14px). ------- */
+dialog.quick-add-modal .quantity-selector-wrapper{
+  --style-border-radius-inputs:14px;
+  --style-border-radius-buttons-primary:14px;
+  --style-border-radius-buttons-secondary:14px;
+}
+dialog.quick-add-modal{
+  --variant-picker-button-radius:14px;
+  --style-border-radius-buttons-primary:14px;
+  --style-border-radius-buttons-secondary:14px;
+}
+
+/* Ankuendigungsleiste: Textfarbe aus den Block-Einstellungen uebernehmen
+   (Horizon setzt --color, nutzt es aber nur bei Ueberschrift-/Absatz-Presets) */
+.announcement-bar__slide .announcement-bar__text{
+  color:var(--color);
+}
+
+/* Weihnachts-Rabatt auf der Produktseite (Preis-Snippet) */
+.ktz-sale {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.ktz-sale__badge {
+  display: inline-block;
+  padding: 4px 10px;
+  background: #e63322;
+  color: #fff;
+  font-family: var(--font-body--family);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.ktz-sale__prices {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+}
+
+.ktz-sale__now {
+  color: #e63322;
+  font-weight: 700;
+}
+
+.ktz-sale__was {
+  font-size: 0.85em;
+}
+
+.ktz-sale__note {
+  font-family: var(--font-body--family);
+  font-size: min(0.85em, var(--font-paragraph--size));
+  font-weight: var(--font-paragraph--weight);
+  line-height: 1.4;
+  text-transform: none;
+  letter-spacing: normal;
+  color: rgb(var(--color-rgb, var(--color-foreground-rgb)) / var(--opacity-subdued-text));
+}
+
+/* Weihnachts-Rabatt: Karten (Preis-Snippet, ARC 01) und Startseiten-Hero */
+.ktz-card-sale {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 10px;
+}
+
+.ktz-card-sale__now {
+  color: #e63322;
+  font-weight: 700;
+}
+
+.ktz-card-sale__was {
+  font-size: 0.85em;
+  text-decoration: line-through;
+  opacity: 0.65;
+}
+
+.prod-card-k__price--compare {
+  text-decoration: line-through;
+}
+
+.hero-dojo__sale {
+  position: absolute;
+  top: 28px;
+  left: 0;
+  right: 0;
+  z-index: 3;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 24px;
+  pointer-events: none;
+}
+
+.ktz-hero-sale {
+  display: inline-block;
+  padding: 12px 18px;
+  background: #e63322;
+  color: #fff;
+  font-family: var(--font-body--family);
+  font-size: clamp(0.8rem, 1.3vw, 1.05rem);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+/* Cart: Sale-Preise */
+.ktz-cart-now{color:#e63322;font-weight:700}
+.ktz-cart-was{display:block;text-decoration:line-through;opacity:.65;font-size:.85em}
+.cart-items__price .ktz-cart-now{display:block}
+
+/* Produktseite: Sale-Badge als Sticker oben links auf dem Bild */
+media-gallery{position:relative}
+.ktz-media-badge{position:absolute;top:12px;left:12px;z-index:5;pointer-events:none;display:inline-block;padding:6px 10px;background:#e63322;color:#fff;font-family:var(--font-body--family);font-size:.7rem;font-weight:700;letter-spacing:.08em;line-height:1.3;text-transform:uppercase}
+.ktz-sale__badge{display:none}
+
+/* Cart: Rabattzeilen – Betrag nie umbrechen */
+.cart-discounts__item{gap:12px;align-items:flex-start}
+.cart-discounts__label{flex:1 1 auto;min-width:0}
+.cart-discounts__value{flex:0 0 auto;white-space:nowrap}
+
+/* Warenkorb-Seite: Versandleiste in der Zusammenfassung */
+.ktz-ship-page .ktz-ship{padding:0 0 16px;margin-bottom:16px}
+.ktz-ship-page:empty{display:none}
+.ktz-ship--done .ktz-ship__text{color:#1f7a3a}
+.ktz-ship--done .ktz-ship__fill{background:#1f7a3a}
+
+/* Kundenstimme */
+.ktz-quote{margin:20px 0 0;padding:16px 18px;border-left:3px solid #e63322;background:rgba(0,0,0,.035)}
+.ktz-quote__stars{color:#e63322;letter-spacing:2px;font-size:.95rem;margin-bottom:6px}
+.ktz-quote__text{margin:0 0 8px;font-size:.9rem;line-height:1.5;font-style:normal}
+.ktz-quote__by{font-size:.78rem;letter-spacing:.04em;opacity:.75}
+.ktz-quote__by strong{opacity:1}
+.ktz-quote--cart{margin:0 0 16px}
+
+/* Bundle-Teaser im Warenkorb */
+.ktz-bundle-wrap{display:block;margin:0 0 16px}
+.cart-drawer__items .ktz-bundle-wrap,.cart-drawer__items>.ktz-bundle{margin:12px 16px}
+.ktz-bundle{border:1px solid rgba(0,0,0,.14);background:#fff}
+.ktz-bundle--done{display:flex;align-items:center;gap:10px;padding:12px 14px;margin:0 0 16px;border-color:#1f7a3a;color:#1f7a3a;font-size:.8125rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.ktz-bundle__summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:8px 10px;padding:12px 14px;align-items:center}
+.ktz-bundle__summary::-webkit-details-marker{display:none}
+.ktz-bundle__steps{display:flex;gap:6px;grid-column:1/-1}
+.ktz-bundle__step{flex:1;text-align:center;padding:5px 6px;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:1px dashed rgba(0,0,0,.3)}
+.ktz-bundle__step.is-done{border:1px solid #e63322;background:#e63322;color:#fff}
+.ktz-bundle__text{font-size:.8125rem;font-weight:700;color:#e63322}
+.ktz-bundle__chev{transition:transform .2s}
+.ktz-bundle[open] .ktz-bundle__chev{transform:rotate(180deg)}
+.ktz-bundle__list{border-top:1px solid rgba(0,0,0,.1);padding:4px 14px 10px}
+.ktz-bundle__item{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.08)}
+.ktz-bundle__item:last-of-type{border-bottom:0}
+.ktz-bundle__media img{width:64px;height:64px;object-fit:cover;display:block}
+.ktz-bundle__title{font-size:.8125rem;color:inherit;text-decoration:none;display:block}
+.ktz-bundle__price{margin:2px 0 6px;font-size:.8125rem}
+.ktz-bundle__now{color:#e63322;font-weight:700}
+.ktz-bundle__price s{opacity:.6;font-size:.9em}
+.ktz-bundle__form{display:flex;gap:6px}
+.ktz-bundle__select{flex:1;min-width:0;height:34px;font-size:.8rem;padding:0 6px}
+.ktz-bundle__btn{height:34px;padding:0 12px;background:#141416;color:#fff;border:0;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.ktz-bundle__btn:disabled{opacity:.5}
+.ktz-bundle__status{margin:4px 0 0;font-size:.75rem;color:#e63322}
+.ktz-bundle__status:empty{display:none}
+
+/* Kundenstimmen-Slider */
+.ktz-quotes{display:block;margin:20px 0 0}
+.ktz-quotes--cart{margin:0 0 16px}
+.ktz-quotes__track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:0}
+.ktz-quotes__track::-webkit-scrollbar{display:none}
+.ktz-quotes__track>.ktz-quote{flex:0 0 100%;scroll-snap-align:start;margin:0;box-sizing:border-box}
+.ktz-quotes__nav{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-top:8px}
+.ktz-quotes__btn{width:30px;height:30px;border:1px solid rgba(0,0,0,.25);background:transparent;color:inherit;font-size:18px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.ktz-quotes__btn:hover{border-color:#e63322;color:#e63322}
+.ktz-quotes__count{font-size:.75rem;letter-spacing:.06em;opacity:.7}
