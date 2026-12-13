@@ -137,7 +137,7 @@
 {%- if meta_description != blank -%}
   <meta
     name="description"
-    content="{{ meta_description | strip_html | strip_newlines | escape }}"
+    content="{{ meta_description | strip_html | strip_newlines | replace: '&amp;', '&' | escape }}"
   >
 {%- endif -%}
 
